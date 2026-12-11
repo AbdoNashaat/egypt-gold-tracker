@@ -1,0 +1,44 @@
+name: Daily Egypt & Global Gold Price Sync
+
+on:
+  schedule:
+    # 10:00 AM Cairo (08:00 UTC) and 6:00 PM Cairo (16:00 UTC) daily
+    - cron: "0 8,16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gold-price-sync
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run daily gold scraper & analytics pipeline
+        run: python scraper/run_pipeline.py
+
+      - name: Validate data integrity & math tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Commit and push updated history & dashboard payload
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/data/dashboard.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(data): daily gold sync $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
