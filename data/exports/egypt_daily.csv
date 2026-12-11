@@ -29,4 +29,4 @@ date,k24_ask,k24_bid,k21_ask,k21_bid,k18_ask,pound_ask,implied_sagha_usd,local_p
 2026-12-08,6805.0,,5955.0,,5105.0,47640.0,55.94,3.37,1,seeded_historical_local
 2026-12-09,6835.0,,5980.0,,5125.0,47840.0,56.23,3.98,1,seeded_historical_local
 2026-12-10,6770.0,,5925.0,,5080.0,47400.0,55.65,2.6,1,seeded_historical_local
-2026-12-11,6797.15,6748.57,5947.5,5905.0,5098.0,47600.0,56.85,4.79,7,scraped_daily_stores
+2026-12-11,6800.0,6757.0,5950.0,5912.5,5100.0,47600.0,56.72,4.55,6,scraped_daily_stores
