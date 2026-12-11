@@ -1,0 +1,6207 @@
+[
+  {
+    "date": "2025-12-11",
+    "xau_usd_oz": 4212.35,
+    "xau_usd_24k_g": 135.43,
+    "xau_usd_21k_g": 118.5,
+    "official_usd_egp": 47.6089,
+    "fair_egp_24k_g": 6447.69,
+    "fair_egp_21k_g": 5641.73,
+    "fair_egp_18k_g": 4835.77,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4239.3,
+      "high": 4293.0,
+      "low": 4213.02,
+      "close": 4285.37
+    }
+  },
+  {
+    "date": "2025-12-12",
+    "xau_usd_oz": 4271.95,
+    "xau_usd_24k_g": 137.35,
+    "xau_usd_21k_g": 120.18,
+    "official_usd_egp": 47.539,
+    "fair_egp_24k_g": 6529.31,
+    "fair_egp_21k_g": 5713.15,
+    "fair_egp_18k_g": 4896.98,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4285.38,
+      "high": 4363.55,
+      "low": 4274.63,
+      "close": 4308.81
+    }
+  },
+  {
+    "date": "2025-12-13",
+    "xau_usd_oz": 4302.42,
+    "xau_usd_24k_g": 138.33,
+    "xau_usd_21k_g": 121.04,
+    "official_usd_egp": 47.3259,
+    "fair_egp_24k_g": 6546.4,
+    "fair_egp_21k_g": 5728.1,
+    "fair_egp_18k_g": 4909.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4308.8,
+      "high": 4324.75,
+      "low": 4307.55,
+      "close": 4316.79
+    }
+  },
+  {
+    "date": "2025-12-14",
+    "xau_usd_oz": 4302.42,
+    "xau_usd_24k_g": 138.33,
+    "xau_usd_21k_g": 121.04,
+    "official_usd_egp": 47.4937,
+    "fair_egp_24k_g": 6569.61,
+    "fair_egp_21k_g": 5748.41,
+    "fair_egp_18k_g": 4927.21,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4316.8,
+      "high": 4325.8,
+      "low": 4311.03,
+      "close": 4316.55
+    }
+  },
+  {
+    "date": "2025-12-15",
+    "xau_usd_oz": 4326.0,
+    "xau_usd_24k_g": 139.08,
+    "xau_usd_21k_g": 121.7,
+    "official_usd_egp": 47.3607,
+    "fair_egp_24k_g": 6587.13,
+    "fair_egp_21k_g": 5763.74,
+    "fair_egp_18k_g": 4940.35,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4316.32,
+      "high": 4363.5,
+      "low": 4300.0,
+      "close": 4315.5
+    }
+  },
+  {
+    "date": "2025-12-16",
+    "xau_usd_oz": 4310.93,
+    "xau_usd_24k_g": 138.6,
+    "xau_usd_21k_g": 121.27,
+    "official_usd_egp": 47.4363,
+    "fair_egp_24k_g": 6574.66,
+    "fair_egp_21k_g": 5752.83,
+    "fair_egp_18k_g": 4931.0,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4315.54,
+      "high": 4348.05,
+      "low": 4287.05,
+      "close": 4322.11
+    }
+  },
+  {
+    "date": "2025-12-17",
+    "xau_usd_oz": 4326.39,
+    "xau_usd_24k_g": 139.1,
+    "xau_usd_21k_g": 121.71,
+    "official_usd_egp": 47.3985,
+    "fair_egp_24k_g": 6592.97,
+    "fair_egp_21k_g": 5768.85,
+    "fair_egp_18k_g": 4944.73,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4322.11,
+      "high": 4362.55,
+      "low": 4321.4,
+      "close": 4358.26
+    }
+  },
+  {
+    "date": "2025-12-18",
+    "xau_usd_oz": 4331.84,
+    "xau_usd_24k_g": 139.27,
+    "xau_usd_21k_g": 121.86,
+    "official_usd_egp": 47.596,
+    "fair_egp_24k_g": 6628.77,
+    "fair_egp_21k_g": 5800.18,
+    "fair_egp_18k_g": 4971.58,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4358.26,
+      "high": 4384.99,
+      "low": 4322.45,
+      "close": 4348.19
+    }
+  },
+  {
+    "date": "2025-12-19",
+    "xau_usd_oz": 4327.04,
+    "xau_usd_24k_g": 139.12,
+    "xau_usd_21k_g": 121.73,
+    "official_usd_egp": 47.5237,
+    "fair_egp_24k_g": 6611.39,
+    "fair_egp_21k_g": 5784.97,
+    "fair_egp_18k_g": 4958.55,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4348.25,
+      "high": 4367.99,
+      "low": 4325.56,
+      "close": 4351.32
+    }
+  },
+  {
+    "date": "2025-12-20",
+    "xau_usd_oz": 4338.54,
+    "xau_usd_24k_g": 139.49,
+    "xau_usd_21k_g": 122.05,
+    "official_usd_egp": 47.7044,
+    "fair_egp_24k_g": 6654.15,
+    "fair_egp_21k_g": 5822.38,
+    "fair_egp_18k_g": 4990.61,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4351.32,
+      "high": 4359.06,
+      "low": 4350.65,
+      "close": 4352.06
+    }
+  },
+  {
+    "date": "2025-12-21",
+    "xau_usd_oz": 4338.54,
+    "xau_usd_24k_g": 139.49,
+    "xau_usd_21k_g": 122.05,
+    "official_usd_egp": 47.6203,
+    "fair_egp_24k_g": 6642.43,
+    "fair_egp_21k_g": 5812.13,
+    "fair_egp_18k_g": 4981.82,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4352.07,
+      "high": 4368.59,
+      "low": 4350.72,
+      "close": 4367.25
+    }
+  },
+  {
+    "date": "2025-12-22",
+    "xau_usd_oz": 4380.04,
+    "xau_usd_24k_g": 140.82,
+    "xau_usd_21k_g": 123.22,
+    "official_usd_egp": 47.6509,
+    "fair_egp_24k_g": 6710.26,
+    "fair_egp_21k_g": 5871.48,
+    "fair_egp_18k_g": 5032.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4367.35,
+      "high": 4484.99,
+      "low": 4367.35,
+      "close": 4484.98
+    }
+  },
+  {
+    "date": "2025-12-23",
+    "xau_usd_oz": 4483.92,
+    "xau_usd_24k_g": 144.16,
+    "xau_usd_21k_g": 126.14,
+    "official_usd_egp": 47.419,
+    "fair_egp_24k_g": 6835.99,
+    "fair_egp_21k_g": 5981.5,
+    "fair_egp_18k_g": 5127.0,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4484.98,
+      "high": 4539.06,
+      "low": 4451.01,
+      "close": 4531.01
+    }
+  },
+  {
+    "date": "2025-12-24",
+    "xau_usd_oz": 4516.97,
+    "xau_usd_24k_g": 145.22,
+    "xau_usd_21k_g": 127.07,
+    "official_usd_egp": 47.4832,
+    "fair_egp_24k_g": 6895.7,
+    "fair_egp_21k_g": 6033.74,
+    "fair_egp_18k_g": 5171.77,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4531.01,
+      "high": 4544.86,
+      "low": 4466.0,
+      "close": 4496.84
+    }
+  },
+  {
+    "date": "2025-12-25",
+    "xau_usd_oz": 4480.03,
+    "xau_usd_24k_g": 144.04,
+    "xau_usd_21k_g": 126.03,
+    "official_usd_egp": 47.5401,
+    "fair_egp_24k_g": 6847.5,
+    "fair_egp_21k_g": 5991.56,
+    "fair_egp_18k_g": 5135.62,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4496.84,
+      "high": 4520.19,
+      "low": 4490.49,
+      "close": 4516.05
+    }
+  },
+  {
+    "date": "2025-12-26",
+    "xau_usd_oz": 4499.84,
+    "xau_usd_24k_g": 144.67,
+    "xau_usd_21k_g": 126.59,
+    "official_usd_egp": 47.5139,
+    "fair_egp_24k_g": 6873.99,
+    "fair_egp_21k_g": 6014.74,
+    "fair_egp_18k_g": 5155.49,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4516.09,
+      "high": 4572.4,
+      "low": 4508.66,
+      "close": 4557.34
+    }
+  },
+  {
+    "date": "2025-12-27",
+    "xau_usd_oz": 4532.62,
+    "xau_usd_24k_g": 145.73,
+    "xau_usd_21k_g": 127.51,
+    "official_usd_egp": 47.5542,
+    "fair_egp_24k_g": 6929.94,
+    "fair_egp_21k_g": 6063.69,
+    "fair_egp_18k_g": 5197.45,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4557.33,
+      "high": 4575.66,
+      "low": 4540.78,
+      "close": 4571.49
+    }
+  },
+  {
+    "date": "2025-12-28",
+    "xau_usd_oz": 4532.62,
+    "xau_usd_24k_g": 145.73,
+    "xau_usd_21k_g": 127.51,
+    "official_usd_egp": 47.5919,
+    "fair_egp_24k_g": 6935.42,
+    "fair_egp_21k_g": 6068.5,
+    "fair_egp_18k_g": 5201.57,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4571.74,
+      "high": 4577.99,
+      "low": 4548.25,
+      "close": 4549.54
+    }
+  },
+  {
+    "date": "2025-12-29",
+    "xau_usd_oz": 4505.49,
+    "xau_usd_24k_g": 144.86,
+    "xau_usd_21k_g": 126.75,
+    "official_usd_egp": 47.5397,
+    "fair_egp_24k_g": 6886.37,
+    "fair_egp_21k_g": 6025.57,
+    "fair_egp_18k_g": 5164.77,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4549.75,
+      "high": 4549.99,
+      "low": 4330.0,
+      "close": 4364.34
+    }
+  },
+  {
+    "date": "2025-12-30",
+    "xau_usd_oz": 4356.15,
+    "xau_usd_24k_g": 140.05,
+    "xau_usd_21k_g": 122.55,
+    "official_usd_egp": 47.6711,
+    "fair_egp_24k_g": 6676.5,
+    "fair_egp_21k_g": 5841.94,
+    "fair_egp_18k_g": 5007.38,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4364.34,
+      "high": 4422.79,
+      "low": 4346.82,
+      "close": 4360.54
+    }
+  },
+  {
+    "date": "2025-12-31",
+    "xau_usd_oz": 4370.04,
+    "xau_usd_24k_g": 140.5,
+    "xau_usd_21k_g": 122.94,
+    "official_usd_egp": 47.7182,
+    "fair_egp_24k_g": 6704.41,
+    "fair_egp_21k_g": 5866.36,
+    "fair_egp_18k_g": 5028.31,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4360.55,
+      "high": 4386.25,
+      "low": 4295.94,
+      "close": 4336.99
+    }
+  },
+  {
+    "date": "2026-01-01",
+    "xau_usd_oz": 4315.1,
+    "xau_usd_24k_g": 138.73,
+    "xau_usd_21k_g": 121.39,
+    "official_usd_egp": 47.7032,
+    "fair_egp_24k_g": 6618.03,
+    "fair_egp_21k_g": 5790.78,
+    "fair_egp_18k_g": 4963.53,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4337.0,
+      "high": 4364.0,
+      "low": 4335.13,
+      "close": 4362.83
+    }
+  },
+  {
+    "date": "2026-01-02",
+    "xau_usd_oz": 4348.33,
+    "xau_usd_24k_g": 139.8,
+    "xau_usd_21k_g": 122.33,
+    "official_usd_egp": 47.6627,
+    "fair_egp_24k_g": 6663.35,
+    "fair_egp_21k_g": 5830.43,
+    "fair_egp_18k_g": 4997.51,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4362.84,
+      "high": 4414.83,
+      "low": 4326.34,
+      "close": 4340.85
+    }
+  },
+  {
+    "date": "2026-01-03",
+    "xau_usd_oz": 4330.49,
+    "xau_usd_24k_g": 139.23,
+    "xau_usd_21k_g": 121.82,
+    "official_usd_egp": 47.7784,
+    "fair_egp_24k_g": 6652.12,
+    "fair_egp_21k_g": 5820.61,
+    "fair_egp_18k_g": 4989.09,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4340.85,
+      "high": 4374.96,
+      "low": 4338.0,
+      "close": 4355.79
+    }
+  },
+  {
+    "date": "2026-01-04",
+    "xau_usd_oz": 4330.49,
+    "xau_usd_24k_g": 139.23,
+    "xau_usd_21k_g": 121.83,
+    "official_usd_egp": 47.7006,
+    "fair_egp_24k_g": 6641.29,
+    "fair_egp_21k_g": 5811.13,
+    "fair_egp_18k_g": 4980.97,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4355.8,
+      "high": 4387.08,
+      "low": 4346.89,
+      "close": 4384.45
+    }
+  },
+  {
+    "date": "2026-01-05",
+    "xau_usd_oz": 4395.91,
+    "xau_usd_24k_g": 141.33,
+    "xau_usd_21k_g": 123.67,
+    "official_usd_egp": 47.8883,
+    "fair_egp_24k_g": 6768.14,
+    "fair_egp_21k_g": 5922.12,
+    "fair_egp_18k_g": 5076.11,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4384.25,
+      "high": 4467.16,
+      "low": 4382.6,
+      "close": 4445.45
+    }
+  },
+  {
+    "date": "2026-01-06",
+    "xau_usd_oz": 4452.18,
+    "xau_usd_24k_g": 143.14,
+    "xau_usd_21k_g": 125.25,
+    "official_usd_egp": 47.3243,
+    "fair_egp_24k_g": 6774.05,
+    "fair_egp_21k_g": 5927.29,
+    "fair_egp_18k_g": 5080.53,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4445.45,
+      "high": 4517.0,
+      "low": 4431.4,
+      "close": 4509.8
+    }
+  },
+  {
+    "date": "2026-01-07",
+    "xau_usd_oz": 4467.41,
+    "xau_usd_24k_g": 143.63,
+    "xau_usd_21k_g": 125.68,
+    "official_usd_egp": 47.2575,
+    "fair_egp_24k_g": 6787.63,
+    "fair_egp_21k_g": 5939.18,
+    "fair_egp_18k_g": 5090.72,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4509.79,
+      "high": 4510.2,
+      "low": 4439.15,
+      "close": 4477.97
+    }
+  },
+  {
+    "date": "2026-01-08",
+    "xau_usd_oz": 4443.86,
+    "xau_usd_24k_g": 142.87,
+    "xau_usd_21k_g": 125.01,
+    "official_usd_egp": 47.2509,
+    "fair_egp_24k_g": 6750.89,
+    "fair_egp_21k_g": 5907.03,
+    "fair_egp_18k_g": 5063.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4477.97,
+      "high": 4490.0,
+      "low": 4422.05,
+      "close": 4482.19
+    }
+  },
+  {
+    "date": "2026-01-09",
+    "xau_usd_oz": 4473.92,
+    "xau_usd_24k_g": 143.84,
+    "xau_usd_21k_g": 125.86,
+    "official_usd_egp": 47.2398,
+    "fair_egp_24k_g": 6794.96,
+    "fair_egp_21k_g": 5945.59,
+    "fair_egp_18k_g": 5096.22,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4482.2,
+      "high": 4519.13,
+      "low": 4464.81,
+      "close": 4508.45
+    }
+  },
+  {
+    "date": "2026-01-10",
+    "xau_usd_oz": 4509.81,
+    "xau_usd_24k_g": 144.99,
+    "xau_usd_21k_g": 126.87,
+    "official_usd_egp": 47.395,
+    "fair_egp_24k_g": 6871.98,
+    "fair_egp_21k_g": 6012.98,
+    "fair_egp_18k_g": 5153.98,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4508.46,
+      "high": 4523.43,
+      "low": 4506.05,
+      "close": 4523.42
+    }
+  },
+  {
+    "date": "2026-01-11",
+    "xau_usd_oz": 4509.81,
+    "xau_usd_24k_g": 144.99,
+    "xau_usd_21k_g": 126.87,
+    "official_usd_egp": 47.2723,
+    "fair_egp_24k_g": 6854.2,
+    "fair_egp_21k_g": 5997.42,
+    "fair_egp_18k_g": 5140.65,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4523.43,
+      "high": 4549.35,
+      "low": 4501.9,
+      "close": 4544.29
+    }
+  },
+  {
+    "date": "2026-01-12",
+    "xau_usd_oz": 4568.69,
+    "xau_usd_24k_g": 146.89,
+    "xau_usd_21k_g": 128.53,
+    "official_usd_egp": 47.3033,
+    "fair_egp_24k_g": 6948.23,
+    "fair_egp_21k_g": 6079.7,
+    "fair_egp_18k_g": 5211.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4544.35,
+      "high": 4638.88,
+      "low": 4541.04,
+      "close": 4615.31
+    }
+  },
+  {
+    "date": "2026-01-13",
+    "xau_usd_oz": 4585.44,
+    "xau_usd_24k_g": 147.43,
+    "xau_usd_21k_g": 129.0,
+    "official_usd_egp": 47.1561,
+    "fair_egp_24k_g": 6952.0,
+    "fair_egp_21k_g": 6083.0,
+    "fair_egp_18k_g": 5214.0,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4615.3,
+      "high": 4646.99,
+      "low": 4568.2,
+      "close": 4604.97
+    }
+  },
+  {
+    "date": "2026-01-14",
+    "xau_usd_oz": 4618.79,
+    "xau_usd_24k_g": 148.5,
+    "xau_usd_21k_g": 129.94,
+    "official_usd_egp": 47.0997,
+    "fair_egp_24k_g": 6994.2,
+    "fair_egp_21k_g": 6119.93,
+    "fair_egp_18k_g": 5245.65,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4604.97,
+      "high": 4649.16,
+      "low": 4603.96,
+      "close": 4628.41
+    }
+  },
+  {
+    "date": "2026-01-15",
+    "xau_usd_oz": 4607.16,
+    "xau_usd_24k_g": 148.12,
+    "xau_usd_21k_g": 129.61,
+    "official_usd_egp": 47.3082,
+    "fair_egp_24k_g": 7007.46,
+    "fair_egp_21k_g": 6131.53,
+    "fair_egp_18k_g": 5255.6,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4628.41,
+      "high": 4634.0,
+      "low": 4540.0,
+      "close": 4623.99
+    }
+  },
+  {
+    "date": "2026-01-16",
+    "xau_usd_oz": 4603.02,
+    "xau_usd_24k_g": 147.99,
+    "xau_usd_21k_g": 129.49,
+    "official_usd_egp": 47.2488,
+    "fair_egp_24k_g": 6992.38,
+    "fair_egp_21k_g": 6118.33,
+    "fair_egp_18k_g": 5244.29,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4623.98,
+      "high": 4629.64,
+      "low": 4558.13,
+      "close": 4603.15
+    }
+  },
+  {
+    "date": "2026-01-17",
+    "xau_usd_oz": 4595.26,
+    "xau_usd_24k_g": 147.74,
+    "xau_usd_21k_g": 129.27,
+    "official_usd_egp": 47.101,
+    "fair_egp_24k_g": 6958.74,
+    "fair_egp_21k_g": 6088.9,
+    "fair_egp_18k_g": 5219.06,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4603.16,
+      "high": 4613.02,
+      "low": 4602.93,
+      "close": 4611.39
+    }
+  },
+  {
+    "date": "2026-01-18",
+    "xau_usd_oz": 4595.27,
+    "xau_usd_24k_g": 147.74,
+    "xau_usd_21k_g": 129.27,
+    "official_usd_egp": 47.2098,
+    "fair_egp_24k_g": 6974.84,
+    "fair_egp_21k_g": 6102.98,
+    "fair_egp_18k_g": 5231.13,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4611.4,
+      "high": 4700.0,
+      "low": 4611.39,
+      "close": 4685.6
+    }
+  },
+  {
+    "date": "2026-01-19",
+    "xau_usd_oz": 4660.87,
+    "xau_usd_24k_g": 149.85,
+    "xau_usd_21k_g": 131.12,
+    "official_usd_egp": 47.077,
+    "fair_egp_24k_g": 7054.52,
+    "fair_egp_21k_g": 6172.71,
+    "fair_egp_18k_g": 5290.89,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4685.55,
+      "high": 4696.1,
+      "low": 4666.0,
+      "close": 4683.97
+    }
+  },
+  {
+    "date": "2026-01-20",
+    "xau_usd_oz": 4667.72,
+    "xau_usd_24k_g": 150.07,
+    "xau_usd_21k_g": 131.31,
+    "official_usd_egp": 47.4244,
+    "fair_egp_24k_g": 7117.02,
+    "fair_egp_21k_g": 6227.39,
+    "fair_egp_18k_g": 5337.76,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4683.97,
+      "high": 4840.39,
+      "low": 4676.16,
+      "close": 4806.7
+    }
+  },
+  {
+    "date": "2026-01-21",
+    "xau_usd_oz": 4826.78,
+    "xau_usd_24k_g": 155.18,
+    "xau_usd_21k_g": 135.79,
+    "official_usd_egp": 47.4674,
+    "fair_egp_24k_g": 7366.21,
+    "fair_egp_21k_g": 6445.44,
+    "fair_egp_18k_g": 5524.66,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4806.79,
+      "high": 4915.0,
+      "low": 4785.42,
+      "close": 4800.05
+    }
+  },
+  {
+    "date": "2026-01-22",
+    "xau_usd_oz": 4793.85,
+    "xau_usd_24k_g": 154.13,
+    "xau_usd_21k_g": 134.86,
+    "official_usd_egp": 47.3935,
+    "fair_egp_24k_g": 7304.55,
+    "fair_egp_21k_g": 6391.48,
+    "fair_egp_18k_g": 5478.41,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4800.05,
+      "high": 4982.11,
+      "low": 4790.91,
+      "close": 4979.98
+    }
+  },
+  {
+    "date": "2026-01-23",
+    "xau_usd_oz": 4951.87,
+    "xau_usd_24k_g": 159.21,
+    "xau_usd_21k_g": 139.31,
+    "official_usd_egp": 47.073,
+    "fair_egp_24k_g": 7494.32,
+    "fair_egp_21k_g": 6557.53,
+    "fair_egp_18k_g": 5620.74,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4980.0,
+      "high": 5009.96,
+      "low": 4918.79,
+      "close": 5007.31
+    }
+  },
+  {
+    "date": "2026-01-24",
+    "xau_usd_oz": 4982.41,
+    "xau_usd_24k_g": 160.19,
+    "xau_usd_21k_g": 140.16,
+    "official_usd_egp": 47.1031,
+    "fair_egp_24k_g": 7545.37,
+    "fair_egp_21k_g": 6602.2,
+    "fair_egp_18k_g": 5659.03,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5007.31,
+      "high": 5125.43,
+      "low": 5005.23,
+      "close": 5069.89
+    }
+  },
+  {
+    "date": "2026-01-25",
+    "xau_usd_oz": 4982.43,
+    "xau_usd_24k_g": 160.19,
+    "xau_usd_21k_g": 140.17,
+    "official_usd_egp": 47.1299,
+    "fair_egp_24k_g": 7549.67,
+    "fair_egp_21k_g": 6605.96,
+    "fair_egp_18k_g": 5662.26,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5069.89,
+      "high": 5127.0,
+      "low": 5031.0,
+      "close": 5070.35
+    }
+  },
+  {
+    "date": "2026-01-26",
+    "xau_usd_oz": 5087.95,
+    "xau_usd_24k_g": 163.58,
+    "xau_usd_21k_g": 143.13,
+    "official_usd_egp": 46.9373,
+    "fair_egp_24k_g": 7678.06,
+    "fair_egp_21k_g": 6718.3,
+    "fair_egp_18k_g": 5758.55,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5070.35,
+      "high": 5150.0,
+      "low": 4991.1,
+      "close": 5058.04
+    }
+  },
+  {
+    "date": "2026-01-27",
+    "xau_usd_oz": 5062.08,
+    "xau_usd_24k_g": 162.75,
+    "xau_usd_21k_g": 142.41,
+    "official_usd_egp": 47.0641,
+    "fair_egp_24k_g": 7659.66,
+    "fair_egp_21k_g": 6702.2,
+    "fair_egp_18k_g": 5744.74,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5058.04,
+      "high": 5235.0,
+      "low": 5028.88,
+      "close": 5192.99
+    }
+  },
+  {
+    "date": "2026-01-28",
+    "xau_usd_oz": 5204.06,
+    "xau_usd_24k_g": 167.31,
+    "xau_usd_21k_g": 146.4,
+    "official_usd_egp": 47.0016,
+    "fair_egp_24k_g": 7864.04,
+    "fair_egp_21k_g": 6881.04,
+    "fair_egp_18k_g": 5898.03,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5193.0,
+      "high": 5615.97,
+      "low": 5180.0,
+      "close": 5541.45
+    }
+  },
+  {
+    "date": "2026-01-29",
+    "xau_usd_oz": 5539.35,
+    "xau_usd_24k_g": 178.09,
+    "xau_usd_21k_g": 155.83,
+    "official_usd_egp": 46.8259,
+    "fair_egp_24k_g": 8339.42,
+    "fair_egp_21k_g": 7296.99,
+    "fair_egp_18k_g": 6254.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5541.46,
+      "high": 5650.86,
+      "low": 5181.23,
+      "close": 5479.54
+    }
+  },
+  {
+    "date": "2026-01-30",
+    "xau_usd_oz": 5163.11,
+    "xau_usd_24k_g": 166.0,
+    "xau_usd_21k_g": 145.25,
+    "official_usd_egp": 46.85,
+    "fair_egp_24k_g": 7777.0,
+    "fair_egp_21k_g": 6804.88,
+    "fair_egp_18k_g": 5832.75,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5479.54,
+      "high": 5490.34,
+      "low": 4754.06,
+      "close": 4924.45
+    }
+  },
+  {
+    "date": "2026-01-31",
+    "xau_usd_oz": 4865.35,
+    "xau_usd_24k_g": 156.42,
+    "xau_usd_21k_g": 136.87,
+    "official_usd_egp": 47.1217,
+    "fair_egp_24k_g": 7371.0,
+    "fair_egp_21k_g": 6449.62,
+    "fair_egp_18k_g": 5528.25,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4924.45,
+      "high": 4991.03,
+      "low": 4800.0,
+      "close": 4839.88
+    }
+  },
+  {
+    "date": "2026-02-01",
+    "xau_usd_oz": 4865.36,
+    "xau_usd_24k_g": 156.42,
+    "xau_usd_21k_g": 136.87,
+    "official_usd_egp": 46.9639,
+    "fair_egp_24k_g": 7346.32,
+    "fair_egp_21k_g": 6428.03,
+    "fair_egp_18k_g": 5509.74,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4839.88,
+      "high": 4902.0,
+      "low": 4715.0,
+      "close": 4754.4
+    }
+  },
+  {
+    "date": "2026-02-02",
+    "xau_usd_oz": 4766.5,
+    "xau_usd_24k_g": 153.25,
+    "xau_usd_21k_g": 134.09,
+    "official_usd_egp": 47.1031,
+    "fair_egp_24k_g": 7218.39,
+    "fair_egp_21k_g": 6316.09,
+    "fair_egp_18k_g": 5413.79,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4754.64,
+      "high": 4895.0,
+      "low": 4463.73,
+      "close": 4794.36
+    }
+  },
+  {
+    "date": "2026-02-03",
+    "xau_usd_oz": 4779.48,
+    "xau_usd_24k_g": 153.66,
+    "xau_usd_21k_g": 134.46,
+    "official_usd_egp": 47.0942,
+    "fair_egp_24k_g": 7236.68,
+    "fair_egp_21k_g": 6332.09,
+    "fair_egp_18k_g": 5427.51,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4794.37,
+      "high": 5018.0,
+      "low": 4770.84,
+      "close": 4962.85
+    }
+  },
+  {
+    "date": "2026-02-04",
+    "xau_usd_oz": 5046.84,
+    "xau_usd_24k_g": 162.26,
+    "xau_usd_21k_g": 141.98,
+    "official_usd_egp": 46.9785,
+    "fair_egp_24k_g": 7622.72,
+    "fair_egp_21k_g": 6669.88,
+    "fair_egp_18k_g": 5717.04,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4962.86,
+      "high": 5118.0,
+      "low": 4871.44,
+      "close": 5030.9
+    }
+  },
+  {
+    "date": "2026-02-05",
+    "xau_usd_oz": 4926.84,
+    "xau_usd_24k_g": 158.4,
+    "xau_usd_21k_g": 138.6,
+    "official_usd_egp": 46.8966,
+    "fair_egp_24k_g": 7428.49,
+    "fair_egp_21k_g": 6499.93,
+    "fair_egp_18k_g": 5571.37,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5030.99,
+      "high": 5044.04,
+      "low": 4697.54,
+      "close": 4699.98
+    }
+  },
+  {
+    "date": "2026-02-06",
+    "xau_usd_oz": 4830.0,
+    "xau_usd_24k_g": 155.29,
+    "xau_usd_21k_g": 135.88,
+    "official_usd_egp": 46.8878,
+    "fair_egp_24k_g": 7281.11,
+    "fair_egp_21k_g": 6370.97,
+    "fair_egp_18k_g": 5460.83,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4699.97,
+      "high": 4970.0,
+      "low": 4600.84,
+      "close": 4942.27
+    }
+  },
+  {
+    "date": "2026-02-07",
+    "xau_usd_oz": 4959.03,
+    "xau_usd_24k_g": 159.44,
+    "xau_usd_21k_g": 139.51,
+    "official_usd_egp": 46.7311,
+    "fair_egp_24k_g": 7450.64,
+    "fair_egp_21k_g": 6519.31,
+    "fair_egp_18k_g": 5587.98,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4942.28,
+      "high": 4997.74,
+      "low": 4924.26,
+      "close": 4992.63
+    }
+  },
+  {
+    "date": "2026-02-08",
+    "xau_usd_oz": 4959.02,
+    "xau_usd_24k_g": 159.44,
+    "xau_usd_21k_g": 139.51,
+    "official_usd_egp": 46.9104,
+    "fair_egp_24k_g": 7479.21,
+    "fair_egp_21k_g": 6544.31,
+    "fair_egp_18k_g": 5609.41,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4992.63,
+      "high": 5049.57,
+      "low": 4983.61,
+      "close": 5043.44
+    }
+  },
+  {
+    "date": "2026-02-09",
+    "xau_usd_oz": 4996.37,
+    "xau_usd_24k_g": 160.64,
+    "xau_usd_21k_g": 140.56,
+    "official_usd_egp": 46.7698,
+    "fair_egp_24k_g": 7512.97,
+    "fair_egp_21k_g": 6573.85,
+    "fair_egp_18k_g": 5634.73,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5043.41,
+      "high": 5096.62,
+      "low": 4973.92,
+      "close": 5036.85
+    }
+  },
+  {
+    "date": "2026-02-10",
+    "xau_usd_oz": 5040.57,
+    "xau_usd_24k_g": 162.06,
+    "xau_usd_21k_g": 141.8,
+    "official_usd_egp": 46.8629,
+    "fair_egp_24k_g": 7594.52,
+    "fair_egp_21k_g": 6645.21,
+    "fair_egp_18k_g": 5695.89,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5036.99,
+      "high": 5084.85,
+      "low": 5007.88,
+      "close": 5044.3
+    }
+  },
+  {
+    "date": "2026-02-11",
+    "xau_usd_oz": 5054.55,
+    "xau_usd_24k_g": 162.51,
+    "xau_usd_21k_g": 142.19,
+    "official_usd_egp": 46.796,
+    "fair_egp_24k_g": 7604.7,
+    "fair_egp_21k_g": 6654.11,
+    "fair_egp_18k_g": 5703.53,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5044.3,
+      "high": 5133.18,
+      "low": 5032.0,
+      "close": 5073.02
+    }
+  },
+  {
+    "date": "2026-02-12",
+    "xau_usd_oz": 5054.75,
+    "xau_usd_24k_g": 162.51,
+    "xau_usd_21k_g": 142.2,
+    "official_usd_egp": 46.7639,
+    "fair_egp_24k_g": 7599.79,
+    "fair_egp_21k_g": 6649.82,
+    "fair_egp_18k_g": 5699.85,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5073.1,
+      "high": 5100.4,
+      "low": 4894.13,
+      "close": 4928.02
+    }
+  },
+  {
+    "date": "2026-02-13",
+    "xau_usd_oz": 4976.73,
+    "xau_usd_24k_g": 160.01,
+    "xau_usd_21k_g": 140.0,
+    "official_usd_egp": 46.8471,
+    "fair_egp_24k_g": 7495.8,
+    "fair_egp_21k_g": 6558.83,
+    "fair_egp_18k_g": 5621.85,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4928.02,
+      "high": 5053.08,
+      "low": 4921.42,
+      "close": 5045.26
+    }
+  },
+  {
+    "date": "2026-02-14",
+    "xau_usd_oz": 5043.11,
+    "xau_usd_24k_g": 162.14,
+    "xau_usd_21k_g": 141.87,
+    "official_usd_egp": 46.6161,
+    "fair_egp_24k_g": 7558.32,
+    "fair_egp_21k_g": 6613.53,
+    "fair_egp_18k_g": 5668.74,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5045.12,
+      "high": 5046.94,
+      "low": 5021.2,
+      "close": 5023.84
+    }
+  },
+  {
+    "date": "2026-02-15",
+    "xau_usd_oz": 5043.09,
+    "xau_usd_24k_g": 162.14,
+    "xau_usd_21k_g": 141.87,
+    "official_usd_egp": 46.7538,
+    "fair_egp_24k_g": 7580.61,
+    "fair_egp_21k_g": 6633.04,
+    "fair_egp_18k_g": 5685.46,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5023.84,
+      "high": 5050.32,
+      "low": 5011.19,
+      "close": 5024.9
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "xau_usd_oz": 5004.73,
+    "xau_usd_24k_g": 160.91,
+    "xau_usd_21k_g": 140.79,
+    "official_usd_egp": 46.6798,
+    "fair_egp_24k_g": 7511.06,
+    "fair_egp_21k_g": 6572.18,
+    "fair_egp_18k_g": 5633.29,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5024.86,
+      "high": 5033.02,
+      "low": 4972.82,
+      "close": 4998.59
+    }
+  },
+  {
+    "date": "2026-02-17",
+    "xau_usd_oz": 4963.54,
+    "xau_usd_24k_g": 159.58,
+    "xau_usd_21k_g": 139.63,
+    "official_usd_egp": 46.7227,
+    "fair_egp_24k_g": 7456.09,
+    "fair_egp_21k_g": 6524.08,
+    "fair_egp_18k_g": 5592.06,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4998.6,
+      "high": 4999.57,
+      "low": 4793.81,
+      "close": 4866.71
+    }
+  },
+  {
+    "date": "2026-02-18",
+    "xau_usd_oz": 4905.24,
+    "xau_usd_24k_g": 157.71,
+    "xau_usd_21k_g": 137.99,
+    "official_usd_egp": 46.9356,
+    "fair_egp_24k_g": 7402.08,
+    "fair_egp_21k_g": 6476.82,
+    "fair_egp_18k_g": 5551.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4866.71,
+      "high": 5014.27,
+      "low": 4866.23,
+      "close": 4979.96
+    }
+  },
+  {
+    "date": "2026-02-19",
+    "xau_usd_oz": 4973.04,
+    "xau_usd_24k_g": 159.89,
+    "xau_usd_21k_g": 139.9,
+    "official_usd_egp": 46.914,
+    "fair_egp_24k_g": 7500.94,
+    "fair_egp_21k_g": 6563.32,
+    "fair_egp_18k_g": 5625.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4979.96,
+      "high": 5030.05,
+      "low": 4966.07,
+      "close": 4997.71
+    }
+  },
+  {
+    "date": "2026-02-20",
+    "xau_usd_oz": 4999.06,
+    "xau_usd_24k_g": 160.72,
+    "xau_usd_21k_g": 140.63,
+    "official_usd_egp": 47.5029,
+    "fair_egp_24k_g": 7634.82,
+    "fair_egp_21k_g": 6680.47,
+    "fair_egp_18k_g": 5726.12,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4997.7,
+      "high": 5121.75,
+      "low": 4995.41,
+      "close": 5116.08
+    }
+  },
+  {
+    "date": "2026-02-21",
+    "xau_usd_oz": 5098.51,
+    "xau_usd_24k_g": 163.92,
+    "xau_usd_21k_g": 143.43,
+    "official_usd_egp": 47.5328,
+    "fair_egp_24k_g": 7791.62,
+    "fair_egp_21k_g": 6817.67,
+    "fair_egp_18k_g": 5843.71,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5116.08,
+      "high": 5155.77,
+      "low": 5112.83,
+      "close": 5141.88
+    }
+  },
+  {
+    "date": "2026-02-22",
+    "xau_usd_oz": 5098.51,
+    "xau_usd_24k_g": 163.92,
+    "xau_usd_21k_g": 143.43,
+    "official_usd_egp": 47.5729,
+    "fair_egp_24k_g": 7798.2,
+    "fair_egp_21k_g": 6823.42,
+    "fair_egp_18k_g": 5848.65,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5141.88,
+      "high": 5192.92,
+      "low": 5123.54,
+      "close": 5186.69
+    }
+  },
+  {
+    "date": "2026-02-23",
+    "xau_usd_oz": 5175.18,
+    "xau_usd_24k_g": 166.39,
+    "xau_usd_21k_g": 145.59,
+    "official_usd_egp": 47.4791,
+    "fair_egp_24k_g": 7899.85,
+    "fair_egp_21k_g": 6912.37,
+    "fair_egp_18k_g": 5924.89,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5186.49,
+      "high": 5269.55,
+      "low": 5138.44,
+      "close": 5254.81
+    }
+  },
+  {
+    "date": "2026-02-24",
+    "xau_usd_oz": 5186.54,
+    "xau_usd_24k_g": 166.75,
+    "xau_usd_21k_g": 145.91,
+    "official_usd_egp": 47.7554,
+    "fair_egp_24k_g": 7963.27,
+    "fair_egp_21k_g": 6967.86,
+    "fair_egp_18k_g": 5972.45,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5254.8,
+      "high": 5254.8,
+      "low": 5116.6,
+      "close": 5164.9
+    }
+  },
+  {
+    "date": "2026-02-25",
+    "xau_usd_oz": 5183.8,
+    "xau_usd_24k_g": 166.66,
+    "xau_usd_21k_g": 145.83,
+    "official_usd_egp": 47.8142,
+    "fair_egp_24k_g": 7968.86,
+    "fair_egp_21k_g": 6972.75,
+    "fair_egp_18k_g": 5976.64,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5164.91,
+      "high": 5228.0,
+      "low": 5156.01,
+      "close": 5175.31
+    }
+  },
+  {
+    "date": "2026-02-26",
+    "xau_usd_oz": 5177.11,
+    "xau_usd_24k_g": 166.45,
+    "xau_usd_21k_g": 145.64,
+    "official_usd_egp": 47.981,
+    "fair_egp_24k_g": 7986.34,
+    "fair_egp_21k_g": 6988.05,
+    "fair_egp_18k_g": 5989.76,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5175.74,
+      "high": 5210.25,
+      "low": 5143.0,
+      "close": 5195.26
+    }
+  },
+  {
+    "date": "2026-02-27",
+    "xau_usd_oz": 5183.94,
+    "xau_usd_24k_g": 166.67,
+    "xau_usd_21k_g": 145.83,
+    "official_usd_egp": 47.9472,
+    "fair_egp_24k_g": 7991.23,
+    "fair_egp_21k_g": 6992.33,
+    "fair_egp_18k_g": 5993.42,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5195.26,
+      "high": 5306.18,
+      "low": 5181.39,
+      "close": 5290.66
+    }
+  },
+  {
+    "date": "2026-02-28",
+    "xau_usd_oz": 5277.88,
+    "xau_usd_24k_g": 169.69,
+    "xau_usd_21k_g": 148.48,
+    "official_usd_egp": 47.493,
+    "fair_egp_24k_g": 8058.98,
+    "fair_egp_21k_g": 7051.6,
+    "fair_egp_18k_g": 6044.23,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5290.66,
+      "high": 5600.0,
+      "low": 5284.61,
+      "close": 5369.78
+    }
+  },
+  {
+    "date": "2026-03-01",
+    "xau_usd_oz": 5277.89,
+    "xau_usd_24k_g": 169.69,
+    "xau_usd_21k_g": 148.48,
+    "official_usd_egp": 47.7307,
+    "fair_egp_24k_g": 8099.33,
+    "fair_egp_21k_g": 7086.91,
+    "fair_egp_18k_g": 6074.5,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5369.79,
+      "high": 5448.09,
+      "low": 5286.25,
+      "close": 5436.45
+    }
+  },
+  {
+    "date": "2026-03-02",
+    "xau_usd_oz": 5338.09,
+    "xau_usd_24k_g": 171.62,
+    "xau_usd_21k_g": 150.17,
+    "official_usd_egp": 48.2121,
+    "fair_egp_24k_g": 8274.34,
+    "fair_egp_21k_g": 7240.05,
+    "fair_egp_18k_g": 6205.76,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5436.6,
+      "high": 5459.65,
+      "low": 5275.22,
+      "close": 5360.01
+    }
+  },
+  {
+    "date": "2026-03-03",
+    "xau_usd_oz": 5358.05,
+    "xau_usd_24k_g": 172.27,
+    "xau_usd_21k_g": 150.73,
+    "official_usd_egp": 49.2168,
+    "fair_egp_24k_g": 8478.34,
+    "fair_egp_21k_g": 7418.55,
+    "fair_egp_18k_g": 6358.76,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5360.44,
+      "high": 5400.0,
+      "low": 5027.33,
+      "close": 5142.55
+    }
+  },
+  {
+    "date": "2026-03-04",
+    "xau_usd_oz": 5174.22,
+    "xau_usd_24k_g": 166.36,
+    "xau_usd_21k_g": 145.56,
+    "official_usd_egp": 49.8817,
+    "fair_egp_24k_g": 8298.08,
+    "fair_egp_21k_g": 7260.82,
+    "fair_egp_18k_g": 6223.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5143.32,
+      "high": 5216.7,
+      "low": 5116.05,
+      "close": 5179.0
+    }
+  },
+  {
+    "date": "2026-03-05",
+    "xau_usd_oz": 5182.74,
+    "xau_usd_24k_g": 166.63,
+    "xau_usd_21k_g": 145.8,
+    "official_usd_egp": 50.1886,
+    "fair_egp_24k_g": 8362.87,
+    "fair_egp_21k_g": 7317.51,
+    "fair_egp_18k_g": 6272.15,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5179.0,
+      "high": 5202.0,
+      "low": 5064.0,
+      "close": 5098.75
+    }
+  },
+  {
+    "date": "2026-03-06",
+    "xau_usd_oz": 5129.74,
+    "xau_usd_24k_g": 164.92,
+    "xau_usd_21k_g": 144.31,
+    "official_usd_egp": 50.1019,
+    "fair_egp_24k_g": 8263.04,
+    "fair_egp_21k_g": 7230.16,
+    "fair_egp_18k_g": 6197.28,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5098.74,
+      "high": 5189.69,
+      "low": 5075.41,
+      "close": 5182.45
+    }
+  },
+  {
+    "date": "2026-03-07",
+    "xau_usd_oz": 5171.07,
+    "xau_usd_24k_g": 166.25,
+    "xau_usd_21k_g": 145.47,
+    "official_usd_egp": 50.3023,
+    "fair_egp_24k_g": 8362.95,
+    "fair_egp_21k_g": 7317.58,
+    "fair_egp_18k_g": 6272.21,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5182.44,
+      "high": 5188.85,
+      "low": 5162.0,
+      "close": 5172.35
+    }
+  },
+  {
+    "date": "2026-03-08",
+    "xau_usd_oz": 5171.07,
+    "xau_usd_24k_g": 166.25,
+    "xau_usd_21k_g": 145.47,
+    "official_usd_egp": 50.2249,
+    "fair_egp_24k_g": 8350.08,
+    "fair_egp_21k_g": 7306.32,
+    "fair_egp_18k_g": 6262.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5172.34,
+      "high": 5191.28,
+      "low": 5056.1,
+      "close": 5085.29
+    }
+  },
+  {
+    "date": "2026-03-09",
+    "xau_usd_oz": 5088.23,
+    "xau_usd_24k_g": 163.59,
+    "xau_usd_21k_g": 143.14,
+    "official_usd_egp": 50.8143,
+    "fair_egp_24k_g": 8312.72,
+    "fair_egp_21k_g": 7273.63,
+    "fair_egp_18k_g": 6234.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5085.01,
+      "high": 5158.91,
+      "low": 5030.0,
+      "close": 5143.8
+    }
+  },
+  {
+    "date": "2026-03-10",
+    "xau_usd_oz": 5182.17,
+    "xau_usd_24k_g": 166.61,
+    "xau_usd_21k_g": 145.78,
+    "official_usd_egp": 52.7878,
+    "fair_egp_24k_g": 8795.01,
+    "fair_egp_21k_g": 7695.64,
+    "fair_egp_18k_g": 6596.26,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5143.8,
+      "high": 5239.8,
+      "low": 5129.57,
+      "close": 5197.87
+    }
+  },
+  {
+    "date": "2026-03-11",
+    "xau_usd_oz": 5203.61,
+    "xau_usd_24k_g": 167.3,
+    "xau_usd_21k_g": 146.39,
+    "official_usd_egp": 51.9891,
+    "fair_egp_24k_g": 8697.79,
+    "fair_egp_21k_g": 7610.56,
+    "fair_egp_18k_g": 6523.34,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5197.87,
+      "high": 5221.34,
+      "low": 5136.37,
+      "close": 5136.84
+    }
+  },
+  {
+    "date": "2026-03-12",
+    "xau_usd_oz": 5165.26,
+    "xau_usd_24k_g": 166.07,
+    "xau_usd_21k_g": 145.31,
+    "official_usd_egp": 51.8785,
+    "fair_egp_24k_g": 8615.31,
+    "fair_egp_21k_g": 7538.4,
+    "fair_egp_18k_g": 6461.48,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5137.28,
+      "high": 5188.72,
+      "low": 5069.11,
+      "close": 5109.98
+    }
+  },
+  {
+    "date": "2026-03-13",
+    "xau_usd_oz": 5119.99,
+    "xau_usd_24k_g": 164.61,
+    "xau_usd_21k_g": 144.03,
+    "official_usd_egp": 52.355,
+    "fair_egp_24k_g": 8618.22,
+    "fair_egp_21k_g": 7540.95,
+    "fair_egp_18k_g": 6463.67,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5109.97,
+      "high": 5131.43,
+      "low": 5005.54,
+      "close": 5028.83
+    }
+  },
+  {
+    "date": "2026-03-14",
+    "xau_usd_oz": 5019.69,
+    "xau_usd_24k_g": 161.39,
+    "xau_usd_21k_g": 141.21,
+    "official_usd_egp": 52.2516,
+    "fair_egp_24k_g": 8432.72,
+    "fair_egp_21k_g": 7378.63,
+    "fair_egp_18k_g": 6324.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5028.83,
+      "high": 5047.18,
+      "low": 5018.51,
+      "close": 5020.6
+    }
+  },
+  {
+    "date": "2026-03-15",
+    "xau_usd_oz": 5019.69,
+    "xau_usd_24k_g": 161.39,
+    "xau_usd_21k_g": 141.21,
+    "official_usd_egp": 52.3583,
+    "fair_egp_24k_g": 8449.94,
+    "fair_egp_21k_g": 7393.7,
+    "fair_egp_18k_g": 6337.46,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5020.6,
+      "high": 5027.62,
+      "low": 4960.42,
+      "close": 4989.59
+    }
+  },
+  {
+    "date": "2026-03-16",
+    "xau_usd_oz": 5002.53,
+    "xau_usd_24k_g": 160.84,
+    "xau_usd_21k_g": 140.73,
+    "official_usd_egp": 52.618,
+    "fair_egp_24k_g": 8462.82,
+    "fair_egp_21k_g": 7404.97,
+    "fair_egp_18k_g": 6347.12,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4989.59,
+      "high": 5030.82,
+      "low": 4962.82,
+      "close": 5001.04
+    }
+  },
+  {
+    "date": "2026-03-17",
+    "xau_usd_oz": 5024.32,
+    "xau_usd_24k_g": 161.54,
+    "xau_usd_21k_g": 141.34,
+    "official_usd_egp": 52.4068,
+    "fair_egp_24k_g": 8465.56,
+    "fair_egp_21k_g": 7407.36,
+    "fair_egp_18k_g": 6349.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 5001.04,
+      "high": 5029.87,
+      "low": 4972.0,
+      "close": 4992.9
+    }
+  },
+  {
+    "date": "2026-03-18",
+    "xau_usd_oz": 5001.79,
+    "xau_usd_24k_g": 160.81,
+    "xau_usd_21k_g": 140.71,
+    "official_usd_egp": 52.2546,
+    "fair_egp_24k_g": 8403.13,
+    "fair_egp_21k_g": 7352.73,
+    "fair_egp_18k_g": 6302.34,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4992.9,
+      "high": 5006.75,
+      "low": 4800.0,
+      "close": 4829.04
+    }
+  },
+  {
+    "date": "2026-03-19",
+    "xau_usd_oz": 4861.62,
+    "xau_usd_24k_g": 156.3,
+    "xau_usd_21k_g": 136.77,
+    "official_usd_egp": 52.2532,
+    "fair_egp_24k_g": 8167.42,
+    "fair_egp_21k_g": 7146.49,
+    "fair_egp_18k_g": 6125.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4829.03,
+      "high": 4855.42,
+      "low": 4511.0,
+      "close": 4652.38
+    }
+  },
+  {
+    "date": "2026-03-20",
+    "xau_usd_oz": 4687.07,
+    "xau_usd_24k_g": 150.69,
+    "xau_usd_21k_g": 131.86,
+    "official_usd_egp": 52.2448,
+    "fair_egp_24k_g": 7872.9,
+    "fair_egp_21k_g": 6888.79,
+    "fair_egp_18k_g": 5904.68,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4652.39,
+      "high": 4739.74,
+      "low": 4497.35,
+      "close": 4509.76
+    }
+  },
+  {
+    "date": "2026-03-21",
+    "xau_usd_oz": 4497.44,
+    "xau_usd_24k_g": 144.6,
+    "xau_usd_21k_g": 126.52,
+    "official_usd_egp": 52.2361,
+    "fair_egp_24k_g": 7553.15,
+    "fair_egp_21k_g": 6609.0,
+    "fair_egp_18k_g": 5664.86,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4509.76,
+      "high": 4531.76,
+      "low": 4501.17,
+      "close": 4503.29
+    }
+  },
+  {
+    "date": "2026-03-22",
+    "xau_usd_oz": 4497.44,
+    "xau_usd_24k_g": 144.6,
+    "xau_usd_21k_g": 126.52,
+    "official_usd_egp": 52.3082,
+    "fair_egp_24k_g": 7563.56,
+    "fair_egp_21k_g": 6618.11,
+    "fair_egp_18k_g": 5672.67,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4503.3,
+      "high": 4541.88,
+      "low": 4450.48,
+      "close": 4474.61
+    }
+  },
+  {
+    "date": "2026-03-23",
+    "xau_usd_oz": 4373.25,
+    "xau_usd_24k_g": 140.6,
+    "xau_usd_21k_g": 123.03,
+    "official_usd_egp": 51.9731,
+    "fair_egp_24k_g": 7307.58,
+    "fair_egp_21k_g": 6394.14,
+    "fair_egp_18k_g": 5480.69,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4474.96,
+      "high": 4511.36,
+      "low": 4141.06,
+      "close": 4447.45
+    }
+  },
+  {
+    "date": "2026-03-24",
+    "xau_usd_oz": 4366.38,
+    "xau_usd_24k_g": 140.38,
+    "xau_usd_21k_g": 122.83,
+    "official_usd_egp": 52.3382,
+    "fair_egp_24k_g": 7347.35,
+    "fair_egp_21k_g": 6428.93,
+    "fair_egp_18k_g": 5510.51,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4447.5,
+      "high": 4554.99,
+      "low": 4319.46,
+      "close": 4549.65
+    }
+  },
+  {
+    "date": "2026-03-25",
+    "xau_usd_oz": 4596.38,
+    "xau_usd_24k_g": 147.78,
+    "xau_usd_21k_g": 129.3,
+    "official_usd_egp": 52.5851,
+    "fair_egp_24k_g": 7770.87,
+    "fair_egp_21k_g": 6799.51,
+    "fair_egp_18k_g": 5828.15,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4549.7,
+      "high": 4601.84,
+      "low": 4494.35,
+      "close": 4502.38
+    }
+  },
+  {
+    "date": "2026-03-26",
+    "xau_usd_oz": 4517.32,
+    "xau_usd_24k_g": 145.24,
+    "xau_usd_21k_g": 127.08,
+    "official_usd_egp": 52.5304,
+    "fair_egp_24k_g": 7629.25,
+    "fair_egp_21k_g": 6675.6,
+    "fair_egp_18k_g": 5721.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4502.38,
+      "high": 4545.11,
+      "low": 4361.07,
+      "close": 4411.6
+    }
+  },
+  {
+    "date": "2026-03-27",
+    "xau_usd_oz": 4433.01,
+    "xau_usd_24k_g": 142.52,
+    "xau_usd_21k_g": 124.71,
+    "official_usd_egp": 52.7027,
+    "fair_egp_24k_g": 7511.43,
+    "fair_egp_21k_g": 6572.51,
+    "fair_egp_18k_g": 5633.58,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4411.61,
+      "high": 4554.54,
+      "low": 4382.74,
+      "close": 4501.27
+    }
+  },
+  {
+    "date": "2026-03-28",
+    "xau_usd_oz": 4510.14,
+    "xau_usd_24k_g": 145.0,
+    "xau_usd_21k_g": 126.88,
+    "official_usd_egp": 52.6421,
+    "fair_egp_24k_g": 7633.34,
+    "fair_egp_21k_g": 6679.17,
+    "fair_egp_18k_g": 5725.01,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4501.27,
+      "high": 4513.58,
+      "low": 4487.11,
+      "close": 4501.78
+    }
+  },
+  {
+    "date": "2026-03-29",
+    "xau_usd_oz": 4507.71,
+    "xau_usd_24k_g": 144.93,
+    "xau_usd_21k_g": 126.81,
+    "official_usd_egp": 52.7199,
+    "fair_egp_24k_g": 7640.5,
+    "fair_egp_21k_g": 6685.44,
+    "fair_egp_18k_g": 5730.37,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4501.78,
+      "high": 4524.72,
+      "low": 4450.74,
+      "close": 4454.73
+    }
+  },
+  {
+    "date": "2026-03-30",
+    "xau_usd_oz": 4505.78,
+    "xau_usd_24k_g": 144.86,
+    "xau_usd_21k_g": 126.76,
+    "official_usd_egp": 52.8894,
+    "fair_egp_24k_g": 7661.79,
+    "fair_egp_21k_g": 6704.06,
+    "fair_egp_18k_g": 5746.34,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4454.94,
+      "high": 4581.02,
+      "low": 4425.78,
+      "close": 4512.8
+    }
+  },
+  {
+    "date": "2026-03-31",
+    "xau_usd_oz": 4574.92,
+    "xau_usd_24k_g": 147.09,
+    "xau_usd_21k_g": 128.7,
+    "official_usd_egp": 54.4478,
+    "fair_egp_24k_g": 8008.56,
+    "fair_egp_21k_g": 7007.49,
+    "fair_egp_18k_g": 6006.42,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4512.79,
+      "high": 4691.19,
+      "low": 4480.02,
+      "close": 4687.74
+    }
+  },
+  {
+    "date": "2026-04-01",
+    "xau_usd_oz": 4690.07,
+    "xau_usd_24k_g": 150.79,
+    "xau_usd_21k_g": 131.94,
+    "official_usd_egp": 54.5329,
+    "fair_egp_24k_g": 8222.97,
+    "fair_egp_21k_g": 7195.1,
+    "fair_egp_18k_g": 6167.23,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4687.56,
+      "high": 4783.67,
+      "low": 4659.17,
+      "close": 4768.56
+    }
+  },
+  {
+    "date": "2026-04-02",
+    "xau_usd_oz": 4681.38,
+    "xau_usd_24k_g": 150.51,
+    "xau_usd_21k_g": 131.7,
+    "official_usd_egp": 53.5419,
+    "fair_egp_24k_g": 8058.59,
+    "fair_egp_21k_g": 7051.27,
+    "fair_egp_18k_g": 6043.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4768.56,
+      "high": 4783.19,
+      "low": 4550.62,
+      "close": 4668.14
+    }
+  },
+  {
+    "date": "2026-04-03",
+    "xau_usd_oz": 4676.44,
+    "xau_usd_24k_g": 150.35,
+    "xau_usd_21k_g": 131.56,
+    "official_usd_egp": 54.2968,
+    "fair_egp_24k_g": 8163.58,
+    "fair_egp_21k_g": 7143.13,
+    "fair_egp_18k_g": 6122.68,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4668.15,
+      "high": 4670.08,
+      "low": 4642.0,
+      "close": 4648.94
+    }
+  },
+  {
+    "date": "2026-04-04",
+    "xau_usd_oz": 4676.43,
+    "xau_usd_24k_g": 150.35,
+    "xau_usd_21k_g": 131.56,
+    "official_usd_egp": 54.3348,
+    "fair_egp_24k_g": 8169.27,
+    "fair_egp_21k_g": 7148.11,
+    "fair_egp_18k_g": 6126.95,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4648.91,
+      "high": 4658.74,
+      "low": 4646.95,
+      "close": 4648.59
+    }
+  },
+  {
+    "date": "2026-04-05",
+    "xau_usd_oz": 4676.43,
+    "xau_usd_24k_g": 150.35,
+    "xau_usd_21k_g": 131.56,
+    "official_usd_egp": 54.3463,
+    "fair_egp_24k_g": 8171.01,
+    "fair_egp_21k_g": 7149.63,
+    "fair_egp_18k_g": 6128.26,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4648.6,
+      "high": 4653.18,
+      "low": 4595.0,
+      "close": 4598.82
+    }
+  },
+  {
+    "date": "2026-04-06",
+    "xau_usd_oz": 4627.43,
+    "xau_usd_24k_g": 148.78,
+    "xau_usd_21k_g": 130.18,
+    "official_usd_egp": 54.3707,
+    "fair_egp_24k_g": 8089.03,
+    "fair_egp_21k_g": 7077.9,
+    "fair_egp_18k_g": 6066.77,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4599.39,
+      "high": 4692.8,
+      "low": 4588.55,
+      "close": 4644.39
+    }
+  },
+  {
+    "date": "2026-04-07",
+    "xau_usd_oz": 4652.8,
+    "xau_usd_24k_g": 149.59,
+    "xau_usd_21k_g": 130.89,
+    "official_usd_egp": 54.3173,
+    "fair_egp_24k_g": 8125.39,
+    "fair_egp_21k_g": 7109.72,
+    "fair_egp_18k_g": 6094.04,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4643.8,
+      "high": 4812.14,
+      "low": 4596.24,
+      "close": 4809.74
+    }
+  },
+  {
+    "date": "2026-04-08",
+    "xau_usd_oz": 4803.02,
+    "xau_usd_24k_g": 154.42,
+    "xau_usd_21k_g": 135.12,
+    "official_usd_egp": 54.6926,
+    "fair_egp_24k_g": 8445.66,
+    "fair_egp_21k_g": 7389.95,
+    "fair_egp_18k_g": 6334.24,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4809.75,
+      "high": 4834.28,
+      "low": 4683.8,
+      "close": 4702.52
+    }
+  },
+  {
+    "date": "2026-04-09",
+    "xau_usd_oz": 4721.27,
+    "xau_usd_24k_g": 151.79,
+    "xau_usd_21k_g": 132.82,
+    "official_usd_egp": 53.2442,
+    "fair_egp_24k_g": 8082.07,
+    "fair_egp_21k_g": 7071.81,
+    "fair_egp_18k_g": 6061.55,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4702.53,
+      "high": 4788.88,
+      "low": 4684.0,
+      "close": 4747.51
+    }
+  },
+  {
+    "date": "2026-04-10",
+    "xau_usd_oz": 4752.49,
+    "xau_usd_24k_g": 152.8,
+    "xau_usd_21k_g": 133.7,
+    "official_usd_egp": 53.0886,
+    "fair_egp_24k_g": 8111.73,
+    "fair_egp_21k_g": 7097.76,
+    "fair_egp_18k_g": 6083.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4748.04,
+      "high": 4777.44,
+      "low": 4716.24,
+      "close": 4734.0
+    }
+  },
+  {
+    "date": "2026-04-11",
+    "xau_usd_oz": 4747.94,
+    "xau_usd_24k_g": 152.65,
+    "xau_usd_21k_g": 133.57,
+    "official_usd_egp": 53.1086,
+    "fair_egp_24k_g": 8107.0,
+    "fair_egp_21k_g": 7093.63,
+    "fair_egp_18k_g": 6080.25,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4734.0,
+      "high": 4740.0,
+      "low": 4726.55,
+      "close": 4731.88
+    }
+  },
+  {
+    "date": "2026-04-12",
+    "xau_usd_oz": 4747.94,
+    "xau_usd_24k_g": 152.65,
+    "xau_usd_21k_g": 133.57,
+    "official_usd_egp": 53.1086,
+    "fair_egp_24k_g": 8107.0,
+    "fair_egp_21k_g": 7093.63,
+    "fair_egp_18k_g": 6080.25,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4731.88,
+      "high": 4735.29,
+      "low": 4629.36,
+      "close": 4655.92
+    }
+  },
+  {
+    "date": "2026-04-13",
+    "xau_usd_oz": 4712.79,
+    "xau_usd_24k_g": 151.52,
+    "xau_usd_21k_g": 132.58,
+    "official_usd_egp": 53.3044,
+    "fair_egp_24k_g": 8076.67,
+    "fair_egp_21k_g": 7067.09,
+    "fair_egp_18k_g": 6057.5,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4656.0,
+      "high": 4750.84,
+      "low": 4649.8,
+      "close": 4741.09
+    }
+  },
+  {
+    "date": "2026-04-14",
+    "xau_usd_oz": 4761.91,
+    "xau_usd_24k_g": 153.1,
+    "xau_usd_21k_g": 133.96,
+    "official_usd_egp": 53.1332,
+    "fair_egp_24k_g": 8134.63,
+    "fair_egp_21k_g": 7117.8,
+    "fair_egp_18k_g": 6100.98,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4741.09,
+      "high": 4840.0,
+      "low": 4735.67,
+      "close": 4827.05
+    }
+  },
+  {
+    "date": "2026-04-15",
+    "xau_usd_oz": 4828.3,
+    "xau_usd_24k_g": 155.23,
+    "xau_usd_21k_g": 135.83,
+    "official_usd_egp": 52.4248,
+    "fair_egp_24k_g": 8138.09,
+    "fair_egp_21k_g": 7120.83,
+    "fair_egp_18k_g": 6103.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4827.31,
+      "high": 4861.14,
+      "low": 4779.44,
+      "close": 4810.84
+    }
+  },
+  {
+    "date": "2026-04-16",
+    "xau_usd_oz": 4822.69,
+    "xau_usd_24k_g": 155.05,
+    "xau_usd_21k_g": 135.67,
+    "official_usd_egp": 51.9606,
+    "fair_egp_24k_g": 8056.64,
+    "fair_egp_21k_g": 7049.56,
+    "fair_egp_18k_g": 6042.48,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4810.85,
+      "high": 4825.0,
+      "low": 4747.2,
+      "close": 4775.61
+    }
+  },
+  {
+    "date": "2026-04-17",
+    "xau_usd_oz": 4787.02,
+    "xau_usd_24k_g": 153.91,
+    "xau_usd_21k_g": 134.67,
+    "official_usd_egp": 51.7667,
+    "fair_egp_24k_g": 7967.22,
+    "fair_egp_21k_g": 6971.31,
+    "fair_egp_18k_g": 5975.41,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4775.4,
+      "high": 4872.86,
+      "low": 4753.34,
+      "close": 4820.59
+    }
+  },
+  {
+    "date": "2026-04-18",
+    "xau_usd_oz": 4844.84,
+    "xau_usd_24k_g": 155.77,
+    "xau_usd_21k_g": 136.29,
+    "official_usd_egp": 51.8842,
+    "fair_egp_24k_g": 8081.75,
+    "fair_egp_21k_g": 7071.53,
+    "fair_egp_18k_g": 6061.31,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4820.58,
+      "high": 4831.9,
+      "low": 4774.79,
+      "close": 4775.26
+    }
+  },
+  {
+    "date": "2026-04-19",
+    "xau_usd_oz": 4844.84,
+    "xau_usd_24k_g": 155.77,
+    "xau_usd_21k_g": 136.29,
+    "official_usd_egp": 51.8842,
+    "fair_egp_24k_g": 8081.75,
+    "fair_egp_21k_g": 7071.53,
+    "fair_egp_18k_g": 6061.31,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4775.26,
+      "high": 4797.84,
+      "low": 4726.74,
+      "close": 4740.0
+    }
+  },
+  {
+    "date": "2026-04-20",
+    "xau_usd_oz": 4798.51,
+    "xau_usd_24k_g": 154.28,
+    "xau_usd_21k_g": 134.99,
+    "official_usd_egp": 51.9908,
+    "fair_egp_24k_g": 8020.92,
+    "fair_egp_21k_g": 7018.3,
+    "fair_egp_18k_g": 6015.69,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4739.99,
+      "high": 4815.52,
+      "low": 4730.26,
+      "close": 4806.48
+    }
+  },
+  {
+    "date": "2026-04-21",
+    "xau_usd_oz": 4807.75,
+    "xau_usd_24k_g": 154.57,
+    "xau_usd_21k_g": 135.25,
+    "official_usd_egp": 52.0008,
+    "fair_egp_24k_g": 8037.9,
+    "fair_egp_21k_g": 7033.17,
+    "fair_egp_18k_g": 6028.43,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4806.48,
+      "high": 4814.44,
+      "low": 4656.71,
+      "close": 4728.0
+    }
+  },
+  {
+    "date": "2026-04-22",
+    "xau_usd_oz": 4754.63,
+    "xau_usd_24k_g": 152.86,
+    "xau_usd_21k_g": 133.76,
+    "official_usd_egp": 51.7462,
+    "fair_egp_24k_g": 7910.17,
+    "fair_egp_21k_g": 6921.4,
+    "fair_egp_18k_g": 5932.63,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4728.6,
+      "high": 4758.99,
+      "low": 4710.0,
+      "close": 4713.8
+    }
+  },
+  {
+    "date": "2026-04-23",
+    "xau_usd_oz": 4698.19,
+    "xau_usd_24k_g": 151.05,
+    "xau_usd_21k_g": 132.17,
+    "official_usd_egp": 52.0056,
+    "fair_egp_24k_g": 7855.47,
+    "fair_egp_21k_g": 6873.53,
+    "fair_egp_18k_g": 5891.6,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4713.8,
+      "high": 4737.59,
+      "low": 4657.87,
+      "close": 4684.89
+    }
+  },
+  {
+    "date": "2026-04-24",
+    "xau_usd_oz": 4670.28,
+    "xau_usd_24k_g": 150.15,
+    "xau_usd_21k_g": 131.38,
+    "official_usd_egp": 52.624,
+    "fair_egp_24k_g": 7901.65,
+    "fair_egp_21k_g": 6913.94,
+    "fair_egp_18k_g": 5926.23,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4685.1,
+      "high": 4726.0,
+      "low": 4651.5,
+      "close": 4696.12
+    }
+  },
+  {
+    "date": "2026-04-25",
+    "xau_usd_oz": 4707.94,
+    "xau_usd_24k_g": 151.36,
+    "xau_usd_21k_g": 132.44,
+    "official_usd_egp": 52.5724,
+    "fair_egp_24k_g": 7957.56,
+    "fair_egp_21k_g": 6962.87,
+    "fair_egp_18k_g": 5968.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4696.13,
+      "high": 4702.8,
+      "low": 4689.01,
+      "close": 4689.63
+    }
+  },
+  {
+    "date": "2026-04-26",
+    "xau_usd_oz": 4707.94,
+    "xau_usd_24k_g": 151.36,
+    "xau_usd_21k_g": 132.44,
+    "official_usd_egp": 52.5724,
+    "fair_egp_24k_g": 7957.56,
+    "fair_egp_21k_g": 6962.87,
+    "fair_egp_18k_g": 5968.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4689.62,
+      "high": 4710.0,
+      "low": 4668.01,
+      "close": 4673.25
+    }
+  },
+  {
+    "date": "2026-04-27",
+    "xau_usd_oz": 4728.24,
+    "xau_usd_24k_g": 152.02,
+    "xau_usd_21k_g": 133.01,
+    "official_usd_egp": 52.5531,
+    "fair_egp_24k_g": 7988.93,
+    "fair_egp_21k_g": 6990.32,
+    "fair_egp_18k_g": 5991.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4673.24,
+      "high": 4717.53,
+      "low": 4658.44,
+      "close": 4683.83
+    }
+  },
+  {
+    "date": "2026-04-28",
+    "xau_usd_oz": 4667.04,
+    "xau_usd_24k_g": 150.05,
+    "xau_usd_21k_g": 131.29,
+    "official_usd_egp": 52.5512,
+    "fair_egp_24k_g": 7885.24,
+    "fair_egp_21k_g": 6899.58,
+    "fair_egp_18k_g": 5913.93,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4683.64,
+      "high": 4690.49,
+      "low": 4552.08,
+      "close": 4589.54
+    }
+  },
+  {
+    "date": "2026-04-29",
+    "xau_usd_oz": 4591.83,
+    "xau_usd_24k_g": 147.63,
+    "xau_usd_21k_g": 129.18,
+    "official_usd_egp": 52.8376,
+    "fair_egp_24k_g": 7800.46,
+    "fair_egp_21k_g": 6825.4,
+    "fair_egp_18k_g": 5850.34,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4589.53,
+      "high": 4604.08,
+      "low": 4508.14,
+      "close": 4555.97
+    }
+  },
+  {
+    "date": "2026-04-30",
+    "xau_usd_oz": 4558.04,
+    "xau_usd_24k_g": 146.54,
+    "xau_usd_21k_g": 128.23,
+    "official_usd_egp": 53.0159,
+    "fair_egp_24k_g": 7769.19,
+    "fair_egp_21k_g": 6798.04,
+    "fair_egp_18k_g": 5826.89,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4556.01,
+      "high": 4641.49,
+      "low": 4535.91,
+      "close": 4618.2
+    }
+  },
+  {
+    "date": "2026-05-01",
+    "xau_usd_oz": 4619.81,
+    "xau_usd_24k_g": 148.53,
+    "xau_usd_21k_g": 129.96,
+    "official_usd_egp": 53.6103,
+    "fair_egp_24k_g": 7962.76,
+    "fair_egp_21k_g": 6967.42,
+    "fair_egp_18k_g": 5972.07,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4618.0,
+      "high": 4652.13,
+      "low": 4557.01,
+      "close": 4603.82
+    }
+  },
+  {
+    "date": "2026-05-02",
+    "xau_usd_oz": 4616.3,
+    "xau_usd_24k_g": 148.42,
+    "xau_usd_21k_g": 129.87,
+    "official_usd_egp": 53.6397,
+    "fair_egp_24k_g": 7961.06,
+    "fair_egp_21k_g": 6965.93,
+    "fair_egp_18k_g": 5970.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4603.83,
+      "high": 4605.0,
+      "low": 4595.91,
+      "close": 4597.94
+    }
+  },
+  {
+    "date": "2026-05-03",
+    "xau_usd_oz": 4616.3,
+    "xau_usd_24k_g": 148.42,
+    "xau_usd_21k_g": 129.87,
+    "official_usd_egp": 53.6397,
+    "fair_egp_24k_g": 7961.06,
+    "fair_egp_21k_g": 6965.93,
+    "fair_egp_18k_g": 5970.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4597.94,
+      "high": 4638.74,
+      "low": 4595.79,
+      "close": 4605.79
+    }
+  },
+  {
+    "date": "2026-05-04",
+    "xau_usd_oz": 4598.41,
+    "xau_usd_24k_g": 147.84,
+    "xau_usd_21k_g": 129.36,
+    "official_usd_egp": 53.5835,
+    "fair_egp_24k_g": 7921.9,
+    "fair_egp_21k_g": 6931.67,
+    "fair_egp_18k_g": 5941.43,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4605.79,
+      "high": 4611.42,
+      "low": 4500.55,
+      "close": 4516.67
+    }
+  },
+  {
+    "date": "2026-05-05",
+    "xau_usd_oz": 4530.02,
+    "xau_usd_24k_g": 145.64,
+    "xau_usd_21k_g": 127.44,
+    "official_usd_egp": 53.5298,
+    "fair_egp_24k_g": 7796.26,
+    "fair_egp_21k_g": 6821.73,
+    "fair_egp_18k_g": 5847.19,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4516.68,
+      "high": 4585.92,
+      "low": 4511.65,
+      "close": 4584.31
+    }
+  },
+  {
+    "date": "2026-05-06",
+    "xau_usd_oz": 4651.08,
+    "xau_usd_24k_g": 149.54,
+    "xau_usd_21k_g": 130.84,
+    "official_usd_egp": 53.6201,
+    "fair_egp_24k_g": 8018.12,
+    "fair_egp_21k_g": 7015.86,
+    "fair_egp_18k_g": 6013.59,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4584.31,
+      "high": 4712.39,
+      "low": 4578.29,
+      "close": 4687.19
+    }
+  },
+  {
+    "date": "2026-05-07",
+    "xau_usd_oz": 4702.59,
+    "xau_usd_24k_g": 151.19,
+    "xau_usd_21k_g": 132.29,
+    "official_usd_egp": 52.6969,
+    "fair_egp_24k_g": 7967.33,
+    "fair_egp_21k_g": 6971.42,
+    "fair_egp_18k_g": 5975.5,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4687.2,
+      "high": 4756.0,
+      "low": 4674.36,
+      "close": 4696.64
+    }
+  },
+  {
+    "date": "2026-05-08",
+    "xau_usd_oz": 4709.87,
+    "xau_usd_24k_g": 151.43,
+    "xau_usd_21k_g": 132.5,
+    "official_usd_egp": 52.7196,
+    "fair_egp_24k_g": 7983.11,
+    "fair_egp_21k_g": 6985.23,
+    "fair_egp_18k_g": 5987.34,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4697.0,
+      "high": 4741.2,
+      "low": 4687.75,
+      "close": 4706.72
+    }
+  },
+  {
+    "date": "2026-05-09",
+    "xau_usd_oz": 4716.76,
+    "xau_usd_24k_g": 151.65,
+    "xau_usd_21k_g": 132.69,
+    "official_usd_egp": 52.7447,
+    "fair_egp_24k_g": 7998.59,
+    "fair_egp_21k_g": 6998.76,
+    "fair_egp_18k_g": 5998.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4706.72,
+      "high": 4716.38,
+      "low": 4702.96,
+      "close": 4712.54
+    }
+  },
+  {
+    "date": "2026-05-10",
+    "xau_usd_oz": 4716.76,
+    "xau_usd_24k_g": 151.65,
+    "xau_usd_21k_g": 132.69,
+    "official_usd_egp": 52.7447,
+    "fair_egp_24k_g": 7998.59,
+    "fair_egp_21k_g": 6998.76,
+    "fair_egp_18k_g": 5998.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4712.54,
+      "high": 4724.5,
+      "low": 4676.0,
+      "close": 4686.76
+    }
+  },
+  {
+    "date": "2026-05-11",
+    "xau_usd_oz": 4684.05,
+    "xau_usd_24k_g": 150.6,
+    "xau_usd_21k_g": 131.77,
+    "official_usd_egp": 52.9168,
+    "fair_egp_24k_g": 7969.04,
+    "fair_egp_21k_g": 6972.91,
+    "fair_egp_18k_g": 5976.78,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4687.19,
+      "high": 4758.66,
+      "low": 4645.29,
+      "close": 4757.62
+    }
+  },
+  {
+    "date": "2026-05-12",
+    "xau_usd_oz": 4720.56,
+    "xau_usd_24k_g": 151.77,
+    "xau_usd_21k_g": 132.8,
+    "official_usd_egp": 52.8228,
+    "fair_egp_24k_g": 8016.89,
+    "fair_egp_21k_g": 7014.78,
+    "fair_egp_18k_g": 6012.67,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4757.58,
+      "high": 4762.5,
+      "low": 4638.01,
+      "close": 4712.4
+    }
+  },
+  {
+    "date": "2026-05-13",
+    "xau_usd_oz": 4697.55,
+    "xau_usd_24k_g": 151.03,
+    "xau_usd_21k_g": 132.15,
+    "official_usd_egp": 52.9203,
+    "fair_egp_24k_g": 7992.54,
+    "fair_egp_21k_g": 6993.47,
+    "fair_egp_18k_g": 5994.41,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4712.18,
+      "high": 4721.83,
+      "low": 4666.08,
+      "close": 4689.0
+    }
+  },
+  {
+    "date": "2026-05-14",
+    "xau_usd_oz": 4676.06,
+    "xau_usd_24k_g": 150.34,
+    "xau_usd_21k_g": 131.55,
+    "official_usd_egp": 52.9208,
+    "fair_egp_24k_g": 7956.05,
+    "fair_egp_21k_g": 6961.55,
+    "fair_egp_18k_g": 5967.04,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4689.19,
+      "high": 4710.0,
+      "low": 4643.01,
+      "close": 4650.74
+    }
+  },
+  {
+    "date": "2026-05-15",
+    "xau_usd_oz": 4623.77,
+    "xau_usd_24k_g": 148.66,
+    "xau_usd_21k_g": 130.08,
+    "official_usd_egp": 52.8857,
+    "fair_egp_24k_g": 7861.86,
+    "fair_egp_21k_g": 6879.13,
+    "fair_egp_18k_g": 5896.39,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4650.41,
+      "high": 4654.8,
+      "low": 4518.22,
+      "close": 4543.1
+    }
+  },
+  {
+    "date": "2026-05-16",
+    "xau_usd_oz": 4537.77,
+    "xau_usd_24k_g": 145.89,
+    "xau_usd_21k_g": 127.66,
+    "official_usd_egp": 52.8797,
+    "fair_egp_24k_g": 7714.75,
+    "fair_egp_21k_g": 6750.41,
+    "fair_egp_18k_g": 5786.07,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4543.11,
+      "high": 4547.03,
+      "low": 4514.99,
+      "close": 4537.0
+    }
+  },
+  {
+    "date": "2026-05-17",
+    "xau_usd_oz": 4537.75,
+    "xau_usd_24k_g": 145.89,
+    "xau_usd_21k_g": 127.66,
+    "official_usd_egp": 52.8964,
+    "fair_egp_24k_g": 7717.16,
+    "fair_egp_21k_g": 6752.52,
+    "fair_egp_18k_g": 5787.87,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4537.01,
+      "high": 4554.99,
+      "low": 4526.0,
+      "close": 4535.6
+    }
+  },
+  {
+    "date": "2026-05-18",
+    "xau_usd_oz": 4538.93,
+    "xau_usd_24k_g": 145.93,
+    "xau_usd_21k_g": 127.69,
+    "official_usd_egp": 52.868,
+    "fair_egp_24k_g": 7715.03,
+    "fair_egp_21k_g": 6750.65,
+    "fair_egp_18k_g": 5786.27,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4535.6,
+      "high": 4584.0,
+      "low": 4480.02,
+      "close": 4577.41
+    }
+  },
+  {
+    "date": "2026-05-19",
+    "xau_usd_oz": 4544.17,
+    "xau_usd_24k_g": 146.1,
+    "xau_usd_21k_g": 127.84,
+    "official_usd_egp": 53.3225,
+    "fair_egp_24k_g": 7790.33,
+    "fair_egp_21k_g": 6816.54,
+    "fair_egp_18k_g": 5842.74,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4577.42,
+      "high": 4584.41,
+      "low": 4470.0,
+      "close": 4491.76
+    }
+  },
+  {
+    "date": "2026-05-20",
+    "xau_usd_oz": 4468.51,
+    "xau_usd_24k_g": 143.67,
+    "xau_usd_21k_g": 125.71,
+    "official_usd_egp": 53.0922,
+    "fair_egp_24k_g": 7627.54,
+    "fair_egp_21k_g": 6674.1,
+    "fair_egp_18k_g": 5720.66,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4491.75,
+      "high": 4550.0,
+      "low": 4460.0,
+      "close": 4541.5
+    }
+  },
+  {
+    "date": "2026-05-21",
+    "xau_usd_oz": 4536.12,
+    "xau_usd_24k_g": 145.84,
+    "xau_usd_21k_g": 127.61,
+    "official_usd_egp": 53.4223,
+    "fair_egp_24k_g": 7791.09,
+    "fair_egp_21k_g": 6817.2,
+    "fair_egp_18k_g": 5843.32,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4541.75,
+      "high": 4564.0,
+      "low": 4489.01,
+      "close": 4529.71
+    }
+  },
+  {
+    "date": "2026-05-22",
+    "xau_usd_oz": 4529.36,
+    "xau_usd_24k_g": 145.62,
+    "xau_usd_21k_g": 127.42,
+    "official_usd_egp": 52.9181,
+    "fair_egp_24k_g": 7706.05,
+    "fair_egp_21k_g": 6742.8,
+    "fair_egp_18k_g": 5779.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4529.72,
+      "high": 4534.14,
+      "low": 4488.0,
+      "close": 4499.27
+    }
+  },
+  {
+    "date": "2026-05-23",
+    "xau_usd_oz": 4505.68,
+    "xau_usd_24k_g": 144.86,
+    "xau_usd_21k_g": 126.75,
+    "official_usd_egp": 53.0936,
+    "fair_egp_24k_g": 7691.19,
+    "fair_egp_21k_g": 6729.79,
+    "fair_egp_18k_g": 5768.39,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4499.28,
+      "high": 4529.03,
+      "low": 4497.67,
+      "close": 4528.07
+    }
+  },
+  {
+    "date": "2026-05-24",
+    "xau_usd_oz": 4505.68,
+    "xau_usd_24k_g": 144.86,
+    "xau_usd_21k_g": 126.75,
+    "official_usd_egp": 52.9279,
+    "fair_egp_24k_g": 7667.19,
+    "fair_egp_21k_g": 6708.79,
+    "fair_egp_18k_g": 5750.39,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4528.07,
+      "high": 4573.63,
+      "low": 4517.0,
+      "close": 4561.78
+    }
+  },
+  {
+    "date": "2026-05-25",
+    "xau_usd_oz": 4561.55,
+    "xau_usd_24k_g": 146.66,
+    "xau_usd_21k_g": 128.33,
+    "official_usd_egp": 52.427,
+    "fair_egp_24k_g": 7688.8,
+    "fair_egp_21k_g": 6727.7,
+    "fair_egp_18k_g": 5766.6,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4561.79,
+      "high": 4573.74,
+      "low": 4543.78,
+      "close": 4551.68
+    }
+  },
+  {
+    "date": "2026-05-26",
+    "xau_usd_oz": 4540.33,
+    "xau_usd_24k_g": 145.98,
+    "xau_usd_21k_g": 127.73,
+    "official_usd_egp": 52.2231,
+    "fair_egp_24k_g": 7623.28,
+    "fair_egp_21k_g": 6670.37,
+    "fair_egp_18k_g": 5717.46,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4551.4,
+      "high": 4551.4,
+      "low": 4484.71,
+      "close": 4520.62
+    }
+  },
+  {
+    "date": "2026-05-27",
+    "xau_usd_oz": 4501.32,
+    "xau_usd_24k_g": 144.72,
+    "xau_usd_21k_g": 126.63,
+    "official_usd_egp": 52.2182,
+    "fair_egp_24k_g": 7557.06,
+    "fair_egp_21k_g": 6612.42,
+    "fair_egp_18k_g": 5667.79,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4520.36,
+      "high": 4526.08,
+      "low": 4410.5,
+      "close": 4448.64
+    }
+  },
+  {
+    "date": "2026-05-28",
+    "xau_usd_oz": 4380.97,
+    "xau_usd_24k_g": 140.85,
+    "xau_usd_21k_g": 123.25,
+    "official_usd_egp": 52.2305,
+    "fair_egp_24k_g": 7356.75,
+    "fair_egp_21k_g": 6437.16,
+    "fair_egp_18k_g": 5517.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4448.63,
+      "high": 4507.0,
+      "low": 4374.0,
+      "close": 4487.89
+    }
+  },
+  {
+    "date": "2026-05-29",
+    "xau_usd_oz": 4503.44,
+    "xau_usd_24k_g": 144.79,
+    "xau_usd_21k_g": 126.69,
+    "official_usd_egp": 52.2339,
+    "fair_egp_24k_g": 7562.89,
+    "fair_egp_21k_g": 6617.53,
+    "fair_egp_18k_g": 5672.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4487.6,
+      "high": 4584.62,
+      "low": 4485.58,
+      "close": 4534.99
+    }
+  },
+  {
+    "date": "2026-05-30",
+    "xau_usd_oz": 4542.46,
+    "xau_usd_24k_g": 146.04,
+    "xau_usd_21k_g": 127.79,
+    "official_usd_egp": 52.2639,
+    "fair_egp_24k_g": 7632.82,
+    "fair_egp_21k_g": 6678.71,
+    "fair_egp_18k_g": 5724.61,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4535.0,
+      "high": 4538.72,
+      "low": 4522.53,
+      "close": 4523.42
+    }
+  },
+  {
+    "date": "2026-05-31",
+    "xau_usd_oz": 4542.47,
+    "xau_usd_24k_g": 146.04,
+    "xau_usd_21k_g": 127.79,
+    "official_usd_egp": 52.2774,
+    "fair_egp_24k_g": 7634.79,
+    "fair_egp_21k_g": 6680.44,
+    "fair_egp_18k_g": 5726.09,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4523.43,
+      "high": 4539.48,
+      "low": 4514.72,
+      "close": 4535.0
+    }
+  },
+  {
+    "date": "2026-06-01",
+    "xau_usd_oz": 4511.16,
+    "xau_usd_24k_g": 145.04,
+    "xau_usd_21k_g": 126.91,
+    "official_usd_egp": 52.3777,
+    "fair_egp_24k_g": 7596.71,
+    "fair_egp_21k_g": 6647.12,
+    "fair_egp_18k_g": 5697.53,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4534.99,
+      "high": 4540.56,
+      "low": 4448.33,
+      "close": 4482.21
+    }
+  },
+  {
+    "date": "2026-06-02",
+    "xau_usd_oz": 4509.04,
+    "xau_usd_24k_g": 144.97,
+    "xau_usd_21k_g": 126.85,
+    "official_usd_egp": 52.0097,
+    "fair_egp_24k_g": 7539.8,
+    "fair_egp_21k_g": 6597.33,
+    "fair_egp_18k_g": 5654.85,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4481.76,
+      "high": 4534.99,
+      "low": 4456.53,
+      "close": 4470.86
+    }
+  },
+  {
+    "date": "2026-06-03",
+    "xau_usd_oz": 4471.53,
+    "xau_usd_24k_g": 143.76,
+    "xau_usd_21k_g": 125.79,
+    "official_usd_egp": 51.8705,
+    "fair_egp_24k_g": 7457.06,
+    "fair_egp_21k_g": 6524.93,
+    "fair_egp_18k_g": 5592.79,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4471.04,
+      "high": 4491.2,
+      "low": 4422.0,
+      "close": 4452.41
+    }
+  },
+  {
+    "date": "2026-06-04",
+    "xau_usd_oz": 4482.77,
+    "xau_usd_24k_g": 144.12,
+    "xau_usd_21k_g": 126.11,
+    "official_usd_egp": 51.9408,
+    "fair_egp_24k_g": 7485.94,
+    "fair_egp_21k_g": 6550.2,
+    "fair_egp_18k_g": 5614.45,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4452.45,
+      "high": 4514.01,
+      "low": 4438.65,
+      "close": 4456.21
+    }
+  },
+  {
+    "date": "2026-06-05",
+    "xau_usd_oz": 4441.84,
+    "xau_usd_24k_g": 142.81,
+    "xau_usd_21k_g": 124.96,
+    "official_usd_egp": 51.8182,
+    "fair_egp_24k_g": 7400.08,
+    "fair_egp_21k_g": 6475.07,
+    "fair_egp_18k_g": 5550.06,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4456.21,
+      "high": 4468.74,
+      "low": 4310.59,
+      "close": 4321.34
+    }
+  },
+  {
+    "date": "2026-06-06",
+    "xau_usd_oz": 4330.11,
+    "xau_usd_24k_g": 139.22,
+    "xau_usd_21k_g": 121.81,
+    "official_usd_egp": 52.0944,
+    "fair_egp_24k_g": 7252.38,
+    "fair_egp_21k_g": 6345.84,
+    "fair_egp_18k_g": 5439.29,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4321.6,
+      "high": 4333.19,
+      "low": 4290.01,
+      "close": 4299.99
+    }
+  },
+  {
+    "date": "2026-06-07",
+    "xau_usd_oz": 4330.1,
+    "xau_usd_24k_g": 139.22,
+    "xau_usd_21k_g": 121.81,
+    "official_usd_egp": 51.7955,
+    "fair_egp_24k_g": 7210.77,
+    "fair_egp_21k_g": 6309.42,
+    "fair_egp_18k_g": 5408.08,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4300.0,
+      "high": 4338.53,
+      "low": 4294.25,
+      "close": 4336.87
+    }
+  },
+  {
+    "date": "2026-06-08",
+    "xau_usd_oz": 4310.05,
+    "xau_usd_24k_g": 138.57,
+    "xau_usd_21k_g": 121.25,
+    "official_usd_egp": 51.8887,
+    "fair_egp_24k_g": 7190.29,
+    "fair_egp_21k_g": 6291.5,
+    "fair_egp_18k_g": 5392.72,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4336.86,
+      "high": 4345.78,
+      "low": 4264.1,
+      "close": 4310.54
+    }
+  },
+  {
+    "date": "2026-06-09",
+    "xau_usd_oz": 4335.09,
+    "xau_usd_24k_g": 139.38,
+    "xau_usd_21k_g": 121.95,
+    "official_usd_egp": 52.1569,
+    "fair_egp_24k_g": 7269.43,
+    "fair_egp_21k_g": 6360.75,
+    "fair_egp_18k_g": 5452.07,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4310.73,
+      "high": 4354.58,
+      "low": 4208.3,
+      "close": 4218.22
+    }
+  },
+  {
+    "date": "2026-06-10",
+    "xau_usd_oz": 4181.73,
+    "xau_usd_24k_g": 134.45,
+    "xau_usd_21k_g": 117.64,
+    "official_usd_egp": 51.7151,
+    "fair_egp_24k_g": 6952.89,
+    "fair_egp_21k_g": 6083.78,
+    "fair_egp_18k_g": 5214.67,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4218.28,
+      "high": 4223.88,
+      "low": 4026.48,
+      "close": 4052.1
+    }
+  },
+  {
+    "date": "2026-06-11",
+    "xau_usd_oz": 4076.59,
+    "xau_usd_24k_g": 131.07,
+    "xau_usd_21k_g": 114.68,
+    "official_usd_egp": 51.8203,
+    "fair_egp_24k_g": 6791.86,
+    "fair_egp_21k_g": 5942.88,
+    "fair_egp_18k_g": 5093.9,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4051.85,
+      "high": 4242.05,
+      "low": 4041.71,
+      "close": 4215.12
+    }
+  },
+  {
+    "date": "2026-06-12",
+    "xau_usd_oz": 4195.63,
+    "xau_usd_24k_g": 134.89,
+    "xau_usd_21k_g": 118.03,
+    "official_usd_egp": 51.9826,
+    "fair_egp_24k_g": 7012.06,
+    "fair_egp_21k_g": 6135.56,
+    "fair_egp_18k_g": 5259.05,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4215.38,
+      "high": 4230.47,
+      "low": 4166.44,
+      "close": 4212.35
+    }
+  },
+  {
+    "date": "2026-06-13",
+    "xau_usd_oz": 4215.29,
+    "xau_usd_24k_g": 135.52,
+    "xau_usd_21k_g": 118.58,
+    "official_usd_egp": 51.8994,
+    "fair_egp_24k_g": 7033.65,
+    "fair_egp_21k_g": 6154.44,
+    "fair_egp_18k_g": 5275.24,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4212.35,
+      "high": 4229.21,
+      "low": 4203.05,
+      "close": 4222.73
+    }
+  },
+  {
+    "date": "2026-06-14",
+    "xau_usd_oz": 4215.29,
+    "xau_usd_24k_g": 135.52,
+    "xau_usd_21k_g": 118.58,
+    "official_usd_egp": 51.8871,
+    "fair_egp_24k_g": 7031.99,
+    "fair_egp_21k_g": 6152.99,
+    "fair_egp_18k_g": 5273.99,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4222.73,
+      "high": 4304.85,
+      "low": 4217.56,
+      "close": 4289.62
+    }
+  },
+  {
+    "date": "2026-06-15",
+    "xau_usd_oz": 4329.07,
+    "xau_usd_24k_g": 139.18,
+    "xau_usd_21k_g": 121.78,
+    "official_usd_egp": 51.4064,
+    "fair_egp_24k_g": 7154.89,
+    "fair_egp_21k_g": 6260.53,
+    "fair_egp_18k_g": 5366.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4289.18,
+      "high": 4361.22,
+      "low": 4282.4,
+      "close": 4308.66
+    }
+  },
+  {
+    "date": "2026-06-16",
+    "xau_usd_oz": 4325.42,
+    "xau_usd_24k_g": 139.07,
+    "xau_usd_21k_g": 121.68,
+    "official_usd_egp": 50.3824,
+    "fair_egp_24k_g": 7006.45,
+    "fair_egp_21k_g": 6130.65,
+    "fair_egp_18k_g": 5254.84,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4307.7,
+      "high": 4347.2,
+      "low": 4299.07,
+      "close": 4323.01
+    }
+  },
+  {
+    "date": "2026-06-17",
+    "xau_usd_oz": 4323.18,
+    "xau_usd_24k_g": 138.99,
+    "xau_usd_21k_g": 121.62,
+    "official_usd_egp": 50.2202,
+    "fair_egp_24k_g": 6980.27,
+    "fair_egp_21k_g": 6107.74,
+    "fair_egp_18k_g": 5235.2,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4323.02,
+      "high": 4373.95,
+      "low": 4216.86,
+      "close": 4273.45
+    }
+  },
+  {
+    "date": "2026-06-18",
+    "xau_usd_oz": 4313.33,
+    "xau_usd_24k_g": 138.68,
+    "xau_usd_21k_g": 121.34,
+    "official_usd_egp": 49.9136,
+    "fair_egp_24k_g": 6921.86,
+    "fair_egp_21k_g": 6056.63,
+    "fair_egp_18k_g": 5191.4,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4273.46,
+      "high": 4323.72,
+      "low": 4183.37,
+      "close": 4184.64
+    }
+  },
+  {
+    "date": "2026-06-19",
+    "xau_usd_oz": 4126.14,
+    "xau_usd_24k_g": 132.66,
+    "xau_usd_21k_g": 116.08,
+    "official_usd_egp": 49.9223,
+    "fair_egp_24k_g": 6622.62,
+    "fair_egp_21k_g": 5794.79,
+    "fair_egp_18k_g": 4966.97,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4184.72,
+      "high": 4193.71,
+      "low": 4120.04,
+      "close": 4154.95
+    }
+  },
+  {
+    "date": "2026-06-20",
+    "xau_usd_oz": 4156.55,
+    "xau_usd_24k_g": 133.64,
+    "xau_usd_21k_g": 116.93,
+    "official_usd_egp": 49.9003,
+    "fair_egp_24k_g": 6668.48,
+    "fair_egp_21k_g": 5834.92,
+    "fair_egp_18k_g": 5001.36,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4154.94,
+      "high": 4162.6,
+      "low": 4148.59,
+      "close": 4154.2
+    }
+  },
+  {
+    "date": "2026-06-21",
+    "xau_usd_oz": 4156.55,
+    "xau_usd_24k_g": 133.64,
+    "xau_usd_21k_g": 116.93,
+    "official_usd_egp": 49.9212,
+    "fair_egp_24k_g": 6671.27,
+    "fair_egp_21k_g": 5837.36,
+    "fair_egp_18k_g": 5003.45,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4154.2,
+      "high": 4166.77,
+      "low": 4134.45,
+      "close": 4137.03
+    }
+  },
+  {
+    "date": "2026-06-22",
+    "xau_usd_oz": 4181.14,
+    "xau_usd_24k_g": 134.43,
+    "xau_usd_21k_g": 117.62,
+    "official_usd_egp": 49.9484,
+    "fair_egp_24k_g": 6714.41,
+    "fair_egp_21k_g": 5875.11,
+    "fair_egp_18k_g": 5035.81,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4137.03,
+      "high": 4216.86,
+      "low": 4137.03,
+      "close": 4183.46
+    }
+  },
+  {
+    "date": "2026-06-23",
+    "xau_usd_oz": 4145.49,
+    "xau_usd_24k_g": 133.28,
+    "xau_usd_21k_g": 116.62,
+    "official_usd_egp": 49.809,
+    "fair_egp_24k_g": 6638.57,
+    "fair_egp_21k_g": 5808.75,
+    "fair_egp_18k_g": 4978.93,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4183.22,
+      "high": 4193.14,
+      "low": 4079.01,
+      "close": 4096.15
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "xau_usd_oz": 4060.07,
+    "xau_usd_24k_g": 130.53,
+    "xau_usd_21k_g": 114.22,
+    "official_usd_egp": 49.722,
+    "fair_egp_24k_g": 6490.44,
+    "fair_egp_21k_g": 5679.13,
+    "fair_egp_18k_g": 4867.83,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4097.39,
+      "high": 4108.42,
+      "low": 3959.0,
+      "close": 4014.13
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "xau_usd_oz": 3995.9,
+    "xau_usd_24k_g": 128.47,
+    "xau_usd_21k_g": 112.41,
+    "official_usd_egp": 49.6201,
+    "fair_egp_24k_g": 6374.76,
+    "fair_egp_21k_g": 5577.92,
+    "fair_egp_18k_g": 4781.07,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4014.07,
+      "high": 4042.75,
+      "low": 3965.1,
+      "close": 4014.32
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "xau_usd_oz": 4006.8,
+    "xau_usd_24k_g": 128.82,
+    "xau_usd_21k_g": 112.72,
+    "official_usd_egp": 49.5182,
+    "fair_egp_24k_g": 6379.01,
+    "fair_egp_21k_g": 5581.63,
+    "fair_egp_18k_g": 4784.26,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4013.64,
+      "high": 4091.28,
+      "low": 3982.76,
+      "close": 4082.38
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "xau_usd_oz": 4080.82,
+    "xau_usd_24k_g": 131.2,
+    "xau_usd_21k_g": 114.8,
+    "official_usd_egp": 49.5244,
+    "fair_egp_24k_g": 6497.67,
+    "fair_egp_21k_g": 5685.46,
+    "fair_egp_18k_g": 4873.25,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4082.38,
+      "high": 4083.98,
+      "low": 4071.21,
+      "close": 4075.86
+    }
+  },
+  {
+    "date": "2026-06-28",
+    "xau_usd_oz": 4080.82,
+    "xau_usd_24k_g": 131.2,
+    "xau_usd_21k_g": 114.8,
+    "official_usd_egp": 49.5247,
+    "fair_egp_24k_g": 6497.72,
+    "fair_egp_21k_g": 5685.5,
+    "fair_egp_18k_g": 4873.29,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4075.87,
+      "high": 4081.64,
+      "low": 4048.6,
+      "close": 4059.57
+    }
+  },
+  {
+    "date": "2026-06-29",
+    "xau_usd_oz": 4056.9,
+    "xau_usd_24k_g": 130.43,
+    "xau_usd_21k_g": 114.13,
+    "official_usd_egp": 49.4753,
+    "fair_egp_24k_g": 6453.19,
+    "fair_egp_21k_g": 5646.54,
+    "fair_egp_18k_g": 4839.89,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4059.47,
+      "high": 4072.0,
+      "low": 3998.45,
+      "close": 4013.73
+    }
+  },
+  {
+    "date": "2026-06-30",
+    "xau_usd_oz": 3971.07,
+    "xau_usd_24k_g": 127.67,
+    "xau_usd_21k_g": 111.71,
+    "official_usd_egp": 49.2015,
+    "fair_egp_24k_g": 6281.69,
+    "fair_egp_21k_g": 5496.48,
+    "fair_egp_18k_g": 4711.27,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4013.71,
+      "high": 4060.41,
+      "low": 3944.57,
+      "close": 4004.47
+    }
+  },
+  {
+    "date": "2026-07-01",
+    "xau_usd_oz": 3976.4,
+    "xau_usd_24k_g": 127.84,
+    "xau_usd_21k_g": 111.86,
+    "official_usd_egp": 49.226,
+    "fair_egp_24k_g": 6293.25,
+    "fair_egp_21k_g": 5506.6,
+    "fair_egp_18k_g": 4719.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4004.47,
+      "high": 4110.89,
+      "low": 3956.89,
+      "close": 4032.89
+    }
+  },
+  {
+    "date": "2026-07-02",
+    "xau_usd_oz": 4064.63,
+    "xau_usd_24k_g": 130.68,
+    "xau_usd_21k_g": 114.35,
+    "official_usd_egp": 49.0907,
+    "fair_egp_24k_g": 6415.22,
+    "fair_egp_21k_g": 5613.32,
+    "fair_egp_18k_g": 4811.41,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4032.85,
+      "high": 4138.9,
+      "low": 4029.92,
+      "close": 4124.31
+    }
+  },
+  {
+    "date": "2026-07-03",
+    "xau_usd_oz": 4178.77,
+    "xau_usd_24k_g": 134.35,
+    "xau_usd_21k_g": 117.56,
+    "official_usd_egp": 49.0974,
+    "fair_egp_24k_g": 6596.27,
+    "fair_egp_21k_g": 5771.73,
+    "fair_egp_18k_g": 4947.2,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4124.3,
+      "high": 4188.74,
+      "low": 4121.22,
+      "close": 4168.71
+    }
+  },
+  {
+    "date": "2026-07-04",
+    "xau_usd_oz": 4174.91,
+    "xau_usd_24k_g": 134.23,
+    "xau_usd_21k_g": 117.45,
+    "official_usd_egp": 49.2837,
+    "fair_egp_24k_g": 6615.17,
+    "fair_egp_21k_g": 5788.28,
+    "fair_egp_18k_g": 4961.38,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4168.72,
+      "high": 4171.88,
+      "low": 4158.91,
+      "close": 4168.0
+    }
+  },
+  {
+    "date": "2026-07-05",
+    "xau_usd_oz": 4174.91,
+    "xau_usd_24k_g": 134.23,
+    "xau_usd_21k_g": 117.45,
+    "official_usd_egp": 49.1221,
+    "fair_egp_24k_g": 6593.47,
+    "fair_egp_21k_g": 5769.29,
+    "fair_egp_18k_g": 4945.11,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4168.01,
+      "high": 4196.06,
+      "low": 4163.51,
+      "close": 4179.65
+    }
+  },
+  {
+    "date": "2026-07-06",
+    "xau_usd_oz": 4163.04,
+    "xau_usd_24k_g": 133.84,
+    "xau_usd_21k_g": 117.11,
+    "official_usd_egp": 49.122,
+    "fair_egp_24k_g": 6574.73,
+    "fair_egp_21k_g": 5752.89,
+    "fair_egp_18k_g": 4931.05,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4178.41,
+      "high": 4197.02,
+      "low": 4125.04,
+      "close": 4152.03
+    }
+  },
+  {
+    "date": "2026-07-07",
+    "xau_usd_oz": 4127.63,
+    "xau_usd_24k_g": 132.71,
+    "xau_usd_21k_g": 116.12,
+    "official_usd_egp": 48.85,
+    "fair_egp_24k_g": 6482.71,
+    "fair_egp_21k_g": 5672.37,
+    "fair_egp_18k_g": 4862.03,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4152.02,
+      "high": 4174.81,
+      "low": 4089.0,
+      "close": 4094.25
+    }
+  },
+  {
+    "date": "2026-07-08",
+    "xau_usd_oz": 4127.67,
+    "xau_usd_24k_g": 132.71,
+    "xau_usd_21k_g": 116.12,
+    "official_usd_egp": 48.8065,
+    "fair_egp_24k_g": 6477.0,
+    "fair_egp_21k_g": 5667.37,
+    "fair_egp_18k_g": 4857.75,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4095.03,
+      "high": 4129.03,
+      "low": 4021.15,
+      "close": 4073.01
+    }
+  },
+  {
+    "date": "2026-07-09",
+    "xau_usd_oz": 4062.26,
+    "xau_usd_24k_g": 130.6,
+    "xau_usd_21k_g": 114.28,
+    "official_usd_egp": 49.6212,
+    "fair_egp_24k_g": 6480.75,
+    "fair_egp_21k_g": 5670.66,
+    "fair_egp_18k_g": 4860.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4073.01,
+      "high": 4131.28,
+      "low": 4051.62,
+      "close": 4117.45
+    }
+  },
+  {
+    "date": "2026-07-10",
+    "xau_usd_oz": 4121.07,
+    "xau_usd_24k_g": 132.5,
+    "xau_usd_21k_g": 115.93,
+    "official_usd_egp": 49.6154,
+    "fair_egp_24k_g": 6573.82,
+    "fair_egp_21k_g": 5752.1,
+    "fair_egp_18k_g": 4930.37,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4117.81,
+      "high": 4128.12,
+      "low": 4070.1,
+      "close": 4113.34
+    }
+  },
+  {
+    "date": "2026-07-11",
+    "xau_usd_oz": 4111.45,
+    "xau_usd_24k_g": 132.19,
+    "xau_usd_21k_g": 115.66,
+    "official_usd_egp": 49.6323,
+    "fair_egp_24k_g": 6560.7,
+    "fair_egp_21k_g": 5740.62,
+    "fair_egp_18k_g": 4920.53,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4113.34,
+      "high": 4116.02,
+      "low": 4100.4,
+      "close": 4102.09
+    }
+  },
+  {
+    "date": "2026-07-12",
+    "xau_usd_oz": 4111.44,
+    "xau_usd_24k_g": 132.19,
+    "xau_usd_21k_g": 115.66,
+    "official_usd_egp": 49.6979,
+    "fair_egp_24k_g": 6569.37,
+    "fair_egp_21k_g": 5748.2,
+    "fair_egp_18k_g": 4927.03,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4102.1,
+      "high": 4103.1,
+      "low": 4066.05,
+      "close": 4080.47
+    }
+  },
+  {
+    "date": "2026-07-13",
+    "xau_usd_oz": 4059.71,
+    "xau_usd_24k_g": 130.52,
+    "xau_usd_21k_g": 114.21,
+    "official_usd_egp": 49.8021,
+    "fair_egp_24k_g": 6500.3,
+    "fair_egp_21k_g": 5687.76,
+    "fair_egp_18k_g": 4875.22,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4080.48,
+      "high": 4086.66,
+      "low": 3988.38,
+      "close": 3998.89
+    }
+  },
+  {
+    "date": "2026-07-14",
+    "xau_usd_oz": 4010.97,
+    "xau_usd_24k_g": 128.96,
+    "xau_usd_21k_g": 112.84,
+    "official_usd_egp": 50.2412,
+    "fair_egp_24k_g": 6478.88,
+    "fair_egp_21k_g": 5669.02,
+    "fair_egp_18k_g": 4859.16,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3999.12,
+      "high": 4097.58,
+      "low": 3983.25,
+      "close": 4048.07
+    }
+  },
+  {
+    "date": "2026-07-15",
+    "xau_usd_oz": 4037.3,
+    "xau_usd_24k_g": 129.8,
+    "xau_usd_21k_g": 113.58,
+    "official_usd_egp": 50.7174,
+    "fair_egp_24k_g": 6583.23,
+    "fair_egp_21k_g": 5760.33,
+    "fair_egp_18k_g": 4937.42,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4048.26,
+      "high": 4074.78,
+      "low": 4015.23,
+      "close": 4051.77
+    }
+  },
+  {
+    "date": "2026-07-16",
+    "xau_usd_oz": 4030.64,
+    "xau_usd_24k_g": 129.59,
+    "xau_usd_21k_g": 113.39,
+    "official_usd_egp": 50.5437,
+    "fair_egp_24k_g": 6549.85,
+    "fair_egp_21k_g": 5731.12,
+    "fair_egp_18k_g": 4912.39,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4051.57,
+      "high": 4054.03,
+      "low": 3970.73,
+      "close": 3986.13
+    }
+  },
+  {
+    "date": "2026-07-17",
+    "xau_usd_oz": 3990.29,
+    "xau_usd_24k_g": 128.29,
+    "xau_usd_21k_g": 112.25,
+    "official_usd_egp": 50.4735,
+    "fair_egp_24k_g": 6475.28,
+    "fair_egp_21k_g": 5665.87,
+    "fair_egp_18k_g": 4856.46,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3986.13,
+      "high": 4017.83,
+      "low": 3960.53,
+      "close": 4006.1
+    }
+  },
+  {
+    "date": "2026-07-18",
+    "xau_usd_oz": 4010.55,
+    "xau_usd_24k_g": 128.94,
+    "xau_usd_21k_g": 112.82,
+    "official_usd_egp": 50.4992,
+    "fair_egp_24k_g": 6511.48,
+    "fair_egp_21k_g": 5697.54,
+    "fair_egp_18k_g": 4883.61,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4006.1,
+      "high": 4015.0,
+      "low": 4005.15,
+      "close": 4012.29
+    }
+  },
+  {
+    "date": "2026-07-19",
+    "xau_usd_oz": 4010.54,
+    "xau_usd_24k_g": 128.94,
+    "xau_usd_21k_g": 112.82,
+    "official_usd_egp": 50.5444,
+    "fair_egp_24k_g": 6517.28,
+    "fair_egp_21k_g": 5702.62,
+    "fair_egp_18k_g": 4887.96,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4012.29,
+      "high": 4013.02,
+      "low": 3987.89,
+      "close": 3993.01
+    }
+  },
+  {
+    "date": "2026-07-20",
+    "xau_usd_oz": 4024.32,
+    "xau_usd_24k_g": 129.38,
+    "xau_usd_21k_g": 113.21,
+    "official_usd_egp": 50.6075,
+    "fair_egp_24k_g": 6547.85,
+    "fair_egp_21k_g": 5729.37,
+    "fair_egp_18k_g": 4910.88,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3993.02,
+      "high": 4036.1,
+      "low": 3982.03,
+      "close": 4007.5
+    }
+  },
+  {
+    "date": "2026-07-21",
+    "xau_usd_oz": 4037.69,
+    "xau_usd_24k_g": 129.81,
+    "xau_usd_21k_g": 113.59,
+    "official_usd_egp": 51.0861,
+    "fair_egp_24k_g": 6631.72,
+    "fair_egp_21k_g": 5802.76,
+    "fair_egp_18k_g": 4973.79,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4007.49,
+      "high": 4080.0,
+      "low": 4001.76,
+      "close": 4074.01
+    }
+  },
+  {
+    "date": "2026-07-22",
+    "xau_usd_oz": 4138.98,
+    "xau_usd_24k_g": 133.07,
+    "xau_usd_21k_g": 116.44,
+    "official_usd_egp": 51.0191,
+    "fair_egp_24k_g": 6789.16,
+    "fair_egp_21k_g": 5940.52,
+    "fair_egp_18k_g": 5091.87,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4074.13,
+      "high": 4157.63,
+      "low": 4071.38,
+      "close": 4127.0
+    }
+  },
+  {
+    "date": "2026-07-23",
+    "xau_usd_oz": 4132.51,
+    "xau_usd_24k_g": 132.86,
+    "xau_usd_21k_g": 116.26,
+    "official_usd_egp": 51.2991,
+    "fair_egp_24k_g": 6815.76,
+    "fair_egp_21k_g": 5963.79,
+    "fair_egp_18k_g": 5111.82,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4127.13,
+      "high": 4134.03,
+      "low": 4038.4,
+      "close": 4045.13
+    }
+  },
+  {
+    "date": "2026-07-24",
+    "xau_usd_oz": 4032.31,
+    "xau_usd_24k_g": 129.64,
+    "xau_usd_21k_g": 113.44,
+    "official_usd_egp": 51.2986,
+    "fair_egp_24k_g": 6650.43,
+    "fair_egp_21k_g": 5819.13,
+    "fair_egp_18k_g": 4987.83,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4045.6,
+      "high": 4078.8,
+      "low": 4020.76,
+      "close": 4054.43
+    }
+  },
+  {
+    "date": "2026-07-25",
+    "xau_usd_oz": 4055.93,
+    "xau_usd_24k_g": 130.4,
+    "xau_usd_21k_g": 114.1,
+    "official_usd_egp": 51.3598,
+    "fair_egp_24k_g": 6697.38,
+    "fair_egp_21k_g": 5860.21,
+    "fair_egp_18k_g": 5023.03,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4054.43,
+      "high": 4056.73,
+      "low": 4049.92,
+      "close": 4055.48
+    }
+  },
+  {
+    "date": "2026-07-26",
+    "xau_usd_oz": 4055.92,
+    "xau_usd_24k_g": 130.4,
+    "xau_usd_21k_g": 114.1,
+    "official_usd_egp": 51.3425,
+    "fair_egp_24k_g": 6695.11,
+    "fair_egp_21k_g": 5858.22,
+    "fair_egp_18k_g": 5021.33,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4055.48,
+      "high": 4091.48,
+      "low": 4054.23,
+      "close": 4087.85
+    }
+  },
+  {
+    "date": "2026-07-27",
+    "xau_usd_oz": 4088.78,
+    "xau_usd_24k_g": 131.46,
+    "xau_usd_21k_g": 115.03,
+    "official_usd_egp": 51.2828,
+    "fair_egp_24k_g": 6741.5,
+    "fair_egp_21k_g": 5898.81,
+    "fair_egp_18k_g": 5056.12,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4087.85,
+      "high": 4109.58,
+      "low": 4060.69,
+      "close": 4066.84
+    }
+  },
+  {
+    "date": "2026-07-28",
+    "xau_usd_oz": 4043.31,
+    "xau_usd_24k_g": 130.0,
+    "xau_usd_21k_g": 113.75,
+    "official_usd_egp": 50.7212,
+    "fair_egp_24k_g": 6593.52,
+    "fair_egp_21k_g": 5769.33,
+    "fair_egp_18k_g": 4945.14,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4067.06,
+      "high": 4067.55,
+      "low": 4009.18,
+      "close": 4021.98
+    }
+  },
+  {
+    "date": "2026-07-29",
+    "xau_usd_oz": 4028.4,
+    "xau_usd_24k_g": 129.52,
+    "xau_usd_21k_g": 113.33,
+    "official_usd_egp": 50.5068,
+    "fair_egp_24k_g": 6541.45,
+    "fair_egp_21k_g": 5723.77,
+    "fair_egp_18k_g": 4906.09,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4021.99,
+      "high": 4107.94,
+      "low": 3996.65,
+      "close": 4081.59
+    }
+  },
+  {
+    "date": "2026-07-30",
+    "xau_usd_oz": 4075.55,
+    "xau_usd_24k_g": 131.03,
+    "xau_usd_21k_g": 114.65,
+    "official_usd_egp": 50.6693,
+    "fair_egp_24k_g": 6639.3,
+    "fair_egp_21k_g": 5809.38,
+    "fair_egp_18k_g": 4979.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4081.6,
+      "high": 4113.0,
+      "low": 4030.48,
+      "close": 4100.72
+    }
+  },
+  {
+    "date": "2026-07-31",
+    "xau_usd_oz": 4075.54,
+    "xau_usd_24k_g": 131.03,
+    "xau_usd_21k_g": 114.65,
+    "official_usd_egp": 51.0829,
+    "fair_egp_24k_g": 6693.47,
+    "fair_egp_21k_g": 5856.79,
+    "fair_egp_18k_g": 5020.1,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4100.82,
+      "high": 4101.64,
+      "low": 4023.13,
+      "close": 4048.09
+    }
+  },
+  {
+    "date": "2026-08-01",
+    "xau_usd_oz": 4042.69,
+    "xau_usd_24k_g": 129.98,
+    "xau_usd_21k_g": 113.73,
+    "official_usd_egp": 51.153,
+    "fair_egp_24k_g": 6648.62,
+    "fair_egp_21k_g": 5817.55,
+    "fair_egp_18k_g": 4986.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4048.09,
+      "high": 4050.08,
+      "low": 4037.41,
+      "close": 4048.4
+    }
+  },
+  {
+    "date": "2026-08-02",
+    "xau_usd_oz": 4042.68,
+    "xau_usd_24k_g": 129.98,
+    "xau_usd_21k_g": 113.73,
+    "official_usd_egp": 51.1438,
+    "fair_egp_24k_g": 6647.42,
+    "fair_egp_21k_g": 5816.49,
+    "fair_egp_18k_g": 4985.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4048.5,
+      "high": 4082.88,
+      "low": 4048.3,
+      "close": 4072.23
+    }
+  },
+  {
+    "date": "2026-08-03",
+    "xau_usd_oz": 4063.1,
+    "xau_usd_24k_g": 130.63,
+    "xau_usd_21k_g": 114.3,
+    "official_usd_egp": 51.4663,
+    "fair_egp_24k_g": 6723.14,
+    "fair_egp_21k_g": 5882.75,
+    "fair_egp_18k_g": 5042.36,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4072.23,
+      "high": 4075.99,
+      "low": 4021.0,
+      "close": 4052.2
+    }
+  },
+  {
+    "date": "2026-08-04",
+    "xau_usd_oz": 4058.54,
+    "xau_usd_24k_g": 130.49,
+    "xau_usd_21k_g": 114.17,
+    "official_usd_egp": 50.129,
+    "fair_egp_24k_g": 6541.09,
+    "fair_egp_21k_g": 5723.45,
+    "fair_egp_18k_g": 4905.81,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4052.27,
+      "high": 4099.22,
+      "low": 4043.1,
+      "close": 4068.67
+    }
+  },
+  {
+    "date": "2026-08-05",
+    "xau_usd_oz": 4129.91,
+    "xau_usd_24k_g": 132.78,
+    "xau_usd_21k_g": 116.18,
+    "official_usd_egp": 50.2128,
+    "fair_egp_24k_g": 6667.24,
+    "fair_egp_21k_g": 5833.83,
+    "fair_egp_18k_g": 5000.43,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4068.13,
+      "high": 4274.99,
+      "low": 4066.3,
+      "close": 4272.06
+    }
+  },
+  {
+    "date": "2026-08-06",
+    "xau_usd_oz": 4278.91,
+    "xau_usd_24k_g": 137.57,
+    "xau_usd_21k_g": 120.37,
+    "official_usd_egp": 49.8216,
+    "fair_egp_24k_g": 6853.97,
+    "fair_egp_21k_g": 5997.22,
+    "fair_egp_18k_g": 5140.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4272.05,
+      "high": 4296.98,
+      "low": 4220.36,
+      "close": 4248.73
+    }
+  },
+  {
+    "date": "2026-08-07",
+    "xau_usd_oz": 4254.72,
+    "xau_usd_24k_g": 136.79,
+    "xau_usd_21k_g": 119.69,
+    "official_usd_egp": 49.6911,
+    "fair_egp_24k_g": 6797.36,
+    "fair_egp_21k_g": 5947.69,
+    "fair_egp_18k_g": 5098.02,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4248.72,
+      "high": 4362.93,
+      "low": 4226.29,
+      "close": 4344.47
+    }
+  },
+  {
+    "date": "2026-08-08",
+    "xau_usd_oz": 4342.26,
+    "xau_usd_24k_g": 139.61,
+    "xau_usd_21k_g": 122.16,
+    "official_usd_egp": 49.6914,
+    "fair_egp_24k_g": 6937.26,
+    "fair_egp_21k_g": 6070.1,
+    "fair_egp_18k_g": 5202.95,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4344.46,
+      "high": 4348.37,
+      "low": 4333.27,
+      "close": 4347.04
+    }
+  },
+  {
+    "date": "2026-08-09",
+    "xau_usd_oz": 4342.26,
+    "xau_usd_24k_g": 139.61,
+    "xau_usd_21k_g": 122.16,
+    "official_usd_egp": 49.784,
+    "fair_egp_24k_g": 6950.19,
+    "fair_egp_21k_g": 6081.42,
+    "fair_egp_18k_g": 5212.64,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4347.05,
+      "high": 4362.0,
+      "low": 4329.42,
+      "close": 4330.07
+    }
+  },
+  {
+    "date": "2026-08-10",
+    "xau_usd_oz": 4323.98,
+    "xau_usd_24k_g": 139.02,
+    "xau_usd_21k_g": 121.64,
+    "official_usd_egp": 49.892,
+    "fair_egp_24k_g": 6935.94,
+    "fair_egp_21k_g": 6068.94,
+    "fair_egp_18k_g": 5201.95,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4329.42,
+      "high": 4397.13,
+      "low": 4307.93,
+      "close": 4397.13
+    }
+  },
+  {
+    "date": "2026-08-11",
+    "xau_usd_oz": 4424.72,
+    "xau_usd_24k_g": 142.26,
+    "xau_usd_21k_g": 124.48,
+    "official_usd_egp": 49.8984,
+    "fair_egp_24k_g": 7098.44,
+    "fair_egp_21k_g": 6211.14,
+    "fair_egp_18k_g": 5323.83,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4397.13,
+      "high": 4429.42,
+      "low": 4357.14,
+      "close": 4369.65
+    }
+  },
+  {
+    "date": "2026-08-12",
+    "xau_usd_oz": 4402.17,
+    "xau_usd_24k_g": 141.53,
+    "xau_usd_21k_g": 123.84,
+    "official_usd_egp": 50.181,
+    "fair_egp_24k_g": 7102.27,
+    "fair_egp_21k_g": 6214.48,
+    "fair_egp_18k_g": 5326.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4368.35,
+      "high": 4438.32,
+      "low": 4365.32,
+      "close": 4409.58
+    }
+  },
+  {
+    "date": "2026-08-13",
+    "xau_usd_oz": 4409.25,
+    "xau_usd_24k_g": 141.76,
+    "xau_usd_21k_g": 124.04,
+    "official_usd_egp": 50.2157,
+    "fair_egp_24k_g": 7118.62,
+    "fair_egp_21k_g": 6228.79,
+    "fair_egp_18k_g": 5338.96,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4409.56,
+      "high": 4442.95,
+      "low": 4345.14,
+      "close": 4356.83
+    }
+  },
+  {
+    "date": "2026-08-14",
+    "xau_usd_oz": 4316.56,
+    "xau_usd_24k_g": 138.78,
+    "xau_usd_21k_g": 121.43,
+    "official_usd_egp": 50.1787,
+    "fair_egp_24k_g": 6963.83,
+    "fair_egp_21k_g": 6093.35,
+    "fair_egp_18k_g": 5222.87,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4356.34,
+      "high": 4394.11,
+      "low": 4316.28,
+      "close": 4380.4
+    }
+  },
+  {
+    "date": "2026-08-15",
+    "xau_usd_oz": 4375.61,
+    "xau_usd_24k_g": 140.68,
+    "xau_usd_21k_g": 123.09,
+    "official_usd_egp": 49.9608,
+    "fair_egp_24k_g": 7028.44,
+    "fair_egp_21k_g": 6149.88,
+    "fair_egp_18k_g": 5271.33,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4380.4,
+      "high": 4382.39,
+      "low": 4372.01,
+      "close": 4378.94
+    }
+  },
+  {
+    "date": "2026-08-16",
+    "xau_usd_oz": 4375.6,
+    "xau_usd_24k_g": 140.68,
+    "xau_usd_21k_g": 123.09,
+    "official_usd_egp": 50.2568,
+    "fair_egp_24k_g": 7070.06,
+    "fair_egp_21k_g": 6186.3,
+    "fair_egp_18k_g": 5302.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4378.95,
+      "high": 4383.64,
+      "low": 4366.17,
+      "close": 4368.81
+    }
+  },
+  {
+    "date": "2026-08-17",
+    "xau_usd_oz": 4400.03,
+    "xau_usd_24k_g": 141.46,
+    "xau_usd_21k_g": 123.78,
+    "official_usd_egp": 49.8526,
+    "fair_egp_24k_g": 7052.36,
+    "fair_egp_21k_g": 6170.82,
+    "fair_egp_18k_g": 5289.27,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4368.83,
+      "high": 4423.08,
+      "low": 4365.54,
+      "close": 4419.51
+    }
+  },
+  {
+    "date": "2026-08-18",
+    "xau_usd_oz": 4402.33,
+    "xau_usd_24k_g": 141.54,
+    "xau_usd_21k_g": 123.85,
+    "official_usd_egp": 50.1941,
+    "fair_egp_24k_g": 7104.39,
+    "fair_egp_21k_g": 6216.34,
+    "fair_egp_18k_g": 5328.29,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4419.53,
+      "high": 4430.88,
+      "low": 4330.85,
+      "close": 4336.39
+    }
+  },
+  {
+    "date": "2026-08-19",
+    "xau_usd_oz": 4350.73,
+    "xau_usd_24k_g": 139.88,
+    "xau_usd_21k_g": 122.39,
+    "official_usd_egp": 50.5295,
+    "fair_egp_24k_g": 7068.03,
+    "fair_egp_21k_g": 6184.53,
+    "fair_egp_18k_g": 5301.02,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4336.38,
+      "high": 4517.76,
+      "low": 4326.38,
+      "close": 4497.12
+    }
+  },
+  {
+    "date": "2026-08-20",
+    "xau_usd_oz": 4499.24,
+    "xau_usd_24k_g": 144.65,
+    "xau_usd_21k_g": 126.57,
+    "official_usd_egp": 50.6515,
+    "fair_egp_24k_g": 7326.94,
+    "fair_egp_21k_g": 6411.07,
+    "fair_egp_18k_g": 5495.2,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4497.12,
+      "high": 4528.97,
+      "low": 4443.01,
+      "close": 4514.1
+    }
+  },
+  {
+    "date": "2026-08-21",
+    "xau_usd_oz": 4529.49,
+    "xau_usd_24k_g": 145.63,
+    "xau_usd_21k_g": 127.42,
+    "official_usd_egp": 50.8782,
+    "fair_egp_24k_g": 7409.22,
+    "fair_egp_21k_g": 6483.07,
+    "fair_egp_18k_g": 5556.92,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4514.11,
+      "high": 4619.0,
+      "low": 4498.0,
+      "close": 4600.0
+    }
+  },
+  {
+    "date": "2026-08-22",
+    "xau_usd_oz": 4608.19,
+    "xau_usd_24k_g": 148.16,
+    "xau_usd_21k_g": 129.64,
+    "official_usd_egp": 50.8723,
+    "fair_egp_24k_g": 7537.07,
+    "fair_egp_21k_g": 6594.94,
+    "fair_egp_18k_g": 5652.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4599.85,
+      "high": 4599.99,
+      "low": 4573.0,
+      "close": 4589.16
+    }
+  },
+  {
+    "date": "2026-08-23",
+    "xau_usd_oz": 4608.18,
+    "xau_usd_24k_g": 148.16,
+    "xau_usd_21k_g": 129.64,
+    "official_usd_egp": 50.8756,
+    "fair_egp_24k_g": 7537.55,
+    "fair_egp_21k_g": 6595.36,
+    "fair_egp_18k_g": 5653.16,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4589.17,
+      "high": 4615.71,
+      "low": 4585.97,
+      "close": 4615.45
+    }
+  },
+  {
+    "date": "2026-08-24",
+    "xau_usd_oz": 4609.93,
+    "xau_usd_24k_g": 148.21,
+    "xau_usd_21k_g": 129.69,
+    "official_usd_egp": 50.9138,
+    "fair_egp_24k_g": 7546.08,
+    "fair_egp_21k_g": 6602.82,
+    "fair_egp_18k_g": 5659.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4615.46,
+      "high": 4675.0,
+      "low": 4589.06,
+      "close": 4673.67
+    }
+  },
+  {
+    "date": "2026-08-25",
+    "xau_usd_oz": 4671.54,
+    "xau_usd_24k_g": 150.19,
+    "xau_usd_21k_g": 131.42,
+    "official_usd_egp": 50.8164,
+    "fair_egp_24k_g": 7632.3,
+    "fair_egp_21k_g": 6678.26,
+    "fair_egp_18k_g": 5724.22,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4674.58,
+      "high": 4689.0,
+      "low": 4597.31,
+      "close": 4647.16
+    }
+  },
+  {
+    "date": "2026-08-26",
+    "xau_usd_oz": 4642.14,
+    "xau_usd_24k_g": 149.25,
+    "xau_usd_21k_g": 130.59,
+    "official_usd_egp": 50.3792,
+    "fair_egp_24k_g": 7519.0,
+    "fair_egp_21k_g": 6579.12,
+    "fair_egp_18k_g": 5639.25,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4647.4,
+      "high": 4661.39,
+      "low": 4580.01,
+      "close": 4616.51
+    }
+  },
+  {
+    "date": "2026-08-27",
+    "xau_usd_oz": 4598.05,
+    "xau_usd_24k_g": 147.83,
+    "xau_usd_21k_g": 129.35,
+    "official_usd_egp": 50.2403,
+    "fair_egp_24k_g": 7427.06,
+    "fair_egp_21k_g": 6498.68,
+    "fair_egp_18k_g": 5570.3,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4617.09,
+      "high": 4635.0,
+      "low": 4560.16,
+      "close": 4586.62
+    }
+  },
+  {
+    "date": "2026-08-28",
+    "xau_usd_oz": 4600.89,
+    "xau_usd_24k_g": 147.92,
+    "xau_usd_21k_g": 129.43,
+    "official_usd_egp": 50.2398,
+    "fair_egp_24k_g": 7431.58,
+    "fair_egp_21k_g": 6502.63,
+    "fair_egp_18k_g": 5573.68,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4586.61,
+      "high": 4623.92,
+      "low": 4447.48,
+      "close": 4461.92
+    }
+  },
+  {
+    "date": "2026-08-29",
+    "xau_usd_oz": 4458.76,
+    "xau_usd_24k_g": 143.35,
+    "xau_usd_21k_g": 125.43,
+    "official_usd_egp": 50.0973,
+    "fair_egp_24k_g": 7181.56,
+    "fair_egp_21k_g": 6283.87,
+    "fair_egp_18k_g": 5386.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4461.79,
+      "high": 4467.1,
+      "low": 4454.57,
+      "close": 4464.85
+    }
+  },
+  {
+    "date": "2026-08-30",
+    "xau_usd_oz": 4458.79,
+    "xau_usd_24k_g": 143.35,
+    "xau_usd_21k_g": 125.43,
+    "official_usd_egp": 50.0312,
+    "fair_egp_24k_g": 7172.14,
+    "fair_egp_21k_g": 6275.62,
+    "fair_egp_18k_g": 5379.1,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4464.86,
+      "high": 4478.09,
+      "low": 4431.76,
+      "close": 4454.25
+    }
+  },
+  {
+    "date": "2026-08-31",
+    "xau_usd_oz": 4420.19,
+    "xau_usd_24k_g": 142.11,
+    "xau_usd_21k_g": 124.35,
+    "official_usd_egp": 50.7373,
+    "fair_egp_24k_g": 7210.41,
+    "fair_egp_21k_g": 6309.1,
+    "fair_egp_18k_g": 5407.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4453.69,
+      "high": 4468.2,
+      "low": 4397.06,
+      "close": 4451.13
+    }
+  },
+  {
+    "date": "2026-09-01",
+    "xau_usd_oz": 4429.42,
+    "xau_usd_24k_g": 142.41,
+    "xau_usd_21k_g": 124.61,
+    "official_usd_egp": 50.9204,
+    "fair_egp_24k_g": 7251.52,
+    "fair_egp_21k_g": 6345.08,
+    "fair_egp_18k_g": 5438.64,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4451.13,
+      "high": 4460.77,
+      "low": 4335.23,
+      "close": 4337.89
+    }
+  },
+  {
+    "date": "2026-09-02",
+    "xau_usd_oz": 4300.92,
+    "xau_usd_24k_g": 138.28,
+    "xau_usd_21k_g": 120.99,
+    "official_usd_egp": 50.9125,
+    "fair_egp_24k_g": 7040.07,
+    "fair_egp_21k_g": 6160.06,
+    "fair_egp_18k_g": 5280.05,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4337.48,
+      "high": 4405.35,
+      "low": 4286.97,
+      "close": 4394.57
+    }
+  },
+  {
+    "date": "2026-09-03",
+    "xau_usd_oz": 4430.37,
+    "xau_usd_24k_g": 142.44,
+    "xau_usd_21k_g": 124.63,
+    "official_usd_egp": 51.0581,
+    "fair_egp_24k_g": 7272.7,
+    "fair_egp_21k_g": 6363.61,
+    "fair_egp_18k_g": 5454.52,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4394.56,
+      "high": 4512.33,
+      "low": 4391.91,
+      "close": 4482.51
+    }
+  },
+  {
+    "date": "2026-09-04",
+    "xau_usd_oz": 4468.05,
+    "xau_usd_24k_g": 143.65,
+    "xau_usd_21k_g": 125.69,
+    "official_usd_egp": 50.9556,
+    "fair_egp_24k_g": 7319.84,
+    "fair_egp_21k_g": 6404.86,
+    "fair_egp_18k_g": 5489.88,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4481.95,
+      "high": 4489.97,
+      "low": 4375.0,
+      "close": 4431.81
+    }
+  },
+  {
+    "date": "2026-09-05",
+    "xau_usd_oz": 4428.95,
+    "xau_usd_24k_g": 142.39,
+    "xau_usd_21k_g": 124.59,
+    "official_usd_egp": 50.9219,
+    "fair_egp_24k_g": 7250.97,
+    "fair_egp_21k_g": 6344.6,
+    "fair_egp_18k_g": 5438.23,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4431.8,
+      "high": 4436.35,
+      "low": 4427.92,
+      "close": 4432.0
+    }
+  },
+  {
+    "date": "2026-09-06",
+    "xau_usd_oz": 4428.95,
+    "xau_usd_24k_g": 142.39,
+    "xau_usd_21k_g": 124.59,
+    "official_usd_egp": 50.9311,
+    "fair_egp_24k_g": 7252.29,
+    "fair_egp_21k_g": 6345.76,
+    "fair_egp_18k_g": 5439.22,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4432.0,
+      "high": 4434.69,
+      "low": 4414.52,
+      "close": 4421.1
+    }
+  },
+  {
+    "date": "2026-09-07",
+    "xau_usd_oz": 4402.67,
+    "xau_usd_24k_g": 141.55,
+    "xau_usd_21k_g": 123.86,
+    "official_usd_egp": 50.9476,
+    "fair_egp_24k_g": 7211.58,
+    "fair_egp_21k_g": 6310.13,
+    "fair_egp_18k_g": 5408.68,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4421.1,
+      "high": 4427.77,
+      "low": 4383.85,
+      "close": 4423.43
+    }
+  },
+  {
+    "date": "2026-09-08",
+    "xau_usd_oz": 4438.16,
+    "xau_usd_24k_g": 142.69,
+    "xau_usd_21k_g": 124.85,
+    "official_usd_egp": 50.9235,
+    "fair_egp_24k_g": 7266.28,
+    "fair_egp_21k_g": 6358.0,
+    "fair_egp_18k_g": 5449.71,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4424.45,
+      "high": 4442.99,
+      "low": 4350.0,
+      "close": 4354.48
+    }
+  },
+  {
+    "date": "2026-09-09",
+    "xau_usd_oz": 4373.29,
+    "xau_usd_24k_g": 140.6,
+    "xau_usd_21k_g": 123.03,
+    "official_usd_egp": 51.0229,
+    "fair_egp_24k_g": 7174.05,
+    "fair_egp_21k_g": 6277.29,
+    "fair_egp_18k_g": 5380.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4354.49,
+      "high": 4433.72,
+      "low": 4347.11,
+      "close": 4395.04
+    }
+  },
+  {
+    "date": "2026-09-10",
+    "xau_usd_oz": 4410.34,
+    "xau_usd_24k_g": 141.8,
+    "xau_usd_21k_g": 124.07,
+    "official_usd_egp": 51.1933,
+    "fair_egp_24k_g": 7258.98,
+    "fair_egp_21k_g": 6351.61,
+    "fair_egp_18k_g": 5444.24,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4394.0,
+      "high": 4433.0,
+      "low": 4318.04,
+      "close": 4320.03
+    }
+  },
+  {
+    "date": "2026-09-11",
+    "xau_usd_oz": 4303.09,
+    "xau_usd_24k_g": 138.35,
+    "xau_usd_21k_g": 121.05,
+    "official_usd_egp": 51.3603,
+    "fair_egp_24k_g": 7105.58,
+    "fair_egp_21k_g": 6217.38,
+    "fair_egp_18k_g": 5329.19,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4320.24,
+      "high": 4405.02,
+      "low": 4302.0,
+      "close": 4356.1
+    }
+  },
+  {
+    "date": "2026-09-12",
+    "xau_usd_oz": 4348.37,
+    "xau_usd_24k_g": 139.8,
+    "xau_usd_21k_g": 122.33,
+    "official_usd_egp": 51.3752,
+    "fair_egp_24k_g": 7182.43,
+    "fair_egp_21k_g": 6284.63,
+    "fair_egp_18k_g": 5386.82,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4356.11,
+      "high": 4357.67,
+      "low": 4353.1,
+      "close": 4355.4
+    }
+  },
+  {
+    "date": "2026-09-13",
+    "xau_usd_oz": 4348.36,
+    "xau_usd_24k_g": 139.8,
+    "xau_usd_21k_g": 122.33,
+    "official_usd_egp": 51.3607,
+    "fair_egp_24k_g": 7180.39,
+    "fair_egp_21k_g": 6282.84,
+    "fair_egp_18k_g": 5385.29,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4355.39,
+      "high": 4360.45,
+      "low": 4330.0,
+      "close": 4337.18
+    }
+  },
+  {
+    "date": "2026-09-14",
+    "xau_usd_oz": 4329.68,
+    "xau_usd_24k_g": 139.2,
+    "xau_usd_21k_g": 121.8,
+    "official_usd_egp": 51.3683,
+    "fair_egp_24k_g": 7150.59,
+    "fair_egp_21k_g": 6256.76,
+    "fair_egp_18k_g": 5362.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4336.3,
+      "high": 4359.25,
+      "low": 4265.44,
+      "close": 4294.99
+    }
+  },
+  {
+    "date": "2026-09-15",
+    "xau_usd_oz": 4304.5,
+    "xau_usd_24k_g": 138.39,
+    "xau_usd_21k_g": 121.09,
+    "official_usd_egp": 51.7056,
+    "fair_egp_24k_g": 7155.69,
+    "fair_egp_21k_g": 6261.23,
+    "fair_egp_18k_g": 5366.77,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4294.93,
+      "high": 4319.5,
+      "low": 4266.67,
+      "close": 4286.3
+    }
+  },
+  {
+    "date": "2026-09-16",
+    "xau_usd_oz": 4325.94,
+    "xau_usd_24k_g": 139.08,
+    "xau_usd_21k_g": 121.7,
+    "official_usd_egp": 51.9012,
+    "fair_egp_24k_g": 7218.53,
+    "fair_egp_21k_g": 6316.21,
+    "fair_egp_18k_g": 5413.9,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4287.08,
+      "high": 4373.52,
+      "low": 4230.0,
+      "close": 4277.01
+    }
+  },
+  {
+    "date": "2026-09-17",
+    "xau_usd_oz": 4294.59,
+    "xau_usd_24k_g": 138.07,
+    "xau_usd_21k_g": 120.81,
+    "official_usd_egp": 52.1988,
+    "fair_egp_24k_g": 7207.32,
+    "fair_egp_21k_g": 6306.4,
+    "fair_egp_18k_g": 5405.49,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4277.02,
+      "high": 4379.23,
+      "low": 4271.15,
+      "close": 4345.87
+    }
+  },
+  {
+    "date": "2026-09-18",
+    "xau_usd_oz": 4352.88,
+    "xau_usd_24k_g": 139.95,
+    "xau_usd_21k_g": 122.45,
+    "official_usd_egp": 52.1252,
+    "fair_egp_24k_g": 7294.82,
+    "fair_egp_21k_g": 6382.97,
+    "fair_egp_18k_g": 5471.12,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4345.38,
+      "high": 4398.47,
+      "low": 4334.35,
+      "close": 4370.33
+    }
+  },
+  {
+    "date": "2026-09-19",
+    "xau_usd_oz": 4380.04,
+    "xau_usd_24k_g": 140.82,
+    "xau_usd_21k_g": 123.22,
+    "official_usd_egp": 52.2124,
+    "fair_egp_24k_g": 7352.63,
+    "fair_egp_21k_g": 6433.55,
+    "fair_egp_18k_g": 5514.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4370.32,
+      "high": 4372.17,
+      "low": 4364.11,
+      "close": 4366.29
+    }
+  },
+  {
+    "date": "2026-09-20",
+    "xau_usd_oz": 4380.04,
+    "xau_usd_24k_g": 140.82,
+    "xau_usd_21k_g": 123.22,
+    "official_usd_egp": 52.134,
+    "fair_egp_24k_g": 7341.6,
+    "fair_egp_21k_g": 6423.9,
+    "fair_egp_18k_g": 5506.2,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4366.29,
+      "high": 4373.92,
+      "low": 4360.0,
+      "close": 4364.26
+    }
+  },
+  {
+    "date": "2026-09-21",
+    "xau_usd_oz": 4364.64,
+    "xau_usd_24k_g": 140.33,
+    "xau_usd_21k_g": 122.79,
+    "official_usd_egp": 52.0449,
+    "fair_egp_24k_g": 7303.27,
+    "fair_egp_21k_g": 6390.36,
+    "fair_egp_18k_g": 5477.45,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4364.25,
+      "high": 4375.0,
+      "low": 4323.26,
+      "close": 4365.53
+    }
+  },
+  {
+    "date": "2026-09-22",
+    "xau_usd_oz": 4337.35,
+    "xau_usd_24k_g": 139.45,
+    "xau_usd_21k_g": 122.02,
+    "official_usd_egp": 51.9142,
+    "fair_egp_24k_g": 7239.39,
+    "fair_egp_21k_g": 6334.46,
+    "fair_egp_18k_g": 5429.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4365.25,
+      "high": 4371.07,
+      "low": 4295.22,
+      "close": 4360.86
+    }
+  },
+  {
+    "date": "2026-09-23",
+    "xau_usd_oz": 4346.54,
+    "xau_usd_24k_g": 139.74,
+    "xau_usd_21k_g": 122.28,
+    "official_usd_egp": 51.6283,
+    "fair_egp_24k_g": 7214.76,
+    "fair_egp_21k_g": 6312.92,
+    "fair_egp_18k_g": 5411.07,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4360.73,
+      "high": 4365.37,
+      "low": 4270.0,
+      "close": 4288.04
+    }
+  },
+  {
+    "date": "2026-09-24",
+    "xau_usd_oz": 4284.18,
+    "xau_usd_24k_g": 137.74,
+    "xau_usd_21k_g": 120.52,
+    "official_usd_egp": 51.4171,
+    "fair_egp_24k_g": 7082.17,
+    "fair_egp_21k_g": 6196.9,
+    "fair_egp_18k_g": 5311.62,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4287.61,
+      "high": 4301.71,
+      "low": 4243.22,
+      "close": 4260.0
+    }
+  },
+  {
+    "date": "2026-09-25",
+    "xau_usd_oz": 4269.9,
+    "xau_usd_24k_g": 137.28,
+    "xau_usd_21k_g": 120.12,
+    "official_usd_egp": 51.7805,
+    "fair_egp_24k_g": 7108.46,
+    "fair_egp_21k_g": 6219.9,
+    "fair_egp_18k_g": 5331.34,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4260.0,
+      "high": 4308.84,
+      "low": 4252.16,
+      "close": 4282.22
+    }
+  },
+  {
+    "date": "2026-09-26",
+    "xau_usd_oz": 4286.14,
+    "xau_usd_24k_g": 137.8,
+    "xau_usd_21k_g": 120.58,
+    "official_usd_egp": 51.8123,
+    "fair_egp_24k_g": 7139.88,
+    "fair_egp_21k_g": 6247.39,
+    "fair_egp_18k_g": 5354.91,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4282.22,
+      "high": 4285.28,
+      "low": 4276.55,
+      "close": 4281.01
+    }
+  },
+  {
+    "date": "2026-09-27",
+    "xau_usd_oz": 4286.14,
+    "xau_usd_24k_g": 137.8,
+    "xau_usd_21k_g": 120.58,
+    "official_usd_egp": 51.783,
+    "fair_egp_24k_g": 7135.83,
+    "fair_egp_21k_g": 6243.85,
+    "fair_egp_18k_g": 5351.87,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4281.01,
+      "high": 4281.01,
+      "low": 4256.07,
+      "close": 4258.53
+    }
+  },
+  {
+    "date": "2026-09-28",
+    "xau_usd_oz": 4198.34,
+    "xau_usd_24k_g": 134.98,
+    "xau_usd_21k_g": 118.11,
+    "official_usd_egp": 51.7507,
+    "fair_egp_24k_g": 6985.3,
+    "fair_egp_21k_g": 6112.14,
+    "fair_egp_18k_g": 5238.98,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4258.53,
+      "high": 4258.53,
+      "low": 4122.08,
+      "close": 4139.2
+    }
+  },
+  {
+    "date": "2026-09-29",
+    "xau_usd_oz": 4129.1,
+    "xau_usd_24k_g": 132.75,
+    "xau_usd_21k_g": 116.16,
+    "official_usd_egp": 52.0502,
+    "fair_egp_24k_g": 6909.85,
+    "fair_egp_21k_g": 6046.12,
+    "fair_egp_18k_g": 5182.39,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4139.62,
+      "high": 4193.72,
+      "low": 4125.01,
+      "close": 4191.94
+    }
+  },
+  {
+    "date": "2026-09-30",
+    "xau_usd_oz": 4181.49,
+    "xau_usd_24k_g": 134.44,
+    "xau_usd_21k_g": 117.63,
+    "official_usd_egp": 52.0995,
+    "fair_egp_24k_g": 7004.15,
+    "fair_egp_21k_g": 6128.63,
+    "fair_egp_18k_g": 5253.11,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4192.38,
+      "high": 4223.77,
+      "low": 4157.53,
+      "close": 4165.65
+    }
+  },
+  {
+    "date": "2026-10-01",
+    "xau_usd_oz": 4182.57,
+    "xau_usd_24k_g": 134.47,
+    "xau_usd_21k_g": 117.66,
+    "official_usd_egp": 51.9878,
+    "fair_egp_24k_g": 6990.94,
+    "fair_egp_21k_g": 6117.07,
+    "fair_egp_18k_g": 5243.21,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4165.09,
+      "high": 4198.93,
+      "low": 4150.0,
+      "close": 4191.91
+    }
+  },
+  {
+    "date": "2026-10-02",
+    "xau_usd_oz": 4185.41,
+    "xau_usd_24k_g": 134.56,
+    "xau_usd_21k_g": 117.74,
+    "official_usd_egp": 52.3151,
+    "fair_egp_24k_g": 7039.73,
+    "fair_egp_21k_g": 6159.76,
+    "fair_egp_18k_g": 5279.8,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4191.91,
+      "high": 4230.21,
+      "low": 4136.67,
+      "close": 4152.58
+    }
+  },
+  {
+    "date": "2026-10-03",
+    "xau_usd_oz": 4137.55,
+    "xau_usd_24k_g": 133.03,
+    "xau_usd_21k_g": 116.4,
+    "official_usd_egp": 52.2161,
+    "fair_egp_24k_g": 6946.05,
+    "fair_egp_21k_g": 6077.8,
+    "fair_egp_18k_g": 5209.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4152.58,
+      "high": 4153.41,
+      "low": 4143.47,
+      "close": 4148.2
+    }
+  },
+  {
+    "date": "2026-10-04",
+    "xau_usd_oz": 4137.54,
+    "xau_usd_24k_g": 133.02,
+    "xau_usd_21k_g": 116.4,
+    "official_usd_egp": 52.3123,
+    "fair_egp_24k_g": 6958.83,
+    "fair_egp_21k_g": 6088.98,
+    "fair_egp_18k_g": 5219.13,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4148.2,
+      "high": 4153.5,
+      "low": 4138.3,
+      "close": 4148.0
+    }
+  },
+  {
+    "date": "2026-10-05",
+    "xau_usd_oz": 4131.88,
+    "xau_usd_24k_g": 132.84,
+    "xau_usd_21k_g": 116.24,
+    "official_usd_egp": 52.6452,
+    "fair_egp_24k_g": 6993.54,
+    "fair_egp_21k_g": 6119.35,
+    "fair_egp_18k_g": 5245.16,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4148.0,
+      "high": 4175.85,
+      "low": 4131.92,
+      "close": 4143.01
+    }
+  },
+  {
+    "date": "2026-10-06",
+    "xau_usd_oz": 4122.7,
+    "xau_usd_24k_g": 132.55,
+    "xau_usd_21k_g": 115.98,
+    "official_usd_egp": 52.4281,
+    "fair_egp_24k_g": 6949.24,
+    "fair_egp_21k_g": 6080.58,
+    "fair_egp_18k_g": 5211.93,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4143.02,
+      "high": 4187.91,
+      "low": 4116.59,
+      "close": 4170.72
+    }
+  },
+  {
+    "date": "2026-10-07",
+    "xau_usd_oz": 4132.77,
+    "xau_usd_24k_g": 132.87,
+    "xau_usd_21k_g": 116.26,
+    "official_usd_egp": 52.3154,
+    "fair_egp_24k_g": 6951.23,
+    "fair_egp_21k_g": 6082.33,
+    "fair_egp_18k_g": 5213.42,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4170.72,
+      "high": 4172.3,
+      "low": 4084.14,
+      "close": 4120.2
+    }
+  },
+  {
+    "date": "2026-10-08",
+    "xau_usd_oz": 4125.82,
+    "xau_usd_24k_g": 132.65,
+    "xau_usd_21k_g": 116.07,
+    "official_usd_egp": 52.3727,
+    "fair_egp_24k_g": 6947.14,
+    "fair_egp_21k_g": 6078.75,
+    "fair_egp_18k_g": 5210.35,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4120.2,
+      "high": 4152.0,
+      "low": 4111.28,
+      "close": 4149.03
+    }
+  },
+  {
+    "date": "2026-10-09",
+    "xau_usd_oz": 4198.91,
+    "xau_usd_24k_g": 135.0,
+    "xau_usd_21k_g": 118.12,
+    "official_usd_egp": 52.3713,
+    "fair_egp_24k_g": 7070.03,
+    "fair_egp_21k_g": 6186.27,
+    "fair_egp_18k_g": 5302.52,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4149.27,
+      "high": 4205.63,
+      "low": 4146.23,
+      "close": 4187.18
+    }
+  },
+  {
+    "date": "2026-10-10",
+    "xau_usd_oz": 4195.82,
+    "xau_usd_24k_g": 134.9,
+    "xau_usd_21k_g": 118.04,
+    "official_usd_egp": 52.3999,
+    "fair_egp_24k_g": 7068.68,
+    "fair_egp_21k_g": 6185.1,
+    "fair_egp_18k_g": 5301.51,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4187.18,
+      "high": 4189.65,
+      "low": 4181.49,
+      "close": 4186.0
+    }
+  },
+  {
+    "date": "2026-10-11",
+    "xau_usd_oz": 4195.81,
+    "xau_usd_24k_g": 134.9,
+    "xau_usd_21k_g": 118.04,
+    "official_usd_egp": 52.3884,
+    "fair_egp_24k_g": 7067.11,
+    "fair_egp_21k_g": 6183.72,
+    "fair_egp_18k_g": 5300.33,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4186.0,
+      "high": 4200.0,
+      "low": 4182.1,
+      "close": 4189.18
+    }
+  },
+  {
+    "date": "2026-10-12",
+    "xau_usd_oz": 4186.27,
+    "xau_usd_24k_g": 134.59,
+    "xau_usd_21k_g": 117.77,
+    "official_usd_egp": 52.5822,
+    "fair_egp_24k_g": 7077.13,
+    "fair_egp_21k_g": 6192.49,
+    "fair_egp_18k_g": 5307.85,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4189.17,
+      "high": 4211.15,
+      "low": 4154.73,
+      "close": 4172.66
+    }
+  },
+  {
+    "date": "2026-10-13",
+    "xau_usd_oz": 4188.41,
+    "xau_usd_24k_g": 134.66,
+    "xau_usd_21k_g": 117.83,
+    "official_usd_egp": 52.6722,
+    "fair_egp_24k_g": 7092.87,
+    "fair_egp_21k_g": 6206.26,
+    "fair_egp_18k_g": 5319.65,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4172.0,
+      "high": 4201.57,
+      "low": 4150.82,
+      "close": 4159.91
+    }
+  },
+  {
+    "date": "2026-10-14",
+    "xau_usd_oz": 4158.44,
+    "xau_usd_24k_g": 133.7,
+    "xau_usd_21k_g": 116.98,
+    "official_usd_egp": 52.8191,
+    "fair_egp_24k_g": 7061.75,
+    "fair_egp_21k_g": 6179.04,
+    "fair_egp_18k_g": 5296.32,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4159.87,
+      "high": 4172.06,
+      "low": 4087.09,
+      "close": 4123.01
+    }
+  },
+  {
+    "date": "2026-10-15",
+    "xau_usd_oz": 4144.7,
+    "xau_usd_24k_g": 133.26,
+    "xau_usd_21k_g": 116.6,
+    "official_usd_egp": 53.1018,
+    "fair_egp_24k_g": 7076.1,
+    "fair_egp_21k_g": 6191.58,
+    "fair_egp_18k_g": 5307.07,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4123.0,
+      "high": 4178.0,
+      "low": 4122.3,
+      "close": 4158.19
+    }
+  },
+  {
+    "date": "2026-10-16",
+    "xau_usd_oz": 4182.94,
+    "xau_usd_24k_g": 134.48,
+    "xau_usd_21k_g": 117.67,
+    "official_usd_egp": 53.4373,
+    "fair_egp_24k_g": 7186.49,
+    "fair_egp_21k_g": 6288.18,
+    "fair_egp_18k_g": 5389.87,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4158.18,
+      "high": 4193.66,
+      "low": 4150.01,
+      "close": 4162.7
+    }
+  },
+  {
+    "date": "2026-10-17",
+    "xau_usd_oz": 4164.68,
+    "xau_usd_24k_g": 133.9,
+    "xau_usd_21k_g": 117.16,
+    "official_usd_egp": 53.1606,
+    "fair_egp_24k_g": 7118.07,
+    "fair_egp_21k_g": 6228.31,
+    "fair_egp_18k_g": 5338.55,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4162.7,
+      "high": 4166.83,
+      "low": 4148.0,
+      "close": 4155.26
+    }
+  },
+  {
+    "date": "2026-10-18",
+    "xau_usd_oz": 4164.67,
+    "xau_usd_24k_g": 133.9,
+    "xau_usd_21k_g": 117.16,
+    "official_usd_egp": 53.4609,
+    "fair_egp_24k_g": 7158.27,
+    "fair_egp_21k_g": 6263.49,
+    "fair_egp_18k_g": 5368.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4155.25,
+      "high": 4179.51,
+      "low": 4144.0,
+      "close": 4178.9
+    }
+  },
+  {
+    "date": "2026-10-19",
+    "xau_usd_oz": 4180.55,
+    "xau_usd_24k_g": 134.41,
+    "xau_usd_21k_g": 117.61,
+    "official_usd_egp": 53.4108,
+    "fair_egp_24k_g": 7178.82,
+    "fair_egp_21k_g": 6281.47,
+    "fair_egp_18k_g": 5384.12,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4178.9,
+      "high": 4184.4,
+      "low": 4133.5,
+      "close": 4133.66
+    }
+  },
+  {
+    "date": "2026-10-20",
+    "xau_usd_oz": 4122.68,
+    "xau_usd_24k_g": 132.55,
+    "xau_usd_21k_g": 115.98,
+    "official_usd_egp": 54.4543,
+    "fair_egp_24k_g": 7217.76,
+    "fair_egp_21k_g": 6315.54,
+    "fair_egp_18k_g": 5413.32,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4133.65,
+      "high": 4200.0,
+      "low": 4115.0,
+      "close": 4122.25
+    }
+  },
+  {
+    "date": "2026-10-21",
+    "xau_usd_oz": 4120.33,
+    "xau_usd_24k_g": 132.47,
+    "xau_usd_21k_g": 115.91,
+    "official_usd_egp": 54.4991,
+    "fair_egp_24k_g": 7219.59,
+    "fair_egp_21k_g": 6317.14,
+    "fair_egp_18k_g": 5414.69,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4122.24,
+      "high": 4148.5,
+      "low": 4112.94,
+      "close": 4128.04
+    }
+  },
+  {
+    "date": "2026-10-22",
+    "xau_usd_oz": 4091.63,
+    "xau_usd_24k_g": 131.55,
+    "xau_usd_21k_g": 115.11,
+    "official_usd_egp": 54.378,
+    "fair_egp_24k_g": 7153.38,
+    "fair_egp_21k_g": 6259.21,
+    "fair_egp_18k_g": 5365.03,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4127.74,
+      "high": 4128.8,
+      "low": 4033.54,
+      "close": 4036.1
+    }
+  },
+  {
+    "date": "2026-10-23",
+    "xau_usd_oz": 4010.3,
+    "xau_usd_24k_g": 128.93,
+    "xau_usd_21k_g": 112.82,
+    "official_usd_egp": 55.3011,
+    "fair_egp_24k_g": 7130.21,
+    "fair_egp_21k_g": 6238.93,
+    "fair_egp_18k_g": 5347.66,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4036.03,
+      "high": 4046.08,
+      "low": 3994.0,
+      "close": 4003.77
+    }
+  },
+  {
+    "date": "2026-10-24",
+    "xau_usd_oz": 3993.62,
+    "xau_usd_24k_g": 128.4,
+    "xau_usd_21k_g": 112.35,
+    "official_usd_egp": 55.0791,
+    "fair_egp_24k_g": 7072.03,
+    "fair_egp_21k_g": 6188.03,
+    "fair_egp_18k_g": 5304.02,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4003.76,
+      "high": 4008.11,
+      "low": 3985.0,
+      "close": 4004.01
+    }
+  },
+  {
+    "date": "2026-10-25",
+    "xau_usd_oz": 3993.62,
+    "xau_usd_24k_g": 128.4,
+    "xau_usd_21k_g": 112.35,
+    "official_usd_egp": 55.2196,
+    "fair_egp_24k_g": 7090.08,
+    "fair_egp_21k_g": 6203.82,
+    "fair_egp_18k_g": 5317.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4004.01,
+      "high": 4016.0,
+      "low": 3997.33,
+      "close": 4010.98
+    }
+  },
+  {
+    "date": "2026-10-26",
+    "xau_usd_oz": 4008.31,
+    "xau_usd_24k_g": 128.87,
+    "xau_usd_21k_g": 112.76,
+    "official_usd_egp": 54.9893,
+    "fair_egp_24k_g": 7086.47,
+    "fair_egp_21k_g": 6200.66,
+    "fair_egp_18k_g": 5314.85,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4010.98,
+      "high": 4040.07,
+      "low": 3994.17,
+      "close": 4017.66
+    }
+  },
+  {
+    "date": "2026-10-27",
+    "xau_usd_oz": 4020.19,
+    "xau_usd_24k_g": 129.25,
+    "xau_usd_21k_g": 113.1,
+    "official_usd_egp": 56.2717,
+    "fair_egp_24k_g": 7273.24,
+    "fair_egp_21k_g": 6364.08,
+    "fair_egp_18k_g": 5454.93,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4017.66,
+      "high": 4070.0,
+      "low": 4003.51,
+      "close": 4068.94
+    }
+  },
+  {
+    "date": "2026-10-28",
+    "xau_usd_oz": 4036.09,
+    "xau_usd_24k_g": 129.76,
+    "xau_usd_21k_g": 113.54,
+    "official_usd_egp": 56.1196,
+    "fair_egp_24k_g": 7282.27,
+    "fair_egp_21k_g": 6371.99,
+    "fair_egp_18k_g": 5461.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4069.0,
+      "high": 4082.99,
+      "low": 4029.76,
+      "close": 4055.83
+    }
+  },
+  {
+    "date": "2026-10-29",
+    "xau_usd_oz": 4045.43,
+    "xau_usd_24k_g": 130.06,
+    "xau_usd_21k_g": 113.81,
+    "official_usd_egp": 56.115,
+    "fair_egp_24k_g": 7298.52,
+    "fair_egp_21k_g": 6386.21,
+    "fair_egp_18k_g": 5473.89,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4055.1,
+      "high": 4067.21,
+      "low": 4013.34,
+      "close": 4014.37
+    }
+  },
+  {
+    "date": "2026-10-30",
+    "xau_usd_oz": 4000.66,
+    "xau_usd_24k_g": 128.62,
+    "xau_usd_21k_g": 112.55,
+    "official_usd_egp": 55.9974,
+    "fair_egp_24k_g": 7202.62,
+    "fair_egp_21k_g": 6302.29,
+    "fair_egp_18k_g": 5401.97,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4014.38,
+      "high": 4022.17,
+      "low": 3890.0,
+      "close": 3901.71
+    }
+  },
+  {
+    "date": "2026-10-31",
+    "xau_usd_oz": 3875.36,
+    "xau_usd_24k_g": 124.6,
+    "xau_usd_21k_g": 109.02,
+    "official_usd_egp": 55.8789,
+    "fair_egp_24k_g": 6962.26,
+    "fair_egp_21k_g": 6091.98,
+    "fair_egp_18k_g": 5221.7,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3901.71,
+      "high": 3904.77,
+      "low": 3893.49,
+      "close": 3899.27
+    }
+  },
+  {
+    "date": "2026-11-01",
+    "xau_usd_oz": 3875.36,
+    "xau_usd_24k_g": 124.6,
+    "xau_usd_21k_g": 109.02,
+    "official_usd_egp": 55.9968,
+    "fair_egp_24k_g": 6976.97,
+    "fair_egp_21k_g": 6104.84,
+    "fair_egp_18k_g": 5232.72,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3899.26,
+      "high": 3914.56,
+      "low": 3894.0,
+      "close": 3910.91
+    }
+  },
+  {
+    "date": "2026-11-02",
+    "xau_usd_oz": 3906.64,
+    "xau_usd_24k_g": 125.6,
+    "xau_usd_21k_g": 109.9,
+    "official_usd_egp": 55.8317,
+    "fair_egp_24k_g": 7012.55,
+    "fair_egp_21k_g": 6135.98,
+    "fair_egp_18k_g": 5259.41,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3911.21,
+      "high": 3973.74,
+      "low": 3900.86,
+      "close": 3952.77
+    }
+  },
+  {
+    "date": "2026-11-03",
+    "xau_usd_oz": 3920.36,
+    "xau_usd_24k_g": 126.04,
+    "xau_usd_21k_g": 110.29,
+    "official_usd_egp": 55.441,
+    "fair_egp_24k_g": 6987.91,
+    "fair_egp_21k_g": 6114.42,
+    "fair_egp_18k_g": 5240.94,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3952.77,
+      "high": 3975.56,
+      "low": 3905.01,
+      "close": 3946.4
+    }
+  },
+  {
+    "date": "2026-11-04",
+    "xau_usd_oz": 3981.65,
+    "xau_usd_24k_g": 128.01,
+    "xau_usd_21k_g": 112.01,
+    "official_usd_egp": 55.3399,
+    "fair_egp_24k_g": 7084.23,
+    "fair_egp_21k_g": 6198.7,
+    "fair_egp_18k_g": 5313.17,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3945.98,
+      "high": 4067.43,
+      "low": 3928.63,
+      "close": 4061.47
+    }
+  },
+  {
+    "date": "2026-11-05",
+    "xau_usd_oz": 4116.46,
+    "xau_usd_24k_g": 132.35,
+    "xau_usd_21k_g": 115.8,
+    "official_usd_egp": 54.6573,
+    "fair_egp_24k_g": 7233.75,
+    "fair_egp_21k_g": 6329.53,
+    "fair_egp_18k_g": 5425.31,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4061.6,
+      "high": 4137.21,
+      "low": 4057.76,
+      "close": 4082.87
+    }
+  },
+  {
+    "date": "2026-11-06",
+    "xau_usd_oz": 4042.89,
+    "xau_usd_24k_g": 129.98,
+    "xau_usd_21k_g": 113.73,
+    "official_usd_egp": 53.8414,
+    "fair_egp_24k_g": 6998.42,
+    "fair_egp_21k_g": 6123.62,
+    "fair_egp_18k_g": 5248.81,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4082.05,
+      "high": 4104.54,
+      "low": 4018.0,
+      "close": 4061.77
+    }
+  },
+  {
+    "date": "2026-11-07",
+    "xau_usd_oz": 4065.98,
+    "xau_usd_24k_g": 130.72,
+    "xau_usd_21k_g": 114.38,
+    "official_usd_egp": 53.8464,
+    "fair_egp_24k_g": 7039.04,
+    "fair_egp_21k_g": 6159.16,
+    "fair_egp_18k_g": 5279.28,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4061.79,
+      "high": 4071.69,
+      "low": 4054.95,
+      "close": 4064.8
+    }
+  },
+  {
+    "date": "2026-11-08",
+    "xau_usd_oz": 4065.99,
+    "xau_usd_24k_g": 130.72,
+    "xau_usd_21k_g": 114.38,
+    "official_usd_egp": 53.8523,
+    "fair_egp_24k_g": 7039.82,
+    "fair_egp_21k_g": 6159.84,
+    "fair_egp_18k_g": 5279.86,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4064.8,
+      "high": 4069.0,
+      "low": 4032.34,
+      "close": 4051.41
+    }
+  },
+  {
+    "date": "2026-11-09",
+    "xau_usd_oz": 4121.48,
+    "xau_usd_24k_g": 132.51,
+    "xau_usd_21k_g": 115.95,
+    "official_usd_egp": 53.724,
+    "fair_egp_24k_g": 7118.9,
+    "fair_egp_21k_g": 6229.04,
+    "fair_egp_18k_g": 5339.18,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4051.41,
+      "high": 4133.99,
+      "low": 4051.41,
+      "close": 4125.29
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "xau_usd_oz": 4121.18,
+    "xau_usd_24k_g": 132.5,
+    "xau_usd_21k_g": 115.94,
+    "official_usd_egp": 53.979,
+    "fair_egp_24k_g": 7152.17,
+    "fair_egp_21k_g": 6258.15,
+    "fair_egp_18k_g": 5364.13,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4124.6,
+      "high": 4127.11,
+      "low": 4008.59,
+      "close": 4033.79
+    }
+  },
+  {
+    "date": "2026-11-11",
+    "xau_usd_oz": 4060.25,
+    "xau_usd_24k_g": 130.54,
+    "xau_usd_21k_g": 114.22,
+    "official_usd_egp": 53.3217,
+    "fair_egp_24k_g": 6960.62,
+    "fair_egp_21k_g": 6090.54,
+    "fair_egp_18k_g": 5220.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 4033.95,
+      "high": 4058.6,
+      "low": 3974.57,
+      "close": 3974.9
+    }
+  },
+  {
+    "date": "2026-11-12",
+    "xau_usd_oz": 3972.79,
+    "xau_usd_24k_g": 127.73,
+    "xau_usd_21k_g": 111.76,
+    "official_usd_egp": 53.5523,
+    "fair_egp_24k_g": 6840.13,
+    "fair_egp_21k_g": 5985.12,
+    "fair_egp_18k_g": 5130.1,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3974.28,
+      "high": 3995.96,
+      "low": 3853.56,
+      "close": 3882.68
+    }
+  },
+  {
+    "date": "2026-11-13",
+    "xau_usd_oz": 3904.21,
+    "xau_usd_24k_g": 125.52,
+    "xau_usd_21k_g": 109.83,
+    "official_usd_egp": 53.4356,
+    "fair_egp_24k_g": 6707.41,
+    "fair_egp_21k_g": 5868.98,
+    "fair_egp_18k_g": 5030.56,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3882.67,
+      "high": 3918.05,
+      "low": 3860.5,
+      "close": 3878.37
+    }
+  },
+  {
+    "date": "2026-11-14",
+    "xau_usd_oz": 3874.43,
+    "xau_usd_24k_g": 124.57,
+    "xau_usd_21k_g": 109.0,
+    "official_usd_egp": 53.5019,
+    "fair_egp_24k_g": 6664.51,
+    "fair_egp_21k_g": 5831.45,
+    "fair_egp_18k_g": 4998.38,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3878.18,
+      "high": 3883.28,
+      "low": 3763.57,
+      "close": 3801.1
+    }
+  },
+  {
+    "date": "2026-11-15",
+    "xau_usd_oz": 3874.43,
+    "xau_usd_24k_g": 124.57,
+    "xau_usd_21k_g": 109.0,
+    "official_usd_egp": 53.4521,
+    "fair_egp_24k_g": 6658.32,
+    "fair_egp_21k_g": 5826.03,
+    "fair_egp_18k_g": 4993.74,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3801.09,
+      "high": 3887.59,
+      "low": 3786.51,
+      "close": 3887.59
+    }
+  },
+  {
+    "date": "2026-11-16",
+    "xau_usd_oz": 3849.86,
+    "xau_usd_24k_g": 123.78,
+    "xau_usd_21k_g": 108.3,
+    "official_usd_egp": 53.7104,
+    "fair_egp_24k_g": 6648.06,
+    "fair_egp_21k_g": 5817.05,
+    "fair_egp_18k_g": 4986.04,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3887.59,
+      "high": 3887.59,
+      "low": 3824.65,
+      "close": 3850.89
+    }
+  },
+  {
+    "date": "2026-11-17",
+    "xau_usd_oz": 3876.96,
+    "xau_usd_24k_g": 124.65,
+    "xau_usd_21k_g": 109.07,
+    "official_usd_egp": 53.6819,
+    "fair_egp_24k_g": 6691.3,
+    "fair_egp_21k_g": 5854.89,
+    "fair_egp_18k_g": 5018.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3851.07,
+      "high": 3881.0,
+      "low": 3830.01,
+      "close": 3842.87
+    }
+  },
+  {
+    "date": "2026-11-18",
+    "xau_usd_oz": 3778.77,
+    "xau_usd_24k_g": 121.49,
+    "xau_usd_21k_g": 106.3,
+    "official_usd_egp": 53.7393,
+    "fair_egp_24k_g": 6528.81,
+    "fair_egp_21k_g": 5712.71,
+    "fair_egp_18k_g": 4896.61,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3841.07,
+      "high": 3842.02,
+      "low": 3716.58,
+      "close": 3736.31
+    }
+  },
+  {
+    "date": "2026-11-19",
+    "xau_usd_oz": 3728.87,
+    "xau_usd_24k_g": 119.89,
+    "xau_usd_21k_g": 104.9,
+    "official_usd_egp": 53.834,
+    "fair_egp_24k_g": 6453.94,
+    "fair_egp_21k_g": 5647.19,
+    "fair_egp_18k_g": 4840.45,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3736.31,
+      "high": 3752.54,
+      "low": 3584.45,
+      "close": 3600.49
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "xau_usd_oz": 3550.43,
+    "xau_usd_24k_g": 114.15,
+    "xau_usd_21k_g": 99.88,
+    "official_usd_egp": 53.8198,
+    "fair_egp_24k_g": 6143.47,
+    "fair_egp_21k_g": 5375.54,
+    "fair_egp_18k_g": 4607.61,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3600.72,
+      "high": 3619.55,
+      "low": 3501.0,
+      "close": 3539.71
+    }
+  },
+  {
+    "date": "2026-11-21",
+    "xau_usd_oz": 3532.82,
+    "xau_usd_24k_g": 113.58,
+    "xau_usd_21k_g": 99.38,
+    "official_usd_egp": 53.5242,
+    "fair_egp_24k_g": 6079.43,
+    "fair_egp_21k_g": 5319.5,
+    "fair_egp_18k_g": 4559.57,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3539.7,
+      "high": 3567.79,
+      "low": 3490.91,
+      "close": 3554.94
+    }
+  },
+  {
+    "date": "2026-11-22",
+    "xau_usd_oz": 3537.29,
+    "xau_usd_24k_g": 113.73,
+    "xau_usd_21k_g": 99.51,
+    "official_usd_egp": 53.8156,
+    "fair_egp_24k_g": 6120.25,
+    "fair_egp_21k_g": 5355.22,
+    "fair_egp_18k_g": 4590.19,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3554.95,
+      "high": 3583.32,
+      "low": 3528.01,
+      "close": 3578.89
+    }
+  },
+  {
+    "date": "2026-11-23",
+    "xau_usd_oz": 3624.02,
+    "xau_usd_24k_g": 116.51,
+    "xau_usd_21k_g": 101.95,
+    "official_usd_egp": 54.4179,
+    "fair_egp_24k_g": 6340.5,
+    "fair_egp_21k_g": 5547.93,
+    "fair_egp_18k_g": 4755.37,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3578.34,
+      "high": 3681.55,
+      "low": 3563.83,
+      "close": 3626.28
+    }
+  },
+  {
+    "date": "2026-11-24",
+    "xau_usd_oz": 3618.15,
+    "xau_usd_24k_g": 116.33,
+    "xau_usd_21k_g": 101.79,
+    "official_usd_egp": 54.192,
+    "fair_egp_24k_g": 6303.95,
+    "fair_egp_21k_g": 5515.95,
+    "fair_egp_18k_g": 4727.96,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3626.28,
+      "high": 3670.51,
+      "low": 3542.78,
+      "close": 3547.24
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "xau_usd_oz": 3525.1,
+    "xau_usd_24k_g": 113.33,
+    "xau_usd_21k_g": 99.17,
+    "official_usd_egp": 54.2126,
+    "fair_egp_24k_g": 6144.16,
+    "fair_egp_21k_g": 5376.14,
+    "fair_egp_18k_g": 4608.12,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3547.61,
+      "high": 3587.69,
+      "low": 3425.17,
+      "close": 3575.06
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "xau_usd_oz": 3570.57,
+    "xau_usd_24k_g": 114.8,
+    "xau_usd_21k_g": 100.45,
+    "official_usd_egp": 54.6795,
+    "fair_egp_24k_g": 6277.01,
+    "fair_egp_21k_g": 5492.39,
+    "fair_egp_18k_g": 4707.76,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3573.97,
+      "high": 3603.06,
+      "low": 3547.91,
+      "close": 3561.46
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "xau_usd_oz": 3655.08,
+    "xau_usd_24k_g": 117.51,
+    "xau_usd_21k_g": 102.82,
+    "official_usd_egp": 54.8252,
+    "fair_egp_24k_g": 6442.72,
+    "fair_egp_21k_g": 5637.38,
+    "fair_egp_18k_g": 4832.04,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3561.62,
+      "high": 3673.0,
+      "low": 3552.0,
+      "close": 3654.18
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "xau_usd_oz": 3654.49,
+    "xau_usd_24k_g": 117.49,
+    "xau_usd_21k_g": 102.81,
+    "official_usd_egp": 54.537,
+    "fair_egp_24k_g": 6407.81,
+    "fair_egp_21k_g": 5606.83,
+    "fair_egp_18k_g": 4805.85,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3654.19,
+      "high": 3660.08,
+      "low": 3641.79,
+      "close": 3652.41
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "xau_usd_oz": 3654.51,
+    "xau_usd_24k_g": 117.5,
+    "xau_usd_21k_g": 102.81,
+    "official_usd_egp": 54.8117,
+    "fair_egp_24k_g": 6440.11,
+    "fair_egp_21k_g": 5635.1,
+    "fair_egp_18k_g": 4830.08,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3652.41,
+      "high": 3694.71,
+      "low": 3640.13,
+      "close": 3686.73
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "xau_usd_oz": 3661.51,
+    "xau_usd_24k_g": 117.72,
+    "xau_usd_21k_g": 103.01,
+    "official_usd_egp": 54.6448,
+    "fair_egp_24k_g": 6432.8,
+    "fair_egp_21k_g": 5628.7,
+    "fair_egp_18k_g": 4824.6,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3686.72,
+      "high": 3696.27,
+      "low": 3592.78,
+      "close": 3614.57
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "xau_usd_oz": 3609.56,
+    "xau_usd_24k_g": 116.05,
+    "xau_usd_21k_g": 101.54,
+    "official_usd_egp": 53.9449,
+    "fair_egp_24k_g": 6260.31,
+    "fair_egp_21k_g": 5477.78,
+    "fair_egp_18k_g": 4695.24,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3614.88,
+      "high": 3683.64,
+      "low": 3583.0,
+      "close": 3591.72
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "xau_usd_oz": 3661.02,
+    "xau_usd_24k_g": 117.7,
+    "xau_usd_21k_g": 102.99,
+    "official_usd_egp": 53.8411,
+    "fair_egp_24k_g": 6337.34,
+    "fair_egp_21k_g": 5545.17,
+    "fair_egp_18k_g": 4753.01,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3592.09,
+      "high": 3685.0,
+      "low": 3568.64,
+      "close": 3633.97
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "xau_usd_oz": 3735.46,
+    "xau_usd_24k_g": 120.1,
+    "xau_usd_21k_g": 105.09,
+    "official_usd_egp": 53.8256,
+    "fair_egp_24k_g": 6464.34,
+    "fair_egp_21k_g": 5656.3,
+    "fair_egp_18k_g": 4848.25,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3715.52,
+      "high": 3781.12,
+      "low": 3614.59,
+      "close": 3754.38
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "xau_usd_oz": 3790.45,
+    "xau_usd_24k_g": 121.87,
+    "xau_usd_21k_g": 106.63,
+    "official_usd_egp": 53.8953,
+    "fair_egp_24k_g": 6567.99,
+    "fair_egp_21k_g": 5746.99,
+    "fair_egp_18k_g": 4925.99,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3754.38,
+      "high": 3773.11,
+      "low": 3744.28,
+      "close": 3753.93
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "xau_usd_oz": 3790.45,
+    "xau_usd_24k_g": 121.87,
+    "xau_usd_21k_g": 106.63,
+    "official_usd_egp": 53.9224,
+    "fair_egp_24k_g": 6571.3,
+    "fair_egp_21k_g": 5749.88,
+    "fair_egp_18k_g": 4928.47,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3753.94,
+      "high": 3788.84,
+      "low": 3751.83,
+      "close": 3782.33
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "xau_usd_oz": 3766.12,
+    "xau_usd_24k_g": 121.08,
+    "xau_usd_21k_g": 105.95,
+    "official_usd_egp": 53.9186,
+    "fair_egp_24k_g": 6528.67,
+    "fair_egp_21k_g": 5712.58,
+    "fair_egp_18k_g": 4896.5,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3781.95,
+      "high": 3792.72,
+      "low": 3721.79,
+      "close": 3758.26
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "xau_usd_oz": 3783.76,
+    "xau_usd_24k_g": 121.65,
+    "xau_usd_21k_g": 106.44,
+    "official_usd_egp": 54.1171,
+    "fair_egp_24k_g": 6583.38,
+    "fair_egp_21k_g": 5760.46,
+    "fair_egp_18k_g": 4937.54,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3758.25,
+      "high": 3778.0,
+      "low": 3731.68,
+      "close": 3732.24
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "xau_usd_oz": 3780.96,
+    "xau_usd_24k_g": 121.56,
+    "xau_usd_21k_g": 106.37,
+    "official_usd_egp": 54.0742,
+    "fair_egp_24k_g": 6573.31,
+    "fair_egp_21k_g": 5751.64,
+    "fair_egp_18k_g": 4929.98,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3732.87,
+      "high": 3828.55,
+      "low": 3697.05,
+      "close": 3798.13
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "xau_usd_oz": 3783.66,
+    "xau_usd_24k_g": 121.65,
+    "xau_usd_21k_g": 106.44,
+    "official_usd_egp": 54.241,
+    "fair_egp_24k_g": 6598.28,
+    "fair_egp_21k_g": 5773.49,
+    "fair_egp_18k_g": 4948.71,
+    "source": "fawazahmed0-currency-api",
+    "ohlc_usd_oz": {
+      "open": 3796.62,
+      "high": 3815.73,
+      "low": 3650.57,
+      "close": 3651.35
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "xau_usd_oz": 3718.72,
+    "xau_usd_24k_g": 119.56,
+    "xau_usd_21k_g": 104.61,
+    "official_usd_egp": 54.2508,
+    "fair_egp_24k_g": 6486.21,
+    "fair_egp_21k_g": 5675.43,
+    "fair_egp_18k_g": 4864.65,
+    "source": "gold-api.com+open.er-api.com",
+    "ohlc_usd_oz": {
+      "open": 3652.41,
+      "high": 3716.89,
+      "low": 3627.27,
+      "close": 3698.75
+    }
+  }
+]

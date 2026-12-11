@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Egypt &amp; Global Gold Terminal — Live El-Sagha, Bullion Bars &amp; 1Y Trends</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%23090d13'/%3E%3Cpath d='M5 19L9 9H19L23 19H5Z' fill='%23E2B45A' stroke='%23F6D78B' stroke-width='1.4'/%3E%3C/svg%3E" />
+  <meta name="description" content="Daily automated Egypt & Global gold price terminal tracking live scraped Egyptian dealers, certified bullion bars, Implied Sagha Dollar, local premium, and 1-year EGP/USD trends." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Sticky Top Terminal Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+            <path d="M5 19L9 9H19L23 19H5Z" fill="url(#goldGrad)" stroke="#F6D78B" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M9.5 14H18.5" stroke="#1A1305" stroke-opacity="0.35" stroke-width="1.2"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="5" y1="9" x2="23" y2="19" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F6D78B"/>
+                <stop offset="0.55" stop-color="#D4A13E"/>
+                <stop offset="1" stop-color="#9A6D1D"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">EGYPT GOLD TERMINAL</div>
+          <div class="brand-sub" id="sync-status">
+            <span class="pulse-dot"></span>
+            <span>Loading live data…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="segmented" id="karat-selector" role="group" aria-label="Select Gold Karat">
+          <button class="seg-btn active" data-karat="24">24K</button>
+          <button class="seg-btn" data-karat="21">21K</button>
+          <button class="seg-btn" data-karat="18">18K</button>
+          <button class="seg-btn" data-karat="pound">Pound</button>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" title="Toggle Dark / Light theme" aria-label="Toggle theme">
+          <span id="theme-icon">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Loading / Error Banner -->
+    <div id="error-banner" class="alert-banner hidden" role="alert"></div>
+
+    <!-- 1. Hero KPI Strip -->
+    <section class="kpi-grid" aria-label="Key Market Metrics">
+      <!-- Local Consensus -->
+      <article class="card kpi-card kpi-gold">
+        <div class="kpi-head">
+          <span class="kpi-label" id="kpi-local-label">EGYPT LOCAL 24K (MEDIAN)</span>
+          <span class="badge badge-scraped" id="kpi-store-count">Scraped Live</span>
+        </div>
+        <div class="kpi-main mono" id="kpi-local-ask">—</div>
+        <div class="kpi-secondary mono" id="kpi-local-sub">Bid — • USD —/g</div>
+        <div class="kpi-deltas" id="kpi-local-deltas"></div>
+      </article>
+
+      <!-- Global Spot -->
+      <article class="card kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">GLOBAL SPOT (XAU/USD)</span>
+          <span class="badge badge-api">Global API</span>
+        </div>
+        <div class="kpi-main mono" id="kpi-global-oz">—</div>
+        <div class="kpi-secondary mono" id="kpi-global-sub">Fair 24K — EGP/g • XAU/XAG —</div>
+        <div class="kpi-deltas" id="kpi-global-deltas"></div>
+      </article>
+
+      <!-- USD/EGP vs Implied Sagha Dollar -->
+      <article class="card kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">USD/EGP VS. SAGHA DOLLAR</span>
+          <span class="badge badge-fx">FX Parity</span>
+        </div>
+        <div class="fx-compare">
+          <div>
+            <div class="fx-mini-lbl">Official Rate</div>
+            <div class="fx-val mono" id="kpi-official-fx">—</div>
+          </div>
+          <div class="fx-divider">vs</div>
+          <div>
+            <div class="fx-mini-lbl">Implied Sagha</div>
+            <div class="fx-val mono text-gold" id="kpi-sagha-fx">—</div>
+          </div>
+        </div>
+        <div class="kpi-secondary mono" id="kpi-fx-gap">Spread — EGP per $1</div>
+      </article>
+
+      <!-- Local Egypt Premium & Entry Gauge -->
+      <article class="card kpi-card" id="kpi-premium-card">
+        <div class="kpi-head">
+          <span class="kpi-label">LOCAL EGYPT PREMIUM</span>
+          <span class="badge" id="kpi-temp-badge">—</span>
+        </div>
+        <div class="kpi-main mono" id="kpi-premium-pct">—</div>
+        <div class="kpi-secondary mono" id="kpi-premium-egp">— EGP/g over global parity</div>
+        <div class="temp-track" aria-hidden="true">
+          <div class="temp-zones">
+            <span class="tz-low">Fair &lt;1.5%</span>
+            <span class="tz-mid">1.5–4%</span>
+            <span class="tz-high">Heated &gt;4%</span>
+          </div>
+          <div class="temp-bar"><div class="temp-marker" id="temp-marker"></div></div>
+        </div>
+      </article>
+
+      <!-- 52-Week Position & Technicals -->
+      <article class="card kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">52-WEEK RANGE &amp; PULSE</span>
+          <span class="badge badge-api" id="kpi-rsi-badge">RSI —</span>
+        </div>
+        <div class="range-values mono">
+          <span id="kpi-52w-low">—</span>
+          <span class="text-muted" id="kpi-52w-dd">DD —</span>
+          <span id="kpi-52w-high">—</span>
+        </div>
+        <div class="range-bar"><div class="range-fill" id="range-fill"></div><div class="range-dot" id="range-dot"></div></div>
+        <div class="kpi-secondary mono" id="kpi-tech-sub">SMA30 — • Vol 30D —</div>
+      </article>
+    </section>
+
+    <!-- 2. Main 1-Year Interactive Trend Chart -->
+    <section class="card chart-hero">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">1-Year Gold Price Trend — Global &amp; Egypt Market</h2>
+          <p class="section-sub" id="hero-chart-note">
+            Global Fair-Value EGP (365d API) overlaid with Actual Scraped El-Sagha Local Closes
+          </p>
+        </div>
+
+        <div class="chart-controls">
+          <div class="segmented" id="chart-mode-selector">
+            <button class="seg-btn active" data-mode="egp">Egypt EGP/g</button>
+            <button class="seg-btn" data-mode="dual">Dual: USD vs EGP</button>
+            <button class="seg-btn" data-mode="usd">Global USD/oz</button>
+            <button class="seg-btn" data-mode="candle">Candles (OHLC)</button>
+          </div>
+
+          <div class="segmented" id="timeframe-selector">
+            <button class="seg-btn" data-tf="7">1W</button>
+            <button class="seg-btn" data-tf="30">1M</button>
+            <button class="seg-btn" data-tf="90">3M</button>
+            <button class="seg-btn" data-tf="180">6M</button>
+            <button class="seg-btn" data-tf="ytd">YTD</button>
+            <button class="seg-btn active" data-tf="366">1Y</button>
+          </div>
+
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggle-sma" checked />
+            <span>SMA 30 / 90</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="range-stats-ribbon mono" id="hero-range-stats"></div>
+      <div id="chart-main" class="chart-canvas chart-canvas-lg"></div>
+    </section>
+
+    <!-- 3. Dual Analytics Row: FX Parity + Return Decomposition -->
+    <section class="two-col">
+      <article class="card">
+        <div class="section-header compact">
+          <div>
+            <h2 class="section-title">Official USD/EGP vs. Implied Sagha Dollar</h2>
+            <p class="section-sub">1-year official FX trend + actual scraped local Sagha Dollar &amp; premium %</p>
+          </div>
+        </div>
+        <div id="chart-fx" class="chart-canvas chart-canvas-md"></div>
+      </article>
+
+      <article class="card">
+        <div class="section-header compact">
+          <div>
+            <h2 class="section-title">FX vs. Commodity Return Attribution</h2>
+            <p class="section-sub">Was EGP gold driven by global gold (USD) or EGP exchange rate moves?</p>
+          </div>
+        </div>
+        <div id="chart-attribution" class="chart-canvas chart-canvas-md"></div>
+      </article>
+    </section>
+
+    <!-- 4. Live Scraped Egyptian Dealers & Spread Scanner -->
+    <section class="card">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Live Scraped Egyptian Gold Dealers &amp; Benchmarks</h2>
+          <p class="section-sub">Real-time per-gram prices in EGP &amp; USD across all monitored Egyptian sources</p>
+        </div>
+        <div class="pill-highlights" id="store-highlights"></div>
+      </div>
+
+      <div class="stores-layout">
+        <div class="table-wrap">
+          <table class="data-table" id="stores-table">
+            <thead>
+              <tr>
+                <th>Egyptian Source</th>
+                <th class="num">24K Ask (EGP)</th>
+                <th class="num">24K Bid (EGP)</th>
+                <th class="num">24K (USD/g)</th>
+                <th class="num">21K Ask (EGP)</th>
+                <th class="num">18K Ask (EGP)</th>
+                <th class="num">Spread</th>
+                <th class="num">vs. Median</th>
+              </tr>
+            </thead>
+            <tbody id="stores-tbody"></tbody>
+          </table>
+        </div>
+        <div class="spread-chart-box">
+          <div class="mini-header">24K Bid → Ask Spread Comparison (EGP/g)</div>
+          <div id="chart-stores" class="chart-canvas chart-canvas-sm"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Certified Bullion Bars & Coins (Live Scraped Checkout Prices) -->
+    <section class="card">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Certified Bullion Bars &amp; Coins — Live Retail Checkout Prices</h2>
+          <p class="section-sub">Scraped directly from Golden Circle (BTC), Dahab Masr (El Galla) &amp; Gold Era — including implied workmanship (Masna'eya) above raw spot</p>
+        </div>
+        <div class="chart-controls">
+          <div class="segmented" id="product-filter">
+            <button class="seg-btn active" data-pfilter="popular">Popular (1g–10g)</button>
+            <button class="seg-btn" data-pfilter="heavy">Heavy (15g–1kg)</button>
+            <button class="seg-btn" data-pfilter="coin">21K Coins</button>
+            <button class="seg-btn" data-pfilter="all">All</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Store / Brand</th>
+              <th class="num">Weight</th>
+              <th class="num">Checkout Price (EGP)</th>
+              <th class="num">Price (USD)</th>
+              <th class="num">Effective / g</th>
+              <th class="num">Implied Fee / g</th>
+            </tr>
+          </thead>
+          <tbody id="products-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 6. Interactive Bar Calculator + Month-by-Month History Table -->
+    <section class="two-col">
+      <!-- Physical Gold Bar & Break-Even Calculator -->
+      <article class="card">
+        <div class="section-header compact">
+          <div>
+            <h2 class="section-title">Physical Bar &amp; Break-Even Calculator</h2>
+            <p class="section-sub">Estimate exact out-the-door cost, 14% VAT on workmanship &amp; sealed vs. unsealed break-even</p>
+          </div>
+          <div class="segmented" id="calc-mode">
+            <button class="seg-btn active" data-cmode="weight">By Weight</button>
+            <button class="seg-btn" data-cmode="budget">By EGP Budget</button>
+          </div>
+        </div>
+
+        <div class="calc-grid">
+          <div id="calc-weight-group" class="field">
+            <label for="calc-weight">Bar / Coin Selection</label>
+            <select id="calc-weight">
+              <option value="1|24|175|25">1g 24K Bar</option>
+              <option value="2.5|24|110|25">2.5g 24K Bar</option>
+              <option value="5|24|85|25" selected>5g 24K Bar (Most Popular)</option>
+              <option value="10|24|80|25">10g 24K Bar</option>
+              <option value="20|24|75|25">20g 24K Bar</option>
+              <option value="31.1|24|70|25">1 Ounce (31.1g) 24K Bar</option>
+              <option value="50|24|65|25">50g 24K Bar</option>
+              <option value="8|21|75|25">Gold Pound (8g 21K)</option>
+            </select>
+          </div>
+
+          <div id="calc-budget-group" class="field hidden">
+            <label for="calc-budget">Your Budget (EGP)</label>
+            <input type="number" id="calc-budget" value="13750" min="1000" step="500" />
+          </div>
+
+          <div class="field">
+            <label for="calc-fee">Workmanship (EGP/g)</label>
+            <input type="number" id="calc-fee" value="85" min="0" step="5" />
+          </div>
+
+          <div class="field">
+            <label for="calc-cashback">Sealed Cashback (EGP/g)</label>
+            <input type="number" id="calc-cashback" value="25" min="0" step="5" />
+          </div>
+
+          <div class="field">
+            <label for="calc-vat">14% VAT on Workmanship?</label>
+            <select id="calc-vat">
+              <option value="yes" selected>Yes (+14% on fee only)</option>
+              <option value="included">Already included in fee</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="calc-results" id="calc-results"></div>
+      </article>
+
+      <!-- Month-by-Month 1-Year Table -->
+      <article class="card">
+        <div class="section-header compact">
+          <div>
+            <h2 class="section-title">Month-by-Month Historical Tracker</h2>
+            <p class="section-sub">Monthly closes, MoM % changes, FX average &amp; accumulated local El-Sagha archive</p>
+          </div>
+        </div>
+        <div class="table-wrap table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th class="num">USD/oz Close</th>
+                <th class="num">MoM</th>
+                <th class="num">USD/EGP</th>
+                <th class="num">Fair 24K EGP</th>
+                <th class="num">MoM</th>
+                <th class="num">Local 24K</th>
+              </tr>
+            </thead>
+            <tbody id="monthly-tbody"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Data Provenance &amp; Automation:</strong>
+        <span id="footer-disclaimer">Updated twice daily via GitHub Actions (10:00 AM &amp; 6:00 PM Cairo).</span>
+      </div>
+      <div class="footer-links">
+        <a href="data/dashboard.json" target="_blank" rel="noopener">JSON Snapshot</a>
+        <span>•</span>
+        <span id="footer-coverage">—</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
