@@ -311,6 +311,26 @@ def scrape_gold_era() -> tuple[dict[str, Any], list[dict[str, Any]]]:
     except Exception:
         pass
 
+    # Fallback if Gold Era's separate spot IP timed out (e.g., from US GitHub runners):
+    # derive from its heavy 250g-1kg bars which carry minimal workmanship (~25 EGP/g)
+    if store_rec["status"] != "live" and products:
+        heavy_24k = [p for p in products if p["karat"] == 24 and p["weight_g"] >= 250]
+        coins_8g = [p for p in products if p["karat"] == 21 and p["weight_g"] == 8.0]
+        if heavy_24k:
+            k24_est = min(p["price_per_g_egp"] for p in heavy_24k)
+            store_rec = _build_store_record(
+                "gold_era",
+                "Gold Era Egypt",
+                url,
+                "Bullion Refinery (incl. fee)",
+                k24_ask=k24_est,
+                k21_ask=round(k24_est * (21.0 / 24.0), 2),
+                k18_ask=round(k24_est * (18.0 / 24.0), 2),
+                pound_ask=coins_8g[0]["price_egp"] if coins_8g else None,
+            )
+            if store_rec["status"] == "live":
+                store_rec["note"] = "Fallback via Gold Era 250g–1kg bar feed (spot IP unavailable)"
+
     return store_rec, products
 
 
