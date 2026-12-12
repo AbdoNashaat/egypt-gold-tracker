@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Money &amp; Smart Advisor — Egypt Gold Terminal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%23090d13'/%3E%3Cpath d='M5 19L9 9H19L23 19H5Z' fill='%23E2B45A' stroke='%23F6D78B' stroke-width='1.4'/%3E%3C/svg%3E" />
+  <meta name="description" content="Simple daily gold & USD/EGP investment advisor and 100% private personal portfolio tracker for Cash, Gold, USD, Shariah MMFs, and Stocks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
+  <script src="advisor.js" defer></script>
+</head>
+<body>
+  <!-- Shared Top Navigation Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+            <path d="M5 19L9 9H19L23 19H5Z" fill="url(#goldGradA)" stroke="#F6D78B" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M9.5 14H18.5" stroke="#1A1305" stroke-opacity="0.35" stroke-width="1.2"/>
+            <defs>
+              <linearGradient id="goldGradA" x1="5" y1="9" x2="23" y2="19" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F6D78B"/>
+                <stop offset="0.55" stop-color="#D4A13E"/>
+                <stop offset="1" stop-color="#9A6D1D"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">MY MONEY &amp; ADVISOR</div>
+          <div class="brand-sub" id="adv-sync-status">
+            <span class="pulse-dot"></span>
+            <span>Loading live market data…</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-tab">Market Terminal</a>
+        <a href="advisor.html" class="nav-tab active" aria-current="page">My Money &amp; Advisor</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <span class="privacy-pill" title="All portfolio entries stay strictly on this device in browser localStorage">🔒 Local &amp; Private</span>
+        <button class="icon-btn" id="theme-toggle" title="Toggle Dark / Light theme" aria-label="Toggle theme">
+          <span id="theme-icon">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content advisor-main">
+    <div id="adv-error" class="alert-banner hidden" role="alert"></div>
+
+    <!-- 1. TODAY'S SIMPLE ACTION VERDICT -->
+    <section class="card verdict-hero" id="verdict-card">
+      <div class="verdict-top">
+        <div>
+          <div class="verdict-eyebrow">TODAY'S LIVE MARKET ADVICE</div>
+          <h1 class="verdict-headline" id="verdict-headline">Analyzing Gold &amp; USD/EGP…</h1>
+          <p class="verdict-summary" id="verdict-summary">Pulling live scraped Egyptian prices, Implied Sagha Dollar, and global trend signals.</p>
+        </div>
+        <div class="verdict-badge-box">
+          <div class="verdict-pill" id="verdict-pill">—</div>
+          <div class="verdict-rates mono" id="verdict-rates">24K — • USD —</div>
+        </div>
+      </div>
+
+      <div class="signal-grid" id="signal-grid"></div>
+
+      <!-- Quick Payday Action Box -->
+      <div class="payday-helper">
+        <div class="payday-helper-head">
+          <div>
+            <strong>This Payday's Suggested Move</strong>
+            <span class="text-muted"> — adapts automatically to today's Gold Premium &amp; FX signal</span>
+          </div>
+          <div class="inline-input">
+            <label for="cfg-surplus">Monthly Surplus (EGP):</label>
+            <input type="number" id="cfg-surplus" min="0" step="500" />
+          </div>
+        </div>
+        <div class="payday-steps" id="payday-steps"></div>
+      </div>
+    </section>
+
+    <!-- 2. MY PORTFOLIO SUMMARY (100% PRIVATE IN BROWSER) -->
+    <section class="section-block">
+      <div class="section-header" style="margin-bottom:10px;">
+        <div>
+          <h2 class="section-title">My Money Overview</h2>
+          <p class="section-sub">Live value auto-updates daily using scraped Egypt Gold Bid prices &amp; Official USD/EGP. Stored privately in your browser.</p>
+        </div>
+        <div class="chart-controls">
+          <button class="btn-secondary" id="btn-settings">⚙ Goals &amp; Budget</button>
+          <button class="btn-secondary" id="btn-export">⬇ Backup JSON</button>
+          <label class="btn-secondary" for="import-file" style="cursor:pointer;">⬆ Restore JSON</label>
+          <input type="file" id="import-file" accept=".json" class="hidden" />
+        </div>
+      </div>
+
+      <!-- Collapsible Settings Panel -->
+      <div id="settings-panel" class="card settings-panel hidden">
+        <div class="settings-grid">
+          <div class="field">
+            <label for="cfg-expenses">Monthly Living Expenses (EGP)</label>
+            <input type="number" id="cfg-expenses" min="500" step="500" />
+          </div>
+          <div class="field">
+            <label for="cfg-runway-target">Runway Target (Months)</label>
+            <input type="number" id="cfg-runway-target" min="1" max="36" step="1" />
+          </div>
+          <div class="field">
+            <label for="cfg-goal-name">Primary Savings Goal Name</label>
+            <input type="text" id="cfg-goal-name" placeholder="e.g. Marriage Fund" />
+          </div>
+          <div class="field">
+            <label for="cfg-goal-target">Primary Goal Target (EGP)</label>
+            <input type="number" id="cfg-goal-target" min="0" step="10000" />
+          </div>
+          <div class="field">
+            <label for="cfg-core-monthly">Fixed Monthly Stocks DCA (EGP)</label>
+            <input type="number" id="cfg-core-monthly" min="0" step="500" />
+          </div>
+          <div class="field" style="justify-content:flex-end;">
+            <button class="btn-primary" id="btn-save-settings" type="button">Save Settings</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Simple Portfolio KPI Cards -->
+      <div class="adv-kpi-grid">
+        <article class="card kpi-card kpi-gold">
+          <div class="kpi-label">TOTAL PORTFOLIO VALUE</div>
+          <div class="kpi-main mono" id="pf-total-egp">0 EGP</div>
+          <div class="kpi-secondary mono" id="pf-total-usd">≈ $0.00 • Cost 0 EGP</div>
+        </article>
+
+        <article class="card kpi-card">
+          <div class="kpi-label">TOTAL PROFIT / LOSS</div>
+          <div class="kpi-main mono" id="pf-pnl-egp">+0 EGP</div>
+          <div class="kpi-secondary mono" id="pf-pnl-pct">0.00% overall return</div>
+        </article>
+
+        <article class="card kpi-card">
+          <div class="kpi-head">
+            <span class="kpi-label">EMERGENCY RUNWAY</span>
+            <span class="badge badge-api" id="pf-runway-badge">0 / 6 mo</span>
+          </div>
+          <div class="kpi-main mono" id="pf-runway-months">0.0 mo</div>
+          <div class="progress-bar"><div class="progress-fill blue" id="pf-runway-bar" style="width:0%"></div></div>
+          <div class="kpi-secondary mono" id="pf-runway-sub">0 EGP tagged Runway</div>
+        </article>
+
+        <article class="card kpi-card">
+          <div class="kpi-head">
+            <span class="kpi-label" id="pf-goal-label">PRIMARY GOAL</span>
+            <span class="badge badge-scraped" id="pf-goal-pct">0%</span>
+          </div>
+          <div class="kpi-main mono" id="pf-goal-egp">0 EGP</div>
+          <div class="progress-bar"><div class="progress-fill gold" id="pf-goal-bar" style="width:0%"></div></div>
+          <div class="kpi-secondary mono" id="pf-goal-sub">Target: 0 EGP</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. ADD ENTRY FORM + LIVE ALLOCATION CHART -->
+    <section class="advisor-split">
+      <!-- Add / Edit Holding Form -->
+      <article class="card">
+        <div class="section-header compact">
+          <div>
+            <h2 class="section-title" id="form-title">Log Money / Purchase</h2>
+            <p class="section-sub">Track cash, Shariah MMF, gold bars/coins, USD, or stocks with the exact price you paid</p>
+          </div>
+          <button type="button" id="btn-cancel-edit" class="btn-secondary hidden">Cancel Edit</button>
+        </div>
+
+        <form id="holding-form" class="entry-form">
+          <input type="hidden" id="entry-id" />
+
+          <div class="form-row">
+            <div class="field">
+              <label for="entry-type">Asset Type</label>
+              <select id="entry-type">
+                <option value="gold_24k">Gold Bar (24K — 999.9)</option>
+                <option value="gold_21k">Gold Coin / 21K</option>
+                <option value="shariah_mmf">Shariah EGP Money Market Fund</option>
+                <option value="egp_cash">EGP Cash / Bank / Telda</option>
+                <option value="usd">USD (Cash / Bank / Wakala)</option>
+                <option value="egx33">EGX33 Shariah Stocks (Thndr)</option>
+                <option value="global_etf">Global Shariah ETF (USD)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="entry-bucket">Goal / Bucket</label>
+              <select id="entry-bucket">
+                <option value="marriage">Primary Goal (e.g. Marriage)</option>
+                <option value="runway">Emergency Runway</option>
+                <option value="core">Long-Term Core (Plan B)</option>
+                <option value="certs">Certifications / Career</option>
+                <option value="general">General / Other</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Quick weight chips for Gold -->
+          <div class="quick-chips" id="gold-chips">
+            <span class="chip-lbl">Quick size:</span>
+            <button type="button" class="chip-btn" data-qty="1">1g</button>
+            <button type="button" class="chip-btn" data-qty="2.5">2.5g</button>
+            <button type="button" class="chip-btn" data-qty="5">5g</button>
+            <button type="button" class="chip-btn" data-qty="10">10g</button>
+            <button type="button" class="chip-btn" data-qty="31.1">1 oz</button>
+            <button type="button" class="chip-btn" data-qty="8">8g Pound</button>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="entry-qty" id="lbl-qty">Weight (Grams)</label>
+              <input type="number" id="entry-qty" step="any" min="0.0001" placeholder="e.g. 5" required />
+            </div>
+
+            <div class="field" id="field-unit-price">
+              <label for="entry-unit-price" id="lbl-unit-price">
+                <span>Price Paid / Gram (EGP)</span>
+                <button type="button" class="link-btn" id="btn-fill-live">Use Live</button>
+              </label>
+              <input type="number" id="entry-unit-price" step="any" min="0" placeholder="incl. workmanship" required />
+            </div>
+
+            <div class="field hidden" id="field-current-val">
+              <label for="entry-current-val" id="lbl-current-val">Current Value (Optional)</label>
+              <input type="number" id="entry-current-val" step="any" min="0" placeholder="Leave blank = same as paid" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="entry-date">Purchase / Entry Date</label>
+              <input type="date" id="entry-date" required />
+            </div>
+
+            <div class="field">
+              <label for="entry-note">Store / Platform / Note</label>
+              <input type="text" id="entry-note" placeholder="e.g. Gold Era 5g sealed, AZN Thndr, Telda" />
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <div class="live-preview mono" id="entry-preview">Total Paid: —</div>
+            <button type="submit" class="btn-primary" id="btn-submit">+ Add Entry</button>
+          </div>
+        </form>
+      </article>
+
+      <!-- Allocation Donut + Category Summary -->
+      <article class="card">
+        <div class="section-header compact">
+          <div>
+            <h2 class="section-title">Where Your Money Sits Today</h2>
+            <p class="section-sub">Live portfolio mix by asset class (auto-valued in EGP)</p>
+          </div>
+        </div>
+        <div id="chart-allocation" class="chart-canvas chart-canvas-alloc"></div>
+        <div class="alloc-list" id="alloc-list"></div>
+      </article>
+    </section>
+
+    <!-- 4. HOLDINGS & TRANSACTION LEDGER -->
+    <section class="card">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">My Holdings &amp; Purchase Price Ledger</h2>
+          <p class="section-sub">Tracks every entry's original buy price vs. today's live market value and unrealized P&amp;L</p>
+        </div>
+        <div class="chart-controls">
+          <div class="segmented" id="ledger-filter">
+            <button class="seg-btn active" data-bfilter="all">All</button>
+            <button class="seg-btn" data-bfilter="runway">Runway</button>
+            <button class="seg-btn" data-bfilter="marriage">Primary Goal</button>
+            <button class="seg-btn" data-bfilter="core">Plan B Core</button>
+            <button class="seg-btn" data-bfilter="certs">Certs</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="ledger-empty" class="empty-state hidden">
+        <div class="empty-icon">💼</div>
+        <h3>No entries logged yet</h3>
+        <p>Add your current cash, Shariah MMF balance, gold bars, USD, or stocks using the form above. Every gold &amp; USD entry will automatically track today's live profit/loss while staying 100% private in your browser.</p>
+      </div>
+
+      <div class="table-wrap" id="ledger-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Asset &amp; Note</th>
+              <th>Bucket</th>
+              <th class="num">Size / Qty</th>
+              <th class="num">Buy Price</th>
+              <th class="num">Total Paid</th>
+              <th class="num">Live Value (EGP)</th>
+              <th class="num">Profit / Loss</th>
+              <th class="num">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="ledger-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Privacy Guarantee:</strong> Your personal holdings never leave your device (stored in browser <code>localStorage</code>). Use <strong>Backup JSON</strong> to sync between PC &amp; phone.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">← Full Market Terminal &amp; Charts</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
