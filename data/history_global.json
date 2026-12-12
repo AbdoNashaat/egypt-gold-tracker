@@ -6203,5 +6203,16 @@
       "low": 3627.27,
       "close": 3698.75
     }
+  },
+  {
+    "date": "2026-12-12",
+    "xau_usd_oz": 3731.42,
+    "xau_usd_24k_g": 119.97,
+    "xau_usd_21k_g": 104.97,
+    "official_usd_egp": 54.2397,
+    "fair_egp_24k_g": 6507.03,
+    "fair_egp_21k_g": 5693.65,
+    "fair_egp_18k_g": 4880.27,
+    "source": "gold-api.com+open.er-api.com"
   }
 ]
