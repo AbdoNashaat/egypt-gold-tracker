@@ -6214,5 +6214,27 @@
     "fair_egp_21k_g": 5693.65,
     "fair_egp_18k_g": 4880.27,
     "source": "gold-api.com+open.er-api.com"
+  },
+  {
+    "date": "2026-12-13",
+    "xau_usd_oz": 3729.78,
+    "xau_usd_24k_g": 119.92,
+    "xau_usd_21k_g": 104.93,
+    "official_usd_egp": 54.0151,
+    "fair_egp_24k_g": 6477.24,
+    "fair_egp_21k_g": 5667.59,
+    "fair_egp_18k_g": 4857.93,
+    "source": "fawazahmed0-currency-api"
+  },
+  {
+    "date": "2026-12-14",
+    "xau_usd_oz": 3736.14,
+    "xau_usd_24k_g": 120.12,
+    "xau_usd_21k_g": 105.1,
+    "official_usd_egp": 54.2422,
+    "fair_egp_24k_g": 6515.56,
+    "fair_egp_21k_g": 5701.11,
+    "fair_egp_18k_g": 4886.67,
+    "source": "gold-api.com+open.er-api.com"
   }
 ]
