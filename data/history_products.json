@@ -1049,7 +1049,7 @@
   },
   {
     "date": "2026-12-14",
-    "updated_at_utc": "2026-12-14T04:32:41.668752+00:00",
+    "updated_at_utc": "2026-12-14T08:18:58.119190+00:00",
     "count": 47,
     "items": [
       {
@@ -1059,9 +1059,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 0.25,
-        "price_egp": 1854.4,
-        "price_per_g_egp": 7417.6,
-        "implied_workmanship_egp_g": 674.72
+        "price_egp": 1859.85,
+        "price_per_g_egp": 7439.4,
+        "implied_workmanship_egp_g": 696.52
       },
       {
         "store": "Gold Era",
@@ -1081,9 +1081,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 0.5,
-        "price_egp": 3531.81,
-        "price_per_g_egp": 7063.62,
-        "implied_workmanship_egp_g": 320.74
+        "price_egp": 3542.7,
+        "price_per_g_egp": 7085.4,
+        "implied_workmanship_egp_g": 342.52
       },
       {
         "store": "Gold Era",
@@ -1097,26 +1097,26 @@
         "implied_workmanship_egp_g": 371.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "1g Gold Bar",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 1.0,
-        "price_egp": 6861.61,
-        "price_per_g_egp": 6861.61,
-        "implied_workmanship_egp_g": 118.73
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "1g Gold Bar",
         "type": "bar",
         "karat": 24,
         "weight_g": 1.0,
-        "price_egp": 6916.0,
-        "price_per_g_egp": 6916.0,
-        "implied_workmanship_egp_g": 173.12
+        "price_egp": 6874.0,
+        "price_per_g_egp": 6874.0,
+        "implied_workmanship_egp_g": 131.12
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "1g Gold Bar",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 1.0,
+        "price_egp": 6883.41,
+        "price_per_g_egp": 6883.41,
+        "implied_workmanship_egp_g": 140.53
       },
       {
         "store": "Gold Era",
@@ -1130,26 +1130,26 @@
         "implied_workmanship_egp_g": 186.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "2.5g Gold Bar",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 2.5,
-        "price_egp": 17029.04,
-        "price_per_g_egp": 6811.62,
-        "implied_workmanship_egp_g": 68.74
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "2.5g Gold Bar",
         "type": "bar",
         "karat": 24,
         "weight_g": 2.5,
-        "price_egp": 17115.0,
-        "price_per_g_egp": 6846.0,
-        "implied_workmanship_egp_g": 103.12
+        "price_egp": 17009.0,
+        "price_per_g_egp": 6803.6,
+        "implied_workmanship_egp_g": 60.72
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "2.5g Gold Bar",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 2.5,
+        "price_egp": 17083.52,
+        "price_per_g_egp": 6833.41,
+        "implied_workmanship_egp_g": 90.53
       },
       {
         "store": "Gold Era",
@@ -1163,26 +1163,26 @@
         "implied_workmanship_egp_g": 116.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "5g Gold Bar",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 5.0,
-        "price_egp": 33943.07,
-        "price_per_g_egp": 6788.61,
-        "implied_workmanship_egp_g": 45.73
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "5g Gold Bar",
         "type": "bar",
         "karat": 24,
         "weight_g": 5.0,
-        "price_egp": 34105.0,
-        "price_per_g_egp": 6821.0,
-        "implied_workmanship_egp_g": 78.12
+        "price_egp": 33893.0,
+        "price_per_g_egp": 6778.6,
+        "implied_workmanship_egp_g": 35.72
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "5g Gold Bar",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 5.0,
+        "price_egp": 34052.03,
+        "price_per_g_egp": 6810.41,
+        "implied_workmanship_egp_g": 67.53
       },
       {
         "store": "Gold Era",
@@ -1202,9 +1202,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 5.35,
-        "price_egp": 36573.0,
-        "price_per_g_egp": 6836.07,
-        "implied_workmanship_egp_g": 93.19
+        "price_egp": 36346.0,
+        "price_per_g_egp": 6793.64,
+        "implied_workmanship_egp_g": 50.76
       },
       {
         "store": "Golden Circle",
@@ -1213,9 +1213,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 10.0,
-        "price_egp": 68181.0,
-        "price_per_g_egp": 6818.1,
-        "implied_workmanship_egp_g": 75.22
+        "price_egp": 67756.0,
+        "price_per_g_egp": 6775.6,
+        "implied_workmanship_egp_g": 32.72
       },
       {
         "store": "Gold Era",
@@ -1235,9 +1235,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 15.55,
-        "price_egp": 105531.86,
-        "price_per_g_egp": 6786.61,
-        "implied_workmanship_egp_g": 43.73
+        "price_egp": 105870.73,
+        "price_per_g_egp": 6808.41,
+        "implied_workmanship_egp_g": 65.53
       },
       {
         "store": "Gold Era",
@@ -1257,9 +1257,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 20.0,
-        "price_egp": 136321.0,
-        "price_per_g_egp": 6816.05,
-        "implied_workmanship_egp_g": 73.17
+        "price_egp": 135471.0,
+        "price_per_g_egp": 6773.55,
+        "implied_workmanship_egp_g": 30.67
       },
       {
         "store": "Gold Era",
@@ -1284,26 +1284,26 @@
         "implied_workmanship_egp_g": 81.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "1 Ounce Gold Bar (31.1g)",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 31.1,
-        "price_egp": 211001.52,
-        "price_per_g_egp": 6784.61,
-        "implied_workmanship_egp_g": 41.73
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "1 Ounce Gold Bar (31.1g)",
         "type": "bar",
         "karat": 24,
         "weight_g": 31.1,
-        "price_egp": 211948.0,
-        "price_per_g_egp": 6815.05,
-        "implied_workmanship_egp_g": 72.17
+        "price_egp": 210627.0,
+        "price_per_g_egp": 6772.57,
+        "implied_workmanship_egp_g": 29.69
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "1 Ounce Gold Bar (31.1g)",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 31.1,
+        "price_egp": 211679.25,
+        "price_per_g_egp": 6806.41,
+        "implied_workmanship_egp_g": 63.53
       },
       {
         "store": "Gold Era",
@@ -1317,26 +1317,26 @@
         "implied_workmanship_egp_g": 81.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "50g Gold Bar",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 50.0,
-        "price_egp": 339130.73,
-        "price_per_g_egp": 6782.61,
-        "implied_workmanship_egp_g": 39.73
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "50g Gold Bar",
         "type": "bar",
         "karat": 24,
         "weight_g": 50.0,
-        "price_egp": 340653.0,
-        "price_per_g_egp": 6813.06,
-        "implied_workmanship_egp_g": 70.18
+        "price_egp": 338529.0,
+        "price_per_g_egp": 6770.58,
+        "implied_workmanship_egp_g": 27.7
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "50g Gold Bar",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 50.0,
+        "price_egp": 340220.34,
+        "price_per_g_egp": 6804.41,
+        "implied_workmanship_egp_g": 61.53
       },
       {
         "store": "Gold Era",
@@ -1350,26 +1350,26 @@
         "implied_workmanship_egp_g": 77.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "100g Gold Bar",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 100.0,
-        "price_egp": 678161.47,
-        "price_per_g_egp": 6781.61,
-        "implied_workmanship_egp_g": 38.73
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "100g Gold Bar",
         "type": "bar",
         "karat": 24,
         "weight_g": 100.0,
-        "price_egp": 681106.0,
-        "price_per_g_egp": 6811.06,
-        "implied_workmanship_egp_g": 68.18
+        "price_egp": 676857.0,
+        "price_per_g_egp": 6768.57,
+        "implied_workmanship_egp_g": 25.69
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "100g Gold Bar",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 100.0,
+        "price_egp": 680340.68,
+        "price_per_g_egp": 6803.41,
+        "implied_workmanship_egp_g": 60.53
       },
       {
         "store": "Gold Era",
@@ -1383,26 +1383,26 @@
         "implied_workmanship_egp_g": 75.41
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "250g Gold Bar",
-        "type": "bar",
-        "karat": 24,
-        "weight_g": 250.0,
-        "price_egp": 1689403.67,
-        "price_per_g_egp": 6757.61,
-        "implied_workmanship_egp_g": 14.73
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "250g Gold Bar",
         "type": "bar",
         "karat": 24,
         "weight_g": 250.0,
-        "price_egp": 1692765.0,
-        "price_per_g_egp": 6771.06,
-        "implied_workmanship_egp_g": 28.18
+        "price_egp": 1682143.0,
+        "price_per_g_egp": 6728.57,
+        "implied_workmanship_egp_g": -14.31
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "250g Gold Bar",
+        "type": "bar",
+        "karat": 24,
+        "weight_g": 250.0,
+        "price_egp": 1694851.7,
+        "price_per_g_egp": 6779.41,
+        "implied_workmanship_egp_g": 36.53
       },
       {
         "store": "Gold Era",
@@ -1422,9 +1422,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 500.0,
-        "price_egp": 3384280.0,
-        "price_per_g_egp": 6768.56,
-        "implied_workmanship_egp_g": 25.68
+        "price_egp": 3363035.0,
+        "price_per_g_egp": 6726.07,
+        "implied_workmanship_egp_g": -16.81
       },
       {
         "store": "Gold Era",
@@ -1444,9 +1444,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 1000.0,
-        "price_egp": 6767560.0,
-        "price_per_g_egp": 6767.56,
-        "implied_workmanship_egp_g": 24.68
+        "price_egp": 6725070.0,
+        "price_per_g_egp": 6725.07,
+        "implied_workmanship_egp_g": -17.81
       },
       {
         "store": "Gold Era",
@@ -1471,26 +1471,26 @@
         "implied_workmanship_egp_g": 173.0
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "Quarter Gold Pound (2g)",
-        "type": "coin",
-        "karat": 21,
-        "weight_g": 2.0,
-        "price_egp": 11907.0,
-        "price_per_g_egp": 5953.5,
-        "implied_workmanship_egp_g": 53.5
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "Quarter Gold Pound (2g)",
         "type": "coin",
         "karat": 21,
         "weight_g": 2.0,
-        "price_egp": 11958.0,
-        "price_per_g_egp": 5979.0,
-        "implied_workmanship_egp_g": 79.0
+        "price_egp": 11884.0,
+        "price_per_g_egp": 5942.0,
+        "implied_workmanship_egp_g": 42.0
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "Quarter Gold Pound (2g)",
+        "type": "coin",
+        "karat": 21,
+        "weight_g": 2.0,
+        "price_egp": 11945.14,
+        "price_per_g_egp": 5972.57,
+        "implied_workmanship_egp_g": 72.57
       },
       {
         "store": "Gold Era",
@@ -1504,26 +1504,26 @@
         "implied_workmanship_egp_g": 90.0
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "Half Gold Pound (4g)",
-        "type": "coin",
-        "karat": 21,
-        "weight_g": 4.0,
-        "price_egp": 23794.0,
-        "price_per_g_egp": 5948.5,
-        "implied_workmanship_egp_g": 48.5
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "Half Gold Pound (4g)",
         "type": "coin",
         "karat": 21,
         "weight_g": 4.0,
-        "price_egp": 23896.0,
-        "price_per_g_egp": 5974.0,
-        "implied_workmanship_egp_g": 74.0
+        "price_egp": 23747.0,
+        "price_per_g_egp": 5936.75,
+        "implied_workmanship_egp_g": 36.75
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "Half Gold Pound (4g)",
+        "type": "coin",
+        "karat": 21,
+        "weight_g": 4.0,
+        "price_egp": 23870.28,
+        "price_per_g_egp": 5967.57,
+        "implied_workmanship_egp_g": 67.57
       },
       {
         "store": "Gold Era",
@@ -1537,26 +1537,26 @@
         "implied_workmanship_egp_g": 85.0
       },
       {
-        "store": "Dahab Masr",
-        "brand": "El Galla",
-        "label": "Gold Pound (8g)",
-        "type": "coin",
-        "karat": 21,
-        "weight_g": 8.0,
-        "price_egp": 47548.0,
-        "price_per_g_egp": 5943.5,
-        "implied_workmanship_egp_g": 43.5
-      },
-      {
         "store": "Golden Circle",
         "brand": "BTC",
         "label": "Gold Pound (8g)",
         "type": "coin",
         "karat": 21,
         "weight_g": 8.0,
-        "price_egp": 47752.0,
-        "price_per_g_egp": 5969.0,
-        "implied_workmanship_egp_g": 69.0
+        "price_egp": 47455.0,
+        "price_per_g_egp": 5931.88,
+        "implied_workmanship_egp_g": 31.88
+      },
+      {
+        "store": "Dahab Masr",
+        "brand": "El Galla",
+        "label": "Gold Pound (8g)",
+        "type": "coin",
+        "karat": 21,
+        "weight_g": 8.0,
+        "price_egp": 47700.56,
+        "price_per_g_egp": 5962.57,
+        "implied_workmanship_egp_g": 62.57
       },
       {
         "store": "Gold Era",
