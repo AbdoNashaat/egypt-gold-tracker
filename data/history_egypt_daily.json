@@ -564,26 +564,40 @@
     }
   },
   {
+    "date": "2026-12-13",
+    "k24_ask": 6755.0,
+    "k24_bid": null,
+    "k21_ask": 5910.0,
+    "k21_bid": null,
+    "k18_ask": 5065.0,
+    "pound_ask": 47280.0,
+    "implied_sagha_usd": 56.33,
+    "local_premium_pct": 4.29,
+    "live_store_count": 1,
+    "provenance": "seeded_historical_local",
+    "stores": {}
+  },
+  {
     "date": "2026-12-14",
-    "updated_at_utc": "2026-12-13T23:53:31.610033+00:00",
-    "k24_ask": 6743.0,
-    "k24_bid": 6697.0,
+    "updated_at_utc": "2026-12-14T04:32:41.668752+00:00",
+    "k24_ask": 6742.88,
+    "k24_bid": 6708.0,
     "k21_ask": 5900.0,
-    "k21_bid": 5860.0,
-    "k18_ask": 5057.25,
+    "k21_bid": 5870.0,
+    "k18_ask": 5057.12,
     "pound_ask": 47200.0,
-    "implied_sagha_usd": 56.14,
-    "local_premium_pct": 3.49,
+    "implied_sagha_usd": 56.64,
+    "local_premium_pct": 4.72,
     "live_store_count": 7,
     "provenance": "scraped_daily_stores",
     "stores": {
       "golden_circle": {
-        "k24_ask": 6783.7,
-        "k24_bid": 6763.7,
-        "k21_ask": 5935.74,
-        "k21_bid": 5915.74,
-        "k18_ask": 5087.78,
-        "pound_ask": 47485.92
+        "k24_ask": 6736.06,
+        "k24_bid": 6716.06,
+        "k21_ask": 5894.05,
+        "k21_bid": 5874.05,
+        "k18_ask": 5052.05,
+        "pound_ask": 47152.4
       },
       "goldbullioneg": {
         "k24_ask": 6731.0,
@@ -594,11 +608,11 @@
         "pound_ask": 47120.0
       },
       "gold_era": {
-        "k24_ask": 6780.79,
-        "k24_bid": null,
-        "k21_ask": 5933.19,
-        "k21_bid": null,
-        "k18_ask": 5085.59,
+        "k24_ask": 6754.29,
+        "k24_bid": 6708.57,
+        "k21_ask": 5910.0,
+        "k21_bid": 5870.0,
+        "k18_ask": 5065.71,
         "pound_ask": 47856.0
       },
       "isagha": {
@@ -626,12 +640,12 @@
         "pound_ask": 47280.0
       },
       "dahabmasr": {
-        "k24_ask": 6807.32,
+        "k24_ask": 6757.61,
         "k24_bid": null,
-        "k21_ask": 5956.4,
+        "k21_ask": 5912.91,
         "k21_bid": null,
-        "k18_ask": 5105.49,
-        "pound_ask": 47896.0
+        "k18_ask": 5068.21,
+        "pound_ask": 47548.0
       }
     }
   }
