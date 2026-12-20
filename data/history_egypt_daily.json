@@ -1011,15 +1011,15 @@
   },
   {
     "date": "2026-12-20",
-    "updated_at_utc": "2026-12-20T14:38:08.586158+00:00",
-    "k24_ask": 6628.0,
-    "k24_bid": 6583.0,
-    "k21_ask": 5800.0,
-    "k21_bid": 5760.0,
-    "k18_ask": 4971.0,
+    "updated_at_utc": "2026-12-20T17:54:22.324483+00:00",
+    "k24_ask": 6622.57,
+    "k24_bid": 6572.0,
+    "k21_ask": 5795.0,
+    "k21_bid": 5750.0,
+    "k18_ask": 4968.0,
     "pound_ask": 46400.0,
-    "implied_sagha_usd": 56.36,
-    "local_premium_pct": 4.09,
+    "implied_sagha_usd": 56.31,
+    "local_premium_pct": 4.01,
     "live_store_count": 7,
     "provenance": "scraped_daily_stores",
     "stores": {
@@ -1040,11 +1040,11 @@
         "pound_ask": 46320.0
       },
       "gold_era": {
-        "k24_ask": 6643.64,
-        "k24_bid": null,
-        "k21_ask": 5813.19,
-        "k21_bid": null,
-        "k18_ask": 4982.73,
+        "k24_ask": 6617.14,
+        "k24_bid": 6571.43,
+        "k21_ask": 5790.0,
+        "k21_bid": 5750.0,
+        "k18_ask": 4962.86,
         "pound_ask": 46896.0
       },
       "isagha": {
@@ -1072,12 +1072,12 @@
         "pound_ask": 46320.0
       },
       "dahabmasr": {
-        "k24_ask": 6681.26,
+        "k24_ask": 6681.05,
         "k24_bid": null,
-        "k21_ask": 5846.1,
+        "k21_ask": 5845.92,
         "k21_bid": null,
-        "k18_ask": 5010.94,
-        "pound_ask": 47013.44
+        "k18_ask": 5010.79,
+        "pound_ask": 47012.0
       }
     }
   }
