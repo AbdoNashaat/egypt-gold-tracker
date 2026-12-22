@@ -6324,5 +6324,16 @@
     "fair_egp_21k_g": 5455.73,
     "fair_egp_18k_g": 4676.34,
     "source": "gold-api.com+open.er-api.com"
+  },
+  {
+    "date": "2026-12-23",
+    "xau_usd_oz": 3606.67,
+    "xau_usd_24k_g": 115.96,
+    "xau_usd_21k_g": 101.46,
+    "official_usd_egp": 53.9319,
+    "fair_egp_24k_g": 6253.78,
+    "fair_egp_21k_g": 5472.06,
+    "fair_egp_18k_g": 4690.34,
+    "source": "gold-api.com+open.er-api.com"
   }
 ]
