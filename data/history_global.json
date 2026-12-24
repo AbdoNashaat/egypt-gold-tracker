@@ -6338,13 +6338,13 @@
   },
   {
     "date": "2026-12-24",
-    "xau_usd_oz": 3626.39,
-    "xau_usd_24k_g": 116.59,
-    "xau_usd_21k_g": 102.02,
-    "official_usd_egp": 53.8267,
-    "fair_egp_24k_g": 6275.72,
-    "fair_egp_21k_g": 5491.26,
-    "fair_egp_18k_g": 4706.79,
+    "xau_usd_oz": 3639.04,
+    "xau_usd_24k_g": 117.0,
+    "xau_usd_21k_g": 102.37,
+    "official_usd_egp": 53.8974,
+    "fair_egp_24k_g": 6305.88,
+    "fair_egp_21k_g": 5517.65,
+    "fair_egp_18k_g": 4729.41,
     "source": "gold-api.com+open.er-api.com"
   }
 ]
