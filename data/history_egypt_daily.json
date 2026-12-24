@@ -1299,73 +1299,73 @@
   },
   {
     "date": "2026-12-24",
-    "updated_at_utc": "2026-12-24T15:45:59.558099+00:00",
-    "k24_ask": 6429.5,
-    "k24_bid": 6377.25,
+    "updated_at_utc": "2026-12-24T19:38:24.540009+00:00",
+    "k24_ask": 6428.5,
+    "k24_bid": 6386.0,
     "k21_ask": 5625.0,
-    "k21_bid": 5580.0,
-    "k18_ask": 4821.44,
-    "pound_ask": 45040.0,
-    "implied_sagha_usd": 54.95,
-    "local_premium_pct": 1.96,
+    "k21_bid": 5587.5,
+    "k18_ask": 4821.5,
+    "pound_ask": 45000.0,
+    "implied_sagha_usd": 54.98,
+    "local_premium_pct": 2.0,
     "live_store_count": 7,
     "provenance": "scraped_daily_stores",
     "stores": {
       "golden_circle": {
-        "k24_ask": 6490.09,
-        "k24_bid": 6470.09,
-        "k21_ask": 5678.83,
-        "k21_bid": 5658.83,
-        "k18_ask": 4867.57,
-        "pound_ask": 45430.64
+        "k24_ask": 6479.72,
+        "k24_bid": 6459.72,
+        "k21_ask": 5669.75,
+        "k21_bid": 5649.75,
+        "k18_ask": 4859.79,
+        "pound_ask": 45358.0
       },
       "goldbullioneg": {
-        "k24_ask": 6417.0,
-        "k24_bid": 6394.0,
-        "k21_ask": 5615.0,
-        "k21_bid": 5595.0,
-        "k18_ask": 4813.0,
-        "pound_ask": 44920.0
-      },
-      "gold_era": {
-        "k24_ask": 6422.86,
-        "k24_bid": 6377.14,
+        "k24_ask": 6423.0,
+        "k24_bid": 6400.0,
         "k21_ask": 5620.0,
-        "k21_bid": 5580.0,
-        "k18_ask": 4817.14,
-        "pound_ask": 45536.0
-      },
-      "isagha": {
-        "k24_ask": 6434.25,
-        "k24_bid": 6377.25,
-        "k21_ask": 5630.0,
-        "k21_bid": 5580.0,
-        "k18_ask": 4825.75,
-        "pound_ask": 45040.0
-      },
-      "gold_price_live": {
-        "k24_ask": 6434.0,
-        "k24_bid": 6377.0,
-        "k21_ask": 5630.0,
-        "k21_bid": 5580.0,
-        "k18_ask": 4826.0,
-        "pound_ask": 45040.0
-      },
-      "gold_price_today": {
-        "k24_ask": 6425.0,
-        "k24_bid": null,
-        "k21_ask": 5620.0,
-        "k21_bid": null,
-        "k18_ask": 4815.0,
+        "k21_bid": 5600.0,
+        "k18_ask": 4817.0,
         "pound_ask": 44960.0
       },
-      "dahabmasr": {
-        "k24_ask": 6487.0,
+      "gold_era": {
+        "k24_ask": 6460.79,
         "k24_bid": null,
-        "k21_ask": 5676.12,
+        "k21_ask": 5653.19,
         "k21_bid": null,
-        "k18_ask": 4865.25,
-        "pound_ask": 45653.52
+        "k18_ask": 4845.59,
+        "pound_ask": 45616.0
+      },
+      "isagha": {
+        "k24_ask": 6428.5,
+        "k24_bid": 6371.5,
+        "k21_ask": 5625.0,
+        "k21_bid": 5575.0,
+        "k18_ask": 4821.5,
+        "pound_ask": 45000.0
+      },
+      "gold_price_live": {
+        "k24_ask": 6428.0,
+        "k24_bid": 6372.0,
+        "k21_ask": 5625.0,
+        "k21_bid": 5575.0,
+        "k18_ask": 4821.0,
+        "pound_ask": 45000.0
+      },
+      "gold_price_today": {
+        "k24_ask": 6435.0,
+        "k24_bid": null,
+        "k21_ask": 5630.0,
+        "k21_bid": null,
+        "k18_ask": 4825.0,
+        "pound_ask": 45040.0
+      },
+      "dahabmasr": {
+        "k24_ask": 6492.5,
+        "k24_bid": null,
+        "k21_ask": 5680.94,
+        "k21_bid": null,
+        "k18_ask": 4869.38,
+        "pound_ask": 45692.0
       }
     }
   }
