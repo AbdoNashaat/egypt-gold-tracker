@@ -7337,7 +7337,7 @@
   },
   {
     "date": "2026-12-26",
-    "updated_at_utc": "2026-12-25T23:13:02.127627+00:00",
+    "updated_at_utc": "2026-12-26T14:57:39.993649+00:00",
     "count": 47,
     "items": [
       {
@@ -7349,7 +7349,7 @@
         "weight_g": 0.25,
         "price_egp": 1793.12,
         "price_per_g_egp": 7172.48,
-        "implied_workmanship_egp_g": 727.48
+        "implied_workmanship_egp_g": 732.48
       },
       {
         "store": "Gold Era",
@@ -7360,7 +7360,7 @@
         "weight_g": 0.25,
         "price_egp": 1801.43,
         "price_per_g_egp": 7205.71,
-        "implied_workmanship_egp_g": 760.71
+        "implied_workmanship_egp_g": 765.71
       },
       {
         "store": "Gold Era",
@@ -7371,7 +7371,7 @@
         "weight_g": 0.5,
         "price_egp": 3402.86,
         "price_per_g_egp": 6805.71,
-        "implied_workmanship_egp_g": 360.71
+        "implied_workmanship_egp_g": 365.71
       },
       {
         "store": "Dahab Masr",
@@ -7382,7 +7382,7 @@
         "weight_g": 0.5,
         "price_egp": 3409.25,
         "price_per_g_egp": 6818.5,
-        "implied_workmanship_egp_g": 373.5
+        "implied_workmanship_egp_g": 378.5
       },
       {
         "store": "Dahab Masr",
@@ -7393,7 +7393,7 @@
         "weight_g": 1.0,
         "price_egp": 6616.5,
         "price_per_g_egp": 6616.5,
-        "implied_workmanship_egp_g": 171.5
+        "implied_workmanship_egp_g": 176.5
       },
       {
         "store": "Gold Era",
@@ -7404,7 +7404,7 @@
         "weight_g": 1.0,
         "price_egp": 6620.71,
         "price_per_g_egp": 6620.71,
-        "implied_workmanship_egp_g": 175.71
+        "implied_workmanship_egp_g": 180.71
       },
       {
         "store": "Golden Circle",
@@ -7415,7 +7415,7 @@
         "weight_g": 1.0,
         "price_egp": 6645.0,
         "price_per_g_egp": 6645.0,
-        "implied_workmanship_egp_g": 200.0
+        "implied_workmanship_egp_g": 205.0
       },
       {
         "store": "Gold Era",
@@ -7426,7 +7426,7 @@
         "weight_g": 2.5,
         "price_egp": 16376.79,
         "price_per_g_egp": 6550.71,
-        "implied_workmanship_egp_g": 105.71
+        "implied_workmanship_egp_g": 110.71
       },
       {
         "store": "Dahab Masr",
@@ -7437,7 +7437,7 @@
         "weight_g": 2.5,
         "price_egp": 16416.24,
         "price_per_g_egp": 6566.5,
-        "implied_workmanship_egp_g": 121.5
+        "implied_workmanship_egp_g": 126.5
       },
       {
         "store": "Golden Circle",
@@ -7448,7 +7448,7 @@
         "weight_g": 2.5,
         "price_egp": 16437.0,
         "price_per_g_egp": 6574.8,
-        "implied_workmanship_egp_g": 129.8
+        "implied_workmanship_egp_g": 134.8
       },
       {
         "store": "Gold Era",
@@ -7459,7 +7459,7 @@
         "weight_g": 5.0,
         "price_egp": 32613.57,
         "price_per_g_egp": 6522.71,
-        "implied_workmanship_egp_g": 77.71
+        "implied_workmanship_egp_g": 82.71
       },
       {
         "store": "Golden Circle",
@@ -7468,9 +7468,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 5.0,
-        "price_egp": 32649.0,
-        "price_per_g_egp": 6529.8,
-        "implied_workmanship_egp_g": 84.8
+        "price_egp": 32648.0,
+        "price_per_g_egp": 6529.6,
+        "implied_workmanship_egp_g": 89.6
       },
       {
         "store": "Dahab Masr",
@@ -7481,7 +7481,7 @@
         "weight_g": 5.0,
         "price_egp": 32717.48,
         "price_per_g_egp": 6543.5,
-        "implied_workmanship_egp_g": 98.5
+        "implied_workmanship_egp_g": 103.5
       },
       {
         "store": "Golden Circle",
@@ -7490,9 +7490,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 5.35,
-        "price_egp": 35122.0,
-        "price_per_g_egp": 6564.86,
-        "implied_workmanship_egp_g": 119.86
+        "price_egp": 35121.0,
+        "price_per_g_egp": 6564.67,
+        "implied_workmanship_egp_g": 124.67
       },
       {
         "store": "Gold Era",
@@ -7503,7 +7503,7 @@
         "weight_g": 10.0,
         "price_egp": 65207.14,
         "price_per_g_egp": 6520.71,
-        "implied_workmanship_egp_g": 75.71
+        "implied_workmanship_egp_g": 80.71
       },
       {
         "store": "Golden Circle",
@@ -7512,9 +7512,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 10.0,
-        "price_egp": 65298.0,
-        "price_per_g_egp": 6529.8,
-        "implied_workmanship_egp_g": 84.8
+        "price_egp": 65297.0,
+        "price_per_g_egp": 6529.7,
+        "implied_workmanship_egp_g": 89.7
       },
       {
         "store": "Gold Era",
@@ -7525,7 +7525,7 @@
         "weight_g": 15.55,
         "price_egp": 101350.46,
         "price_per_g_egp": 6517.71,
-        "implied_workmanship_egp_g": 72.71
+        "implied_workmanship_egp_g": 77.71
       },
       {
         "store": "Dahab Masr",
@@ -7536,7 +7536,7 @@
         "weight_g": 15.55,
         "price_egp": 101720.27,
         "price_per_g_egp": 6541.5,
-        "implied_workmanship_egp_g": 96.5
+        "implied_workmanship_egp_g": 101.5
       },
       {
         "store": "Gold Era",
@@ -7547,7 +7547,7 @@
         "weight_g": 20.0,
         "price_egp": 130314.29,
         "price_per_g_egp": 6515.71,
-        "implied_workmanship_egp_g": 70.71
+        "implied_workmanship_egp_g": 75.71
       },
       {
         "store": "Golden Circle",
@@ -7556,9 +7556,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 20.0,
-        "price_egp": 130597.0,
-        "price_per_g_egp": 6529.85,
-        "implied_workmanship_egp_g": 84.85
+        "price_egp": 130594.0,
+        "price_per_g_egp": 6529.7,
+        "implied_workmanship_egp_g": 89.7
       },
       {
         "store": "Gold Era",
@@ -7569,7 +7569,7 @@
         "weight_g": 25.0,
         "price_egp": 162892.86,
         "price_per_g_egp": 6515.71,
-        "implied_workmanship_egp_g": 70.71
+        "implied_workmanship_egp_g": 75.71
       },
       {
         "store": "Gold Era",
@@ -7580,7 +7580,7 @@
         "weight_g": 31.1,
         "price_egp": 202638.71,
         "price_per_g_egp": 6515.71,
-        "implied_workmanship_egp_g": 70.71
+        "implied_workmanship_egp_g": 75.71
       },
       {
         "store": "Golden Circle",
@@ -7589,9 +7589,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 31.1,
-        "price_egp": 203078.0,
-        "price_per_g_egp": 6529.84,
-        "implied_workmanship_egp_g": 84.84
+        "price_egp": 203073.0,
+        "price_per_g_egp": 6529.68,
+        "implied_workmanship_egp_g": 89.68
       },
       {
         "store": "Dahab Masr",
@@ -7602,7 +7602,7 @@
         "weight_g": 31.1,
         "price_egp": 203378.34,
         "price_per_g_egp": 6539.5,
-        "implied_workmanship_egp_g": 94.5
+        "implied_workmanship_egp_g": 99.5
       },
       {
         "store": "Gold Era",
@@ -7613,7 +7613,7 @@
         "weight_g": 50.0,
         "price_egp": 325585.71,
         "price_per_g_egp": 6511.71,
-        "implied_workmanship_egp_g": 66.71
+        "implied_workmanship_egp_g": 71.71
       },
       {
         "store": "Golden Circle",
@@ -7622,9 +7622,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 50.0,
-        "price_egp": 326492.0,
-        "price_per_g_egp": 6529.84,
-        "implied_workmanship_egp_g": 84.84
+        "price_egp": 326485.0,
+        "price_per_g_egp": 6529.7,
+        "implied_workmanship_egp_g": 89.7
       },
       {
         "store": "Dahab Masr",
@@ -7635,7 +7635,7 @@
         "weight_g": 50.0,
         "price_egp": 326874.82,
         "price_per_g_egp": 6537.5,
-        "implied_workmanship_egp_g": 92.5
+        "implied_workmanship_egp_g": 97.5
       },
       {
         "store": "Gold Era",
@@ -7646,7 +7646,7 @@
         "weight_g": 100.0,
         "price_egp": 650971.43,
         "price_per_g_egp": 6509.71,
-        "implied_workmanship_egp_g": 64.71
+        "implied_workmanship_egp_g": 69.71
       },
       {
         "store": "Golden Circle",
@@ -7655,9 +7655,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 100.0,
-        "price_egp": 652984.0,
-        "price_per_g_egp": 6529.84,
-        "implied_workmanship_egp_g": 84.84
+        "price_egp": 652969.0,
+        "price_per_g_egp": 6529.69,
+        "implied_workmanship_egp_g": 89.69
       },
       {
         "store": "Dahab Masr",
@@ -7668,7 +7668,7 @@
         "weight_g": 100.0,
         "price_egp": 653649.63,
         "price_per_g_egp": 6536.5,
-        "implied_workmanship_egp_g": 91.5
+        "implied_workmanship_egp_g": 96.5
       },
       {
         "store": "Gold Era",
@@ -7679,7 +7679,7 @@
         "weight_g": 250.0,
         "price_egp": 1619053.57,
         "price_per_g_egp": 6476.21,
-        "implied_workmanship_egp_g": 31.21
+        "implied_workmanship_egp_g": 36.21
       },
       {
         "store": "Golden Circle",
@@ -7688,9 +7688,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 250.0,
-        "price_egp": 1624960.0,
-        "price_per_g_egp": 6499.84,
-        "implied_workmanship_egp_g": 54.84
+        "price_egp": 1624923.0,
+        "price_per_g_egp": 6499.69,
+        "implied_workmanship_egp_g": 59.69
       },
       {
         "store": "Dahab Masr",
@@ -7701,7 +7701,7 @@
         "weight_g": 250.0,
         "price_egp": 1628124.09,
         "price_per_g_egp": 6512.5,
-        "implied_workmanship_egp_g": 67.5
+        "implied_workmanship_egp_g": 72.5
       },
       {
         "store": "Gold Era",
@@ -7712,7 +7712,7 @@
         "weight_g": 500.0,
         "price_egp": 3237107.14,
         "price_per_g_egp": 6474.21,
-        "implied_workmanship_egp_g": 29.21
+        "implied_workmanship_egp_g": 34.21
       },
       {
         "store": "Golden Circle",
@@ -7721,9 +7721,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 500.0,
-        "price_egp": 3248670.0,
-        "price_per_g_egp": 6497.34,
-        "implied_workmanship_egp_g": 52.34
+        "price_egp": 3248595.0,
+        "price_per_g_egp": 6497.19,
+        "implied_workmanship_egp_g": 57.19
       },
       {
         "store": "Gold Era",
@@ -7734,7 +7734,7 @@
         "weight_g": 1000.0,
         "price_egp": 6472214.29,
         "price_per_g_egp": 6472.21,
-        "implied_workmanship_egp_g": 27.21
+        "implied_workmanship_egp_g": 32.21
       },
       {
         "store": "Golden Circle",
@@ -7743,9 +7743,9 @@
         "type": "bar",
         "karat": 24,
         "weight_g": 1000.0,
-        "price_egp": 6496340.0,
-        "price_per_g_egp": 6496.34,
-        "implied_workmanship_egp_g": 51.34
+        "price_egp": 6496190.0,
+        "price_per_g_egp": 6496.19,
+        "implied_workmanship_egp_g": 56.19
       },
       {
         "store": "Gold Era",
@@ -7756,7 +7756,7 @@
         "weight_g": 1.0,
         "price_egp": 5803.0,
         "price_per_g_egp": 5803.0,
-        "implied_workmanship_egp_g": 163.0
+        "implied_workmanship_egp_g": 168.0
       },
       {
         "store": "Gold Era",
@@ -7767,7 +7767,7 @@
         "weight_g": 2.0,
         "price_egp": 11440.0,
         "price_per_g_egp": 5720.0,
-        "implied_workmanship_egp_g": 80.0
+        "implied_workmanship_egp_g": 85.0
       },
       {
         "store": "Golden Circle",
@@ -7778,7 +7778,7 @@
         "weight_g": 2.0,
         "price_egp": 11443.0,
         "price_per_g_egp": 5721.5,
-        "implied_workmanship_egp_g": 81.5
+        "implied_workmanship_egp_g": 86.5
       },
       {
         "store": "Dahab Masr",
@@ -7789,7 +7789,7 @@
         "weight_g": 2.0,
         "price_egp": 11478.0,
         "price_per_g_egp": 5739.0,
-        "implied_workmanship_egp_g": 99.0
+        "implied_workmanship_egp_g": 104.0
       },
       {
         "store": "Gold Era",
@@ -7800,7 +7800,7 @@
         "weight_g": 4.0,
         "price_egp": 22860.0,
         "price_per_g_egp": 5715.0,
-        "implied_workmanship_egp_g": 75.0
+        "implied_workmanship_egp_g": 80.0
       },
       {
         "store": "Golden Circle",
@@ -7809,9 +7809,9 @@
         "type": "coin",
         "karat": 21,
         "weight_g": 4.0,
-        "price_egp": 22887.0,
-        "price_per_g_egp": 5721.75,
-        "implied_workmanship_egp_g": 81.75
+        "price_egp": 22886.0,
+        "price_per_g_egp": 5721.5,
+        "implied_workmanship_egp_g": 86.5
       },
       {
         "store": "Dahab Masr",
@@ -7822,7 +7822,7 @@
         "weight_g": 4.0,
         "price_egp": 22936.0,
         "price_per_g_egp": 5734.0,
-        "implied_workmanship_egp_g": 94.0
+        "implied_workmanship_egp_g": 99.0
       },
       {
         "store": "Gold Era",
@@ -7833,7 +7833,7 @@
         "weight_g": 8.0,
         "price_egp": 45696.0,
         "price_per_g_egp": 5712.0,
-        "implied_workmanship_egp_g": 72.0
+        "implied_workmanship_egp_g": 77.0
       },
       {
         "store": "Golden Circle",
@@ -7842,9 +7842,9 @@
         "type": "coin",
         "karat": 21,
         "weight_g": 8.0,
-        "price_egp": 45774.0,
-        "price_per_g_egp": 5721.75,
-        "implied_workmanship_egp_g": 81.75
+        "price_egp": 45773.0,
+        "price_per_g_egp": 5721.62,
+        "implied_workmanship_egp_g": 86.62
       },
       {
         "store": "Dahab Masr",
@@ -7855,7 +7855,7 @@
         "weight_g": 8.0,
         "price_egp": 45832.0,
         "price_per_g_egp": 5729.0,
-        "implied_workmanship_egp_g": 89.0
+        "implied_workmanship_egp_g": 94.0
       }
     ]
   }
