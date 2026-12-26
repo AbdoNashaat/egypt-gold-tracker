@@ -1443,12 +1443,12 @@
   },
   {
     "date": "2026-12-26",
-    "updated_at_utc": "2026-12-26T14:57:39.993649+00:00",
-    "k24_ask": 6440.0,
+    "updated_at_utc": "2026-12-26T18:17:31.212633+00:00",
+    "k24_ask": 6439.62,
     "k24_bid": 6405.71,
     "k21_ask": 5635.0,
     "k21_bid": 5605.0,
-    "k18_ask": 4830.0,
+    "k18_ask": 4830.15,
     "pound_ask": 45080.0,
     "implied_sagha_usd": 55.07,
     "local_premium_pct": 2.22,
@@ -1456,12 +1456,12 @@
     "provenance": "scraped_daily_stores",
     "stores": {
       "golden_circle": {
-        "k24_ask": 6464.69,
-        "k24_bid": 6444.69,
-        "k21_ask": 5656.61,
-        "k21_bid": 5636.61,
-        "k18_ask": 4848.52,
-        "pound_ask": 45252.88
+        "k24_ask": 6464.48,
+        "k24_bid": 6444.48,
+        "k21_ask": 5656.42,
+        "k21_bid": 5636.42,
+        "k18_ask": 4848.36,
+        "pound_ask": 45251.36
       },
       "goldbullioneg": {
         "k24_ask": 6434.0,
@@ -1480,28 +1480,28 @@
         "pound_ask": 45696.0
       },
       "isagha": {
-        "k24_ask": 6440.0,
-        "k24_bid": 6382.75,
-        "k21_ask": 5635.0,
-        "k21_bid": 5585.0,
-        "k18_ask": 4830.0,
-        "pound_ask": 45080.0
+        "k24_ask": 6434.25,
+        "k24_bid": 6377.25,
+        "k21_ask": 5630.0,
+        "k21_bid": 5580.0,
+        "k18_ask": 4825.75,
+        "pound_ask": 45040.0
       },
       "gold_price_live": {
-        "k24_ask": 6440.0,
-        "k24_bid": 6383.0,
-        "k21_ask": 5635.0,
-        "k21_bid": 5585.0,
-        "k18_ask": 4830.0,
-        "pound_ask": 45080.0
+        "k24_ask": 6434.0,
+        "k24_bid": 6377.0,
+        "k21_ask": 5630.0,
+        "k21_bid": 5580.0,
+        "k18_ask": 4826.0,
+        "pound_ask": 45040.0
       },
       "gold_price_today": {
-        "k24_ask": 6435.0,
+        "k24_ask": 6445.0,
         "k24_bid": null,
-        "k21_ask": 5630.0,
+        "k21_ask": 5640.0,
         "k21_bid": null,
-        "k18_ask": 4825.0,
-        "pound_ask": 45040.0
+        "k18_ask": 4835.0,
+        "pound_ask": 45120.0
       },
       "dahabmasr": {
         "k24_ask": 6512.5,
