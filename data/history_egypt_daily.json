@@ -1656,5 +1656,77 @@
         "pound_ask": 45636.0
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "updated_at_utc": "2026-12-28T23:29:14.773585+00:00",
+    "k24_ask": 6411.47,
+    "k24_bid": 6365.71,
+    "k21_ask": 5610.0,
+    "k21_bid": 5570.0,
+    "k18_ask": 4808.53,
+    "pound_ask": 44880.0,
+    "implied_sagha_usd": 55.37,
+    "local_premium_pct": 2.75,
+    "live_store_count": 7,
+    "provenance": "scraped_daily_stores",
+    "stores": {
+      "golden_circle": {
+        "k24_ask": 6410.17,
+        "k24_bid": 6390.17,
+        "k21_ask": 5608.9,
+        "k21_bid": 5588.9,
+        "k18_ask": 4807.62,
+        "pound_ask": 44871.2
+      },
+      "goldbullioneg": {
+        "k24_ask": 6400.0,
+        "k24_bid": 6377.0,
+        "k21_ask": 5600.0,
+        "k21_bid": 5580.0,
+        "k18_ask": 4800.0,
+        "pound_ask": 44800.0
+      },
+      "gold_era": {
+        "k24_ask": 6411.43,
+        "k24_bid": 6365.71,
+        "k21_ask": 5610.0,
+        "k21_bid": 5570.0,
+        "k18_ask": 4808.57,
+        "pound_ask": 45456.0
+      },
+      "isagha": {
+        "k24_ask": 6411.5,
+        "k24_bid": 6354.25,
+        "k21_ask": 5610.0,
+        "k21_bid": 5560.0,
+        "k18_ask": 4808.5,
+        "pound_ask": 44880.0
+      },
+      "gold_price_live": {
+        "k24_ask": 6412.0,
+        "k24_bid": 6354.0,
+        "k21_ask": 5610.0,
+        "k21_bid": 5560.0,
+        "k18_ask": 4809.0,
+        "pound_ask": 44880.0
+      },
+      "gold_price_today": {
+        "k24_ask": 6415.0,
+        "k24_bid": null,
+        "k21_ask": 5615.0,
+        "k21_bid": null,
+        "k18_ask": 4815.0,
+        "pound_ask": 44920.0
+      },
+      "dahabmasr": {
+        "k24_ask": 6507.35,
+        "k24_bid": null,
+        "k21_ask": 5693.93,
+        "k21_bid": null,
+        "k18_ask": 4880.51,
+        "pound_ask": 45796.0
+      }
+    }
   }
 ]
