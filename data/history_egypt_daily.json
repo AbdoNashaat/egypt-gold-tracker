@@ -1659,25 +1659,25 @@
   },
   {
     "date": "2026-12-29",
-    "updated_at_utc": "2026-12-28T23:29:14.773585+00:00",
-    "k24_ask": 6411.47,
+    "updated_at_utc": "2026-12-29T02:05:15.626876+00:00",
+    "k24_ask": 6411.75,
     "k24_bid": 6365.71,
     "k21_ask": 5610.0,
     "k21_bid": 5570.0,
-    "k18_ask": 4808.53,
-    "pound_ask": 44880.0,
-    "implied_sagha_usd": 55.37,
-    "local_premium_pct": 2.75,
+    "k18_ask": 4808.78,
+    "pound_ask": 44900.0,
+    "implied_sagha_usd": 55.35,
+    "local_premium_pct": 2.73,
     "live_store_count": 7,
     "provenance": "scraped_daily_stores",
     "stores": {
       "golden_circle": {
-        "k24_ask": 6410.17,
-        "k24_bid": 6390.17,
-        "k21_ask": 5608.9,
-        "k21_bid": 5588.9,
-        "k18_ask": 4807.62,
-        "pound_ask": 44871.2
+        "k24_ask": 6417.81,
+        "k24_bid": 6397.81,
+        "k21_ask": 5615.59,
+        "k21_bid": 5595.59,
+        "k18_ask": 4813.36,
+        "pound_ask": 44924.72
       },
       "goldbullioneg": {
         "k24_ask": 6400.0,
@@ -1720,12 +1720,12 @@
         "pound_ask": 44920.0
       },
       "dahabmasr": {
-        "k24_ask": 6507.35,
+        "k24_ask": 6509.07,
         "k24_bid": null,
-        "k21_ask": 5693.93,
+        "k21_ask": 5695.44,
         "k21_bid": null,
-        "k18_ask": 4880.51,
-        "pound_ask": 45796.0
+        "k18_ask": 4881.8,
+        "pound_ask": 45808.0
       }
     }
   }
