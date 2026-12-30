@@ -1731,25 +1731,25 @@
   },
   {
     "date": "2026-12-30",
-    "updated_at_utc": "2026-12-30T16:16:09.489887+00:00",
-    "k24_ask": 6354.65,
+    "updated_at_utc": "2026-12-30T20:24:19.231522+00:00",
+    "k24_ask": 6349.65,
     "k24_bid": 6308.57,
-    "k21_ask": 5560.0,
+    "k21_ask": 5555.0,
     "k21_bid": 5520.0,
-    "k18_ask": 4765.35,
-    "pound_ask": 44500.0,
-    "implied_sagha_usd": 55.96,
-    "local_premium_pct": 3.97,
+    "k18_ask": 4761.35,
+    "pound_ask": 44460.0,
+    "implied_sagha_usd": 56.02,
+    "local_premium_pct": 4.08,
     "live_store_count": 7,
     "provenance": "scraped_daily_stores",
     "stores": {
       "golden_circle": {
-        "k24_ask": 6318.53,
-        "k24_bid": 6298.53,
-        "k21_ask": 5528.71,
-        "k21_bid": 5508.71,
-        "k18_ask": 4738.89,
-        "pound_ask": 44229.68
+        "k24_ask": 6338.83,
+        "k24_bid": 6318.83,
+        "k21_ask": 5546.48,
+        "k21_bid": 5526.48,
+        "k18_ask": 4754.13,
+        "pound_ask": 44371.84
       },
       "goldbullioneg": {
         "k24_ask": 6343.0,
@@ -1776,28 +1776,28 @@
         "pound_ask": 44520.0
       },
       "gold_price_live": {
-        "k24_ask": 6366.0,
-        "k24_bid": 6309.0,
-        "k21_ask": 5570.0,
-        "k21_bid": 5520.0,
-        "k18_ask": 4774.0,
-        "pound_ask": 44560.0
+        "k24_ask": 6360.0,
+        "k24_bid": 6303.0,
+        "k21_ask": 5565.0,
+        "k21_bid": 5515.0,
+        "k18_ask": 4770.0,
+        "pound_ask": 44520.0
       },
       "gold_price_today": {
-        "k24_ask": 6355.0,
+        "k24_ask": 6345.0,
         "k24_bid": null,
-        "k21_ask": 5560.0,
+        "k21_ask": 5550.0,
         "k21_bid": null,
-        "k18_ask": 4765.0,
-        "pound_ask": 44480.0
+        "k18_ask": 4755.0,
+        "pound_ask": 44400.0
       },
       "dahabmasr": {
-        "k24_ask": 6397.75,
+        "k24_ask": 6416.51,
         "k24_bid": null,
-        "k21_ask": 5598.03,
+        "k21_ask": 5614.45,
         "k21_bid": null,
-        "k18_ask": 4798.31,
-        "pound_ask": 45028.72
+        "k18_ask": 4812.38,
+        "pound_ask": 45160.0
       }
     }
   }
