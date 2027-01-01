@@ -6429,10 +6429,10 @@
     "xau_usd_oz": 3577.63,
     "xau_usd_24k_g": 115.02,
     "xau_usd_21k_g": 100.65,
-    "official_usd_egp": 53.4469,
-    "fair_egp_24k_g": 6147.65,
-    "fair_egp_21k_g": 5379.19,
-    "fair_egp_18k_g": 4610.74,
+    "official_usd_egp": 53.3624,
+    "fair_egp_24k_g": 6137.93,
+    "fair_egp_21k_g": 5370.69,
+    "fair_egp_18k_g": 4603.45,
     "source": "gold-api.com+open.er-api.com"
   }
 ]
